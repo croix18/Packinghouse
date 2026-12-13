@@ -1,0 +1,68 @@
+{
+ "generated": "2026-12-13T16:34:11-05:00",
+ "sources": [
+  {
+   "key": "city-events",
+   "name": "City of Clermont",
+   "url": "https://www.clermontfl.gov/calendar.aspx",
+   "ok": true,
+   "count": 17,
+   "fetched": "2026-12-13T16:34:11-05:00"
+  },
+  {
+   "key": "main-street",
+   "name": "Clermont Main Street",
+   "url": "https://clermontdowntown.com/events",
+   "ok": true,
+   "count": 5,
+   "fetched": "2026-12-13T16:34:12-05:00"
+  },
+  {
+   "key": "library",
+   "name": "Cooper Memorial Library",
+   "url": "https://mylakelibrary.libcal.com/calendar/cml",
+   "ok": true,
+   "count": 489,
+   "fetched": "2026-12-13T16:34:12-05:00"
+  },
+  {
+   "key": "city-rec",
+   "name": "Clermont Parks & Recreation",
+   "url": "https://www.clermontfl.gov/calendar.aspx",
+   "ok": true,
+   "count": 164,
+   "fetched": "2026-12-13T16:34:12-05:00"
+  },
+  {
+   "key": "clermont-civicclerk",
+   "name": "City of Clermont (CivicClerk)",
+   "url": "https://clermontfl.portal.civicclerk.com/",
+   "ok": true,
+   "count": 9,
+   "fetched": "2026-12-13T16:34:20-05:00"
+  },
+  {
+   "key": "clermont-calendar",
+   "name": "City of Clermont meeting calendar",
+   "url": "https://www.clermontfl.gov/calendar.aspx",
+   "ok": true,
+   "count": 57,
+   "fetched": "2026-12-13T16:34:20-05:00"
+  },
+  {
+   "key": "lake-civicclerk",
+   "name": "Lake County (CivicClerk)",
+   "url": "https://lakecountyfl.portal.civicclerk.com/",
+   "ok": true,
+   "count": 34,
+   "fetched": "2026-12-13T16:34:39-05:00"
+  }
+ ],
+ "counts": {
+  "events": 404,
+  "meetings": 98,
+  "pinned": 400,
+  "geocode_lookups": 0
+ },
+ "unplaced": []
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var m=localStorage.getItem('packinghouse.theme');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-theme',m)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Packinghouse</title>
+<meta name="description" content="Events, classes and public meetings in Clermont, Florida.">
+<meta name="theme-color" content="#FBF7EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/ph.css">
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <a class="mark" href="./">The Packinghouse</a>
+  <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings">Meetings</a></nav>
+</div></header>
+
+<main>
+  <h1 class="page-h" id="today"></h1>
+
+  <section class="sec" id="featured" hidden aria-label="Featured"><div class="feature-grid" id="featuredGrid"></div></section>
+
+  <div class="two">
+    <section class="sec" aria-labelledby="weekH">
+      <div class="sec-h"><h2 id="weekH">This week</h2><a class="more" href="events">All events</a></div>
+      <div class="card" id="week"><div class="row muted">Loading…</div></div>
+    </section>
+    <section class="sec" aria-labelledby="meetH">
+      <div class="sec-h"><h2 id="meetH">Public meetings</h2><a class="more" href="meetings">All meetings</a></div>
+      <div class="card" id="meet"><div class="row muted">Loading…</div></div>
+      <div id="latest"></div>
+    </section>
+  </div>
+</main>
+<footer></footer>
+
+<script src="assets/ph.js"></script>
+<script>
+(function () {
+  'use strict';
+  var esc = PH.esc;
+  document.getElementById('today').textContent = PH.long(PH.today());
+
+  function eventRow(e) {
+    var span = e.end_date ? ' – ' + PH.short(e.end_date) : '';
+    var meta = [e.time, e.venue].filter(Boolean).join(' · ');
+    return '<a class="row" href="events?id=' + encodeURIComponent(e.id) + '">' + PH.when(e.date) +
+      '<div class="what"><div class="t">' + esc(e.title) + '</div><div class="m">' + esc(meta || (span ? 'Through ' + PH.short(e.end_date) : '')) +
+      '</div></div></a>';
+  }
+
+  function meetingRow(m) {
+    var meta = [m.jurisdiction === 'Clermont' ? 'City of Clermont' : 'Lake County', m.time].filter(Boolean).join(' · ');
+    return '<a class="row" href="meetings?id=' + encodeURIComponent(m.id) + '">' + PH.when(m.date) +
+      '<div class="what"><div class="t">' + esc(m.body) + '</div><div class="m">' + esc(meta) +
+      (m.agenda_url ? ' · Agenda posted' : '') + '</div></div></a>';
+  }
+
+  function featured(items) {
+    if (!items || !items.length) return;
+    document.getElementById('featuredGrid').innerHTML = items.map(function (it) {
+      return '<a class="feature" href="' + esc(it.url) + '">' + (it.image ? '<img src="' + esc(it.image) + '" alt="">' : '') +
+        (it.kicker ? '<div class="k">' + esc(it.kicker) + '</div>' : '') + '<h3>' + esc(it.title) + '</h3>' +
+        (it.dek ? '<p>' + esc(it.dek) + '</p>' : '') + '</a>';
+    }).join('');
+    document.getElementById('featured').hidden = false;
+  }
+
+  function latest(m) {
+    if (!m || !m.sections || !m.sections.length) return;
+    var body = m.sections.filter(function (s) { return s.items.length; }).slice(0, 3).map(function (s) {
+      return '<h3>' + esc(s.section) + '</h3><ul>' + s.items.slice(0, 4).map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') +
+        (s.items.length > 4 ? '<li class="muted">and ' + (s.items.length - 4) + ' more</li>' : '') + '</ul>';
+    }).join('');
+    document.getElementById('latest').innerHTML =
+      '<div class="sec-h latest-h"><h2>Latest agenda</h2><a class="more" href="meetings?id=' + encodeURIComponent(m.id) +
+      '">Full agenda</a></div><div class="card mt"><div class="mt-title">' + esc(m.body) + ', ' + esc(PH.short(m.date)) +
+      '</div><div class="agenda flush">' + body + '</div></div>';
+  }
+
+  PH.load('home').then(function (h) {
+    featured(h.featured);
+    var week = document.getElementById('week');
+    week.innerHTML = h.week.length ? h.week.map(eventRow).join('') : '<div class="row muted">Nothing listed for the next seven days.</div>';
+    if (h.week_programs) {
+      week.insertAdjacentHTML('beforeend', '<a class="after" href="events?kind=program&range=week">' + h.week_programs +
+        ' classes and programs this week</a>');
+    }
+    var meet = document.getElementById('meet');
+    meet.innerHTML = h.meetings.length ? h.meetings.map(meetingRow).join('') : '<div class="row muted">No meetings scheduled.</div>';
+    latest(h.latest_agenda);
+    PH.footer(h.sources, h.generated);
+  }).catch(function () {
+    document.getElementById('week').innerHTML = '<div class="row muted">Couldn’t load this week’s listings. Refresh to try again.</div>';
+    document.getElementById('meet').innerHTML = '';
+    PH.footer([], null);
+  });
+})();
+</script>
+</body>
+</html>

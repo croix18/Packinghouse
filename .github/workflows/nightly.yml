@@ -1,0 +1,57 @@
+name: Nightly data
+
+on:
+  schedule:
+    # 3:17 a.m. Eastern in winter (EST), 4:17 a.m. in summer (EDT)
+    - cron: "17 8 * * *"
+    # and midafternoon, so agendas posted during the day show up before evening meetings
+    - cron: "43 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Exit code 2 means a source failed and its last good copy was used: publish anyway, then fail the job so
+      # GitHub emails the repo owner. Any other non-zero code is a bug: publish nothing.
+      - name: Build data
+        id: build
+        run: |
+          set +e
+          python pipeline/build.py
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+          exit 0
+
+      - name: Commit changes
+        run: |
+          git config user.name "Packinghouse bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data pipeline/state
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Data: $(TZ=America/New_York date '+%b %-d, %-I:%M %p')"
+            git push
+          fi
+
+      - name: Fail if a source failed
+        if: steps.build.outputs.code == '2'
+        run: |
+          echo "One or more sources failed; the site kept their last good copies. See pipeline/state/run.json."
+          exit 1

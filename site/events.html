@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var m=localStorage.getItem('packinghouse.theme');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-theme',m)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Events · The Packinghouse</title>
+<meta name="description" content="Events, classes and library programs in Clermont, Florida.">
+<meta name="theme-color" content="#FBF7EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/ph.css">
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <a class="mark" href="./">The Packinghouse</a>
+  <nav class="nav" aria-label="Sections"><a href="events" aria-current="page">Events</a><a href="meetings">Meetings</a></nav>
+</div></header>
+
+<main>
+  <h1 class="page-h">Events</h1>
+
+  <div class="tools">
+    <div class="seg" role="group" aria-label="What to show" id="kind">
+      <button type="button" data-v="event">Events</button><button type="button" data-v="program">Classes &amp; programs</button><button type="button" data-v="all">All</button>
+    </div>
+    <div class="seg" role="group" aria-label="View" id="view">
+      <button type="button" data-v="list">List</button><button type="button" data-v="calendar">Calendar</button><button type="button" data-v="map">Map</button>
+    </div>
+  </div>
+  <div class="tools">
+    <label class="sr" for="q">Search events</label>
+    <input class="field" id="q" type="search" placeholder="Search" autocomplete="off">
+    <label class="sr" for="range">When</label>
+    <select class="field" id="range">
+      <option value="all">All upcoming</option><option value="today">Today</option><option value="weekend">This weekend</option>
+      <option value="week">Next 7 days</option><option value="month">Next 30 days</option>
+    </select>
+  </div>
+  <div class="chips cats" id="cats" role="group" aria-label="Category"></div>
+
+  <div class="count" id="count" aria-live="polite"></div>
+  <div id="list"><div class="empty">Loading…</div></div>
+  <div id="calendar" hidden></div>
+  <div id="mapWrap" hidden><div class="map" id="map"></div></div>
+</main>
+<footer></footer>
+
+<script src="assets/ph.js"></script>
+<script src="assets/vendor/leaflet/leaflet.js"></script>
+<script>
+(function () {
+  'use strict';
+  var esc = PH.esc;
+  var all = [], cats = [];
+  var st = { kind: 'event', view: 'list', q: '', range: 'all', cat: '', day: '', open: '', month: '' };
+  var PAGE = 120, shown = PAGE, map = null, layer = null;
+
+  // ---------- filters
+  function rangeOf() {
+    var t = PH.today(), d = PH.day(t), dow = d.getDay();
+    if (st.day) return [st.day, st.day];
+    if (st.range === 'today') return [t, t];
+    if (st.range === 'week') return [t, PH.addDays(t, 6)];
+    if (st.range === 'month') return [t, PH.addDays(t, 29)];
+    if (st.range === 'weekend') {
+      if (dow === 0) return [t, t];
+      if (dow === 6) return [t, PH.addDays(t, 1)];
+      var fri = PH.addDays(t, 5 - dow);
+      return [fri < t ? t : fri, PH.addDays(t, 7 - dow)];
+    }
+    return [t, '9999-12-31'];
+  }
+  function matchText(e, words) {
+    if (!words.length) return true;
+    var hay = (e.title + ' ' + (e.venue || '') + ' ' + (e.room || '') + ' ' + e.category + ' ' + (e.summary || '')).toLowerCase();
+    return words.every(function (w) { return hay.indexOf(w) !== -1; });
+  }
+  function filtered(ignoreDates) {
+    var r = rangeOf(), words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
+    return all.filter(function (e) {
+      if (st.kind !== 'all' && e.kind !== st.kind) return false;
+      if (st.cat && e.category !== st.cat) return false;
+      if (!matchText(e, words)) return false;
+      if (ignoreDates) return true;
+      var end = e.end_date || e.date;
+      return e.date <= r[1] && end >= r[0];
+    });
+  }
+
+  // ---------- list
+  function timeCol(e) {
+    if (!e.time) return '<div class="time">All day</div>';
+    return '<div class="time">' + esc(e.time) + (e.end_time ? '<span class="end">' + esc(e.end_time) + '</span>' : '') + '</div>';
+  }
+  function directions(e) {
+    if (e.lat == null) return '';
+    return 'https://www.google.com/maps/search/?api=1&query=' + e.lat + ',' + e.lng;
+  }
+  function row(e) {
+    var where = [e.venue, e.room].filter(Boolean).join(', ');
+    var meta = '<span class="tag">' + esc(e.category) + '</span>' + esc(where) +
+      (e.end_date ? (where ? ' · ' : '') + 'Through ' + esc(PH.short(e.end_date)) : '');
+    var links = [];
+    if (e.url) links.push('<a href="' + esc(e.url) + '" rel="noopener">Details</a>');
+    if (directions(e)) links.push('<a href="' + esc(directions(e)) + '" rel="noopener">Directions</a>');
+    return '<div class="row ev' + (st.open === e.id ? ' open' : '') + '" id="e-' + esc(e.id) + '" data-id="' + esc(e.id) +
+      '" tabindex="0" role="button" aria-expanded="' + (st.open === e.id) + '">' + timeCol(e) +
+      '<div class="what"><div class="t">' + esc(e.title) + '</div><div class="m">' + meta + '</div>' +
+      '<div class="detail">' + (e.summary ? '<p>' + esc(e.summary) + '</p>' : '') +
+      (e.address ? '<p class="muted">' + esc(e.address) + '</p>' : '') + '<div class="links">' + links.join('') + '</div></div></div></div>';
+  }
+  function renderList(items) {
+    var el = document.getElementById('list');
+    if (!items.length) { el.innerHTML = '<div class="empty">Nothing matches. Try another category or date.</div>'; return; }
+    var t = PH.today(), byDay = {}, order = [];
+    items.slice(0, shown).forEach(function (e) {
+      var d = e.date < t ? t : e.date;   // something that started earlier and is still on shows under today
+      if (!byDay[d]) { byDay[d] = []; order.push(d); }
+      byDay[d].push(e);
+    });
+    order.sort();
+    var html = order.map(function (d) {
+      var rel = PH.rel(d);
+      return '<div class="day-h">' + esc(PH.long(d)) + (rel ? '<span class="rel">' + rel + '</span>' : '') + '</div>' +
+        '<div class="card">' + byDay[d].map(row).join('') + '</div>';
+    }).join('');
+    if (items.length > shown) {
+      html += '<div class="morewrap"><button type="button" class="morebtn" id="moreBtn">Show more</button></div>';
+    }
+    el.innerHTML = html;
+    var more = document.getElementById('moreBtn');
+    if (more) more.addEventListener('click', function () { shown += PAGE; render(); });
+  }
+
+  // ---------- calendar
+  function renderCalendar() {
+    var t = PH.today();
+    var month = st.month || t.slice(0, 7);
+    var items = filtered(true), counts = {};
+    items.forEach(function (e) { counts[e.date] = (counts[e.date] || 0) + 1; });
+    var first = PH.day(month + '-01'), y = first.getFullYear(), m = first.getMonth();
+    var days = new Date(y, m + 1, 0).getDate(), lead = first.getDay();
+    var cells = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(function (d) { return '<div class="dow">' + d + '</div>'; });
+    for (var i = 0; i < lead; i++) cells.push('<button class="out" disabled aria-hidden="true"></button>');
+    for (var d = 1; d <= days; d++) {
+      var iso = month + '-' + String(d).padStart(2, '0'), n = counts[iso] || 0, past = iso < t;
+      cells.push('<button type="button" data-day="' + iso + '"' + (past || !n ? ' disabled' : '') + ' class="' +
+        (iso === t ? 'is-today ' : '') + (iso === st.day ? 'is-sel' : '') + '" aria-label="' + esc(PH.long(iso)) + ', ' + n +
+        ' listings"><span class="n">' + d + '</span><span class="c">' + (n && !past ? n : '') + '</span></button>');
+    }
+    var label = first.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+    var lastMonth = all.length ? all[all.length - 1].date.slice(0, 7) : month;
+    document.getElementById('calendar').innerHTML = '<div class="cal"><div class="cal-h"><h2>' + esc(label) + '</h2>' +
+      '<button class="icon" id="prev" aria-label="Previous month"' + (month <= t.slice(0, 7) ? ' disabled' : '') + '>‹</button>' +
+      '<button class="icon" id="next" aria-label="Next month"' + (month >= lastMonth ? ' disabled' : '') + '>›</button></div>' +
+      '<div class="grid">' + cells.join('') + '</div></div>';
+    document.getElementById('prev').onclick = function () { st.month = PH.iso(new Date(y, m - 1, 1)).slice(0, 7); render(); };
+    document.getElementById('next').onclick = function () { st.month = PH.iso(new Date(y, m + 1, 1)).slice(0, 7); render(); };
+    document.querySelectorAll('.grid button[data-day]').forEach(function (b) {
+      b.addEventListener('click', function () { st.day = b.dataset.day; st.view = 'list'; render(); window.scrollTo(0, 0); });
+    });
+  }
+
+  // ---------- map
+  function renderMap(items) {
+    if (!map) {
+      map = L.map('map', { scrollWheelZoom: false }).setView([28.549, -81.75], 13);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+      }).addTo(map);
+      layer = L.layerGroup().addTo(map);
+    }
+    setTimeout(function () { map.invalidateSize(); }, 0);
+    layer.clearLayers();
+    var spots = {};
+    items.forEach(function (e) {
+      if (e.lat == null) return;
+      var k = e.lat + ',' + e.lng;
+      (spots[k] = spots[k] || { lat: e.lat, lng: e.lng, venue: e.venue || e.address, items: [] }).items.push(e);
+    });
+    var bounds = [];
+    Object.keys(spots).forEach(function (k) {
+      var s = spots[k], n = s.items.length;
+      var icon = L.divIcon({ className: '', html: '<div class="pin"><span>' + (n > 99 ? '99+' : n) + '</span></div>', iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
+      var list = s.items.slice(0, 8).map(function (e) {
+        return '<div class="pop-row"><a href="?id=' + encodeURIComponent(e.id) + '">' + esc(e.title) + '</a><br><span>' +
+          esc(PH.short(e.date)) + (e.time ? ', ' + esc(e.time) : '') + '</span></div>';
+      }).join('') + (n > 8 ? '<div class="pop-row">and ' + (n - 8) + ' more</div>' : '');
+      L.marker([s.lat, s.lng], { icon: icon, title: s.venue || '' }).bindPopup('<b>' + esc(s.venue || '') + '</b>' + list).addTo(layer);
+      bounds.push([s.lat, s.lng]);
+    });
+    if (bounds.length > 1) map.fitBounds(bounds, { padding: [40, 40], maxZoom: 15 });
+    else if (bounds.length === 1) map.setView(bounds[0], 15);
+  }
+
+  // ---------- controls
+  function press(groupId, value) {
+    document.querySelectorAll('#' + groupId + ' button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === value)); });
+  }
+  function renderCats() {
+    var html = '<button type="button" data-cat="" aria-pressed="' + (!st.cat) + '">All</button>' + cats.map(function (c) {
+      return '<button type="button" data-cat="' + esc(c) + '" aria-pressed="' + (st.cat === c) + '">' + esc(c) + '</button>';
+    }).join('');
+    var el = document.getElementById('cats');
+    el.innerHTML = html;
+    el.querySelectorAll('button').forEach(function (b) {
+      b.addEventListener('click', function () { st.cat = b.dataset.cat; shown = PAGE; render(); });
+    });
+  }
+
+  function render() {
+    press('kind', st.kind); press('view', st.view);
+    document.getElementById('range').value = st.day ? 'all' : st.range;
+    renderCats();
+    var items = filtered(false);
+    var n = items.length;
+    var note = st.day ? ' on ' + PH.long(st.day) + ' · <a href="#" id="clearDay">Show all dates</a>' : '';
+    document.getElementById('count').innerHTML = (st.view === 'calendar' ? '' : n + (n === 1 ? ' listing' : ' listings') + note);
+    var clear = document.getElementById('clearDay');
+    if (clear) clear.addEventListener('click', function (ev) { ev.preventDefault(); st.day = ''; render(); });
+    document.getElementById('list').hidden = st.view !== 'list';
+    document.getElementById('calendar').hidden = st.view !== 'calendar';
+    document.getElementById('mapWrap').hidden = st.view !== 'map';
+    if (st.view === 'list') renderList(items);
+    else if (st.view === 'calendar') renderCalendar();
+    else renderMap(items);
+    PH.setParams({ kind: st.kind === 'event' ? null : st.kind, view: st.view === 'list' ? null : st.view, q: st.q || null,
+      range: st.range === 'all' ? null : st.range, cat: st.cat || null, day: st.day || null, id: st.open || null });
+  }
+
+  function wire() {
+    document.querySelectorAll('#kind button').forEach(function (b) {
+      b.addEventListener('click', function () { st.kind = b.dataset.v; shown = PAGE; render(); });
+    });
+    document.querySelectorAll('#view button').forEach(function (b) {
+      b.addEventListener('click', function () { st.view = b.dataset.v; render(); });
+    });
+    var timer;
+    document.getElementById('q').addEventListener('input', function (ev) {
+      clearTimeout(timer);
+      timer = setTimeout(function () { st.q = ev.target.value.trim(); shown = PAGE; render(); }, 150);
+    });
+    document.getElementById('range').addEventListener('change', function (ev) { st.range = ev.target.value; st.day = ''; shown = PAGE; render(); });
+    document.getElementById('list').addEventListener('click', function (ev) {
+      if (ev.target.closest('a')) return;
+      var r = ev.target.closest('.ev'); if (!r) return;
+      st.open = st.open === r.dataset.id ? '' : r.dataset.id;
+      document.querySelectorAll('.ev.open').forEach(function (x) { x.classList.remove('open'); x.setAttribute('aria-expanded', 'false'); });
+      if (st.open) { r.classList.add('open'); r.setAttribute('aria-expanded', 'true'); }
+      PH.setParams({ id: st.open || null });
+    });
+    document.getElementById('list').addEventListener('keydown', function (ev) {
+      if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList.contains('ev')) { ev.preventDefault(); ev.target.click(); }
+    });
+  }
+
+  var p = PH.params();
+  ['kind', 'view', 'q', 'range', 'cat', 'day'].forEach(function (k) { if (p.get(k)) st[k] = p.get(k); });
+  document.getElementById('q').value = st.q;
+  wire();
+
+  PH.load('events').then(function (data) {
+    all = data.events;
+    var seen = {};
+    all.forEach(function (e) { seen[e.category] = 1; });
+    cats = ['Community', 'Arts & Culture', 'Family', 'Sports & Fitness', 'Classes', 'Books & Library'].filter(function (c) { return seen[c]; });
+    var id = p.get('id');
+    if (id && all.some(function (e) { return e.id === id; })) {
+      var e = all.filter(function (x) { return x.id === id; })[0];
+      st.open = id; st.kind = e.kind; st.view = 'list'; st.range = 'all'; st.day = ''; st.cat = ''; st.q = '';
+      var idx = 0;
+      filtered(false).forEach(function (x, i) { if (x.id === id) idx = i; });
+      shown = Math.max(PAGE, idx + 20);
+    }
+    render();
+    if (st.open) {
+      var el = document.getElementById('e-' + st.open);
+      if (el) el.scrollIntoView({ block: 'center' });
+    }
+    PH.footer(data.sources, data.generated);
+  }).catch(function () {
+    document.getElementById('list').innerHTML = '<div class="empty">Couldn’t load events. Refresh to try again.</div>';
+    PH.footer([], null);
+  });
+})();
+</script>
+</body>
+</html>

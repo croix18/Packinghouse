@@ -1,0 +1,796 @@
+{
+ "fetched": "2026-12-13T16:34:39-05:00",
+ "items": [
+  {
+   "id": "lake-2667",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting",
+   "date": "2026-11-17",
+   "time": "9:00 AM",
+   "sort": "2026-11-17T09:00:00-05:00",
+   "address": "315 W. Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2667/overview",
+   "agenda_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7850,plainText=false)",
+   "packet_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7855,plainText=false)",
+   "items": [
+    {
+     "section": "Investiture",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Agenda update",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Employee service awards",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Minutes approval",
+     "items": [
+      "Minutes"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Citizen question and comment period",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Presentation of proclamations",
+     "items": [
+      "National Hunger & Homelessness Awareness Week Proclamation"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Clerk of court's consent agenda",
+     "items": [
+      "Clerk's Consent Agenda"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Consent agenda",
+     "items": [
+      "Proclamations",
+      "County attorney",
+      "Administrative services",
+      "Human resources and risk management",
+      "Public safety",
+      "Community services",
+      "Infrastructure and transportation services",
+      "Parks and water resources"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Presentations",
+     "items": [
+      "Presentation and discussion regarding agricultural enclaves and the requirements of Florida Statutes 163.3164 and 163.3162."
+     ],
+     "more": 0
+    },
+    {
+     "section": "Public hearings",
+     "items": [
+      "Fiscal Year 2026 Year-End Closeout Budget Adjustments Public Hearing",
+      "Ordinance extending the suspension on the acceptance of Development Applications for Data Centers"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Regular agenda",
+     "items": [
+      "Commissioners",
+      "County manager",
+      "Infrastructure and transportation services"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Other business",
+     "items": [
+      "Lake County Water Authority Board of Trustees",
+      "Parks, Recreation and Trails Advisory Board",
+      "City of Groveland Community Redevelopment Agency (CRA) Board Appointment"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Commissioner reports",
+     "items": [
+      "Commissioner Sabatini - District #1",
+      "Commissioner Parks - District #2",
+      "Commissioner Smith - District #3",
+      "Commissioner Morris - District #5",
+      "Commissioner Campione - ​Chairman and District #4"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4056",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "CRA Board Meeting",
+   "date": "2026-11-17",
+   "time": "10:00 AM",
+   "sort": "2026-11-17T10:00:00-05:00",
+   "address": "315 W. Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4056/overview",
+   "agenda_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7840,plainText=false)",
+   "packet_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7843,plainText=false)",
+   "items": [
+    {
+     "section": "Mt. Plymouth-Sorrento Community Redevelopment Agency (CRA) Board (See Separate Agenda)",
+     "items": [
+      "Mt. Plymouth-Sorrento Community Redevelopment Agency Board Meeting"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2812",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "Special School Board Meeting-Organization",
+   "date": "2026-11-17",
+   "time": "5:00 PM",
+   "sort": "2026-11-17T17:00:00-05:00",
+   "address": "Commission Chambers-315 W. Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2812/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2823",
+   "jurisdiction": "Lake County",
+   "body": "Lake County Water Authority",
+   "title": "Water Authority - Regular Meeting",
+   "date": "2026-11-18",
+   "time": "3:30 PM",
+   "sort": "2026-11-18T15:30:00-05:00",
+   "address": "315 W Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2823/overview",
+   "agenda_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7853,plainText=false)",
+   "packet_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7858,plainText=false)",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2990",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting and Zoning",
+   "date": "2026-12-01",
+   "time": "9:00 AM",
+   "sort": "2026-12-01T09:00:00-05:00",
+   "address": "315 W Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2990/overview",
+   "agenda_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7868,plainText=false)",
+   "packet_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7871,plainText=false)",
+   "items": [
+    {
+     "section": "State of the county presentation",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Agenda update",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Election of chairman and vice-chairman",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Minutes approval",
+     "items": [
+      "Minutes"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Citizen question and comment period",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Clerk of court's consent agenda",
+     "items": [
+      "Clerk's Consent Agenda"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Consent agenda",
+     "items": [
+      "Development services",
+      "Parks and water resources",
+      "Public safety"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Regular agenda",
+     "items": [
+      "County manager"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Public hearings",
+     "items": [
+      "Ordinance extending the suspension on the acceptance of Development Applications for Data Centers",
+      "Ordinance amending Section 9.06.06, Lake County Code, Appendix E, Land Development Regulations, entitled Stormwater Management Design Criteria"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Public hearings: rezonings (see separate agenda)",
+     "items": [
+      "Public Hearings on Rezonings, Conditional Use Permits, Comprehensive Plan Amendments and Variances."
+     ],
+     "more": 0
+    },
+    {
+     "section": "Other business",
+     "items": [
+      "Tourist Development Council Appointment"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Commissioner reports",
+     "items": [
+      "Commissioner Sabatini - District #1",
+      "Commissioner Parks - District #2",
+      "Commissioner Smith - District #3",
+      "Commissioner Morris - District #5",
+      "Commissioner Campione - ​Chairman and District #4"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Addendum",
+     "items": [
+      "Regular agenda"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-3993",
+   "jurisdiction": "Lake County",
+   "body": "Planning and Zoning Board",
+   "title": "Planning and Zoning Board",
+   "date": "2026-12-02",
+   "time": "9:00 AM",
+   "sort": "2026-12-02T09:00:00-05:00",
+   "address": null,
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/3993/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2824",
+   "jurisdiction": "Lake County",
+   "body": "Lake County Water Authority",
+   "title": "Water Authority - Regular Meeting",
+   "date": "2026-12-09",
+   "time": "3:30 PM",
+   "sort": "2026-12-09T15:30:00-05:00",
+   "address": "315 W Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2824/overview",
+   "agenda_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7883,plainText=false)",
+   "packet_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7885,plainText=false)",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2796",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 2nd Monday",
+   "date": "2026-12-14",
+   "time": "6:00 PM",
+   "sort": "2026-12-14T18:00:00-05:00",
+   "address": "Commission Chambers-315 W. Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2796/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2681",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting",
+   "date": "2026-12-15",
+   "time": "9:00 AM",
+   "sort": "2026-12-15T09:00:00-05:00",
+   "address": null,
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2681/overview",
+   "agenda_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7888,plainText=false)",
+   "packet_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7890,plainText=false)",
+   "items": [
+    {
+     "section": "Agenda update",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Employee service awards",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Minutes approval",
+     "items": [
+      "Minutes"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Citizen question and comment period",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Presentation of proclamations",
+     "items": [
+      "Lake Technical College 60th Anniversary of service to the residents of Lake County"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Clerk of court's consent agenda",
+     "items": [
+      "Clerk's Consent Agenda"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Consent agenda",
+     "items": [
+      "Proclamations",
+      "County attorney",
+      "Administrative services",
+      "Development services",
+      "Public safety",
+      "Community services",
+      "Infrastructure and transportation services",
+      "Parks and water resources",
+      "Lake county water authority"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Presentations",
+     "items": [
+      "2026-2027 El Niño Winter Outlook",
+      "Geosyntec Presentation: Vulnerability Assessment – Final Results",
+      "Lake County Library System Rebranding"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Public hearings",
+     "items": [
+      "Vacation Petition 1317 - Request to vacate a portion of a plat",
+      "Vacation Petition 1318 – Request to vacate platted driveway, walkway, and cul-de-sac easements",
+      "Adoption of the Third Amendment to the Joint Planning Area Agreement between the City of Groveland and Lake County"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Regular agenda",
+     "items": [
+      "Commissioners",
+      "Community Services"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Other business",
+     "items": [
+      "Board of Building Examiners Appointments"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Commissioner reports",
+     "items": [
+      "Commissioner Sabatini - District #1",
+      "Commissioner Smith - District #3",
+      "Commissioner Morris - District #5",
+      "Commissioner Campione - District #4",
+      "Commissioner Parks - Chairman and District #2"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Addendum",
+     "items": [
+      "​presentations",
+      "Regular agenda"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4037",
+   "jurisdiction": "Lake County",
+   "body": "County Redevelopment Agency",
+   "title": "Mt. Plymouth-Sorrento CRA Advisory Committee Meeting",
+   "date": "2026-12-15",
+   "time": "6:00 PM",
+   "sort": "2026-12-15T18:00:00-05:00",
+   "address": "315 W. Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4037/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2797",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 2nd Monday",
+   "date": "2027-01-11",
+   "time": "6:00 PM",
+   "sort": "2027-01-11T18:00:00-05:00",
+   "address": "Commission Chambers-315 W. Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2797/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2991",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting and Zoning",
+   "date": "2027-01-12",
+   "time": "9:00 AM",
+   "sort": "2027-01-12T09:00:00-05:00",
+   "address": "315 W Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2991/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4044",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Lake County Water Authority Board of Trustees - Regular Meeting",
+   "date": "2027-01-20",
+   "time": "3:30 PM",
+   "sort": "2027-01-20T15:30:00-05:00",
+   "address": "315 West Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4044/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4100",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Public Lands and Trails Acquisition Advisory Committee",
+   "date": "2027-01-25",
+   "time": "9:00 AM",
+   "sort": "2027-01-25T09:00:00-05:00",
+   "address": "315 West Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4100/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4118",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 4th Monday",
+   "date": "2027-01-25",
+   "time": "6:00 PM",
+   "sort": "2027-01-25T18:00:00-05:00",
+   "address": "Commission Chambers, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4118/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4058",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting",
+   "date": "2027-01-26",
+   "time": "9:00 AM",
+   "sort": "2027-01-26T09:00:00-05:00",
+   "address": "315 W Main St, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4058/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4071",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting and Zoning",
+   "date": "2027-02-02",
+   "time": "9:00 AM",
+   "sort": "2027-02-02T09:00:00-05:00",
+   "address": "315 W Main St, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4071/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4040",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Parks, Recreation and Trails Advisory Board",
+   "date": "2027-02-08",
+   "time": "3:30 PM",
+   "sort": "2027-02-08T15:30:00-05:00",
+   "address": "315 West Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4040/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2798",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 2nd Monday",
+   "date": "2027-02-08",
+   "time": "6:00 PM",
+   "sort": "2027-02-08T18:00:00-05:00",
+   "address": "Commission Chambers-315 W. Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2798/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4084",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting",
+   "date": "2027-02-09",
+   "time": "9:00 AM",
+   "sort": "2027-02-09T09:00:00-05:00",
+   "address": "315 W Main St, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4084/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4099",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Annual Budget Strategies Workshop",
+   "date": "2027-02-11",
+   "time": "1:00 PM",
+   "sort": "2027-02-11T13:00:00-05:00",
+   "address": "315 W. Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4099/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4098",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Data Center Workshop",
+   "date": "2027-02-16",
+   "time": "6:00 PM",
+   "sort": "2027-02-16T18:00:00-05:00",
+   "address": "315 W. Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4098/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2811",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 4th Monday",
+   "date": "2027-02-22",
+   "time": "6:00 PM",
+   "sort": "2027-02-22T18:00:00-05:00",
+   "address": "Commission Chambers-315 W. Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2811/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2706",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting",
+   "date": "2027-02-23",
+   "time": "9:00 AM",
+   "sort": "2027-02-23T09:00:00-05:00",
+   "address": null,
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2706/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4045",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Lake County Water Authority Board of Trustees - Regular Meeting",
+   "date": "2027-02-24",
+   "time": "3:30 PM",
+   "sort": "2027-02-24T15:30:00-05:00",
+   "address": "315 West Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4045/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2897",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting and Zoning",
+   "date": "2027-03-02",
+   "time": "9:00 AM",
+   "sort": "2027-03-02T09:00:00-05:00",
+   "address": "315 W Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2897/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4019",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 2nd Monday",
+   "date": "2027-03-08",
+   "time": "6:00 PM",
+   "sort": "2027-03-08T18:00:00-05:00",
+   "address": "Commission Chambers, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4019/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4107",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 2nd Monday",
+   "date": "2027-03-08",
+   "time": "6:00 PM",
+   "sort": "2027-03-08T18:00:00-05:00",
+   "address": "Commission Chambers, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4107/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2910",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting",
+   "date": "2027-03-09",
+   "time": "9:00 AM",
+   "sort": "2027-03-09T09:00:00-05:00",
+   "address": "315 W Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2910/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4060",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting",
+   "date": "2027-03-23",
+   "time": "9:00 AM",
+   "sort": "2027-03-23T09:00:00-04:00",
+   "address": "315 W Main St, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4060/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4046",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Lake County Water Authority Board of Trustees - Regular Meeting including 1st Budget Workshop",
+   "date": "2027-03-24",
+   "time": "3:30 PM",
+   "sort": "2027-03-24T15:30:00-04:00",
+   "address": "315 West Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4046/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4101",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Public Lands and Trails Acquisition Advisory Committee",
+   "date": "2027-03-25",
+   "time": "9:00 AM",
+   "sort": "2027-03-25T09:00:00-04:00",
+   "address": "315 West Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4101/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-2898",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting and Zoning",
+   "date": "2027-04-06",
+   "time": "9:00 AM",
+   "sort": "2027-04-06T09:00:00-04:00",
+   "address": "315 W Main St., Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2898/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4108",
+   "jurisdiction": "Lake County",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 2nd Monday",
+   "date": "2027-04-12",
+   "time": "6:00 PM",
+   "sort": "2027-04-12T18:00:00-04:00",
+   "address": "Commission Chambers, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4108/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  }
+ ]
+}

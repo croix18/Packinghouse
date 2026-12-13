@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var m=localStorage.getItem('packinghouse.theme');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-theme',m)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meetings · The Packinghouse</title>
+<meta name="description" content="Clermont City Council, Lake County Commission and School Board meetings, with their agendas.">
+<meta name="theme-color" content="#FBF7EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/ph.css">
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <a class="mark" href="./">The Packinghouse</a>
+  <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings" aria-current="page">Meetings</a></nav>
+</div></header>
+
+<main class="narrow">
+  <h1 class="page-h">Meetings</h1>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Upcoming or past" id="when">
+      <button type="button" data-v="upcoming">Upcoming</button><button type="button" data-v="past">Past</button>
+    </div>
+    <div class="seg" role="group" aria-label="Government" id="gov">
+      <button type="button" data-v="">All</button><button type="button" data-v="Clermont">Clermont</button><button type="button" data-v="Lake County">Lake County</button>
+    </div>
+    <label class="sr" for="body">Board</label>
+    <select class="field" id="body"><option value="">Every board</option></select>
+  </div>
+  <div class="count" id="count" aria-live="polite"></div>
+  <div id="list"><div class="empty">Loading…</div></div>
+</main>
+<footer></footer>
+
+<script src="assets/ph.js"></script>
+<script>
+(function () {
+  'use strict';
+  var esc = PH.esc;
+  var all = [];
+  var st = { when: 'upcoming', gov: '', body: '', open: '' };
+
+  function agenda(m) {
+    if (!m.items || !m.items.length) return '';
+    var n = m.items.reduce(function (a, s) { return a + s.items.length; }, 0);
+    var body = m.items.map(function (s) {
+      if (!s.items.length) return '<p class="sec-line">' + esc(s.section) + '</p>';
+      return '<h3>' + esc(s.section) + '</h3><ul>' + s.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') +
+        (s.more ? '<li class="muted">and ' + s.more + ' more in the agenda</li>' : '') + '</ul>';
+    }).join('');
+    return '<details class="agenda"' + (st.open === m.id ? ' open' : '') + '><summary>' +
+      (n ? n + (n === 1 ? ' agenda item' : ' agenda items') : 'Agenda sections') + '</summary>' + body + '</details>';
+  }
+
+  function card(m) {
+    var links = [];
+    if (m.agenda_url) links.push('<a href="' + esc(m.agenda_url) + '" rel="noopener">Agenda</a>');
+    if (m.packet_url) links.push('<a href="' + esc(m.packet_url) + '" rel="noopener">Packet</a>');
+    if (m.minutes_url) links.push('<a href="' + esc(m.minutes_url) + '" rel="noopener">Minutes</a>');
+    if (m.page_url) links.push('<a href="' + esc(m.page_url) + '" rel="noopener">Meeting page</a>');
+    var meta = [m.jurisdiction === 'Clermont' ? 'City of Clermont' : 'Lake County', PH.short(m.date), m.time].filter(Boolean).join(' · ');
+    var title = m.title && m.title.toLowerCase().indexOf(m.body.toLowerCase()) === -1 ? m.title : '';
+    return '<div class="card mt" id="m-' + esc(m.id) + '"><div class="mt-top">' + PH.when(m.date) + '<div class="what">' +
+      '<div class="t">' + (m.cancelled ? '<span class="tag cancel">Canceled</span>' : '') + esc(m.body) + '</div>' +
+      (title ? '<div class="m">' + esc(title) + '</div>' : '') + '<div class="m">' + esc(meta) + '</div>' +
+      (m.address ? '<div class="m">' + esc(m.address) + '</div>' : '') +
+      (links.length ? '<div class="links">' + links.join('') + '</div>' : '') + agenda(m) + '</div></div></div>';
+  }
+
+  function press(id, v) {
+    document.querySelectorAll('#' + id + ' button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === v)); });
+  }
+
+  function render() {
+    press('when', st.when); press('gov', st.gov);
+    var t = PH.today();
+    var items = all.filter(function (m) {
+      if (st.gov && m.jurisdiction !== st.gov) return false;
+      if (st.body && m.body !== st.body) return false;
+      return st.when === 'upcoming' ? m.date >= t : m.date < t;
+    });
+    if (st.when === 'past') items = items.slice().reverse();
+    var bodies = {};
+    all.forEach(function (m) { if (!st.gov || m.jurisdiction === st.gov) bodies[m.body] = 1; });
+    var sel = document.getElementById('body');
+    sel.innerHTML = '<option value="">Every board</option>' + Object.keys(bodies).sort().map(function (b) {
+      return '<option' + (b === st.body ? ' selected' : '') + '>' + esc(b) + '</option>';
+    }).join('');
+    document.getElementById('count').textContent = items.length + (items.length === 1 ? ' meeting' : ' meetings');
+    document.getElementById('list').innerHTML = items.length ? items.map(card).join('<div class="gap"></div>') :
+      '<div class="empty">No meetings match.</div>';
+    PH.setParams({ when: st.when === 'upcoming' ? null : st.when, gov: st.gov || null, body: st.body || null, id: st.open || null });
+  }
+
+  document.querySelectorAll('#when button').forEach(function (b) { b.addEventListener('click', function () { st.when = b.dataset.v; render(); }); });
+  document.querySelectorAll('#gov button').forEach(function (b) { b.addEventListener('click', function () { st.gov = b.dataset.v; st.body = ''; render(); }); });
+  document.getElementById('body').addEventListener('change', function (ev) { st.body = ev.target.value; render(); });
+
+  var p = PH.params();
+  ['when', 'gov', 'body'].forEach(function (k) { if (p.get(k)) st[k] = p.get(k); });
+
+  PH.load('meetings').then(function (data) {
+    all = data.meetings;
+    var id = p.get('id'), hit = all.filter(function (m) { return m.id === id; })[0];
+    if (hit) { st.open = id; st.when = hit.date >= PH.today() ? 'upcoming' : 'past'; st.gov = ''; st.body = ''; }
+    render();
+    if (hit) { var el = document.getElementById('m-' + id); if (el) el.scrollIntoView({ block: 'start' }); }
+    PH.footer(data.sources, data.generated);
+  }).catch(function () {
+    document.getElementById('list').innerHTML = '<div class="empty">Couldn’t load meetings. Refresh to try again.</div>';
+    PH.footer([], null);
+  });
+})();
+</script>
+</body>
+</html>

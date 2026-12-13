@@ -1,0 +1,4 @@
+{
+ "_readme": "Hand-edited. Up to 3 items show on the home page, in this order. Each needs title and url; dek, kicker and image are optional. Optional start/end (ISO 8601 with offset, e.g. 2026-12-20T00:00:00-05:00) schedule when an item appears and disappears. The nightly build copies the active ones into home.json.",
+ "items": []
+}

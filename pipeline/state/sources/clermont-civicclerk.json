@@ -1,0 +1,392 @@
+{
+ "fetched": "2026-12-13T16:34:20-05:00",
+ "items": [
+  {
+   "id": "clermont-1730",
+   "jurisdiction": "Clermont",
+   "body": "City Council",
+   "title": "City Council Meeting",
+   "date": "2026-10-27",
+   "time": "3:00 PM",
+   "sort": "2026-10-27T15:00:00-04:00",
+   "address": "685 W. Montrose Street, Clermont",
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1730/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5846,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5847,plainText=false)",
+   "items": [],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1769",
+   "jurisdiction": "Clermont",
+   "body": "Planning & Zoning Commission",
+   "title": "Planning and Zoning Commission",
+   "date": "2026-11-03",
+   "time": "6:30 PM",
+   "sort": "2026-11-03T18:30:00-05:00",
+   "address": null,
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1769/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5849,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5851,plainText=false)",
+   "items": [
+    {
+     "section": "Minutes",
+     "items": [
+      "Approval of the October 6, 2026 Planning and Zoning Commission meeting minutes",
+      "Approval of the October 12, 2026 Special Planning and Zoning Commission meeting minutes"
+     ],
+     "more": 0
+    },
+    {
+     "section": "New business",
+     "items": [
+      "Resolution No. 2026-042R Fine Ink Studios Conditional Use Permit",
+      "Resolution No. 2026-043R WITHDRAWN Pups Pub Conditional Use Permit",
+      "Ordinance No. 2026-038 Johns Lake Auto Small-scale Comprehensive Plan Amendment",
+      "Ordinance No. 2026-039 Johns Lake Auto Rezoning",
+      "Resolution 2026-044R Johns Lake Auto Conditional Use Permit",
+      "Ordinance No. 2026-041 Hartle Hills Small-scale Comprehensive Plan Amendment",
+      "Ordinance No. 2026-042 Hartle Hills Rezoning"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Discussion of non-agenda items",
+     "items": [],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1847",
+   "jurisdiction": "Clermont",
+   "body": "Community Redevelopment Agency",
+   "title": "Community Redevelopment Agency (CRA) Meeting",
+   "date": "2026-11-10",
+   "time": "1:30 PM",
+   "sort": "2026-11-10T13:30:00-05:00",
+   "address": null,
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1847/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5856,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5857,plainText=false)",
+   "items": [
+    {
+     "section": "New business",
+     "items": [
+      "Main Street Agreement",
+      "Update from Groups",
+      "Downtown Master Plan Update"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1718",
+   "jurisdiction": "Clermont",
+   "body": "City Council",
+   "title": "City Council Meeting",
+   "date": "2026-11-10",
+   "time": "3:00 PM",
+   "sort": "2026-11-10T15:00:00-05:00",
+   "address": "685 W. Montrose Street, Clermont",
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1718/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5854,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5855,plainText=false)",
+   "items": [
+    {
+     "section": "Presentations",
+     "items": [
+      "Employee of the Quarter",
+      "Annual Investment Review Presentation"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Consent agenda",
+     "items": [
+      "​Meeting Minutes",
+      "Addendum to First Amended Interlocal Agreement School Facilities Planning and Siting",
+      "Resolution No. 2026-046R FYE 2026 Amend Budget",
+      "RFQ Evaluation On-Call Professional Consult Svcs.",
+      "Piggyback Term Contract Fire Station No. 2",
+      "Piggyback Term Contract SCADA Services",
+      "Sommer Sports",
+      "Clermont Main Street",
+      "Clermont Special Events"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Unfinished business",
+     "items": [
+      "Ordinance No. 2026-025 Final",
+      "Resolution 2026-022R ​",
+      "Ordinance No. 2026-006 Final Oakley Seaver Recreation SSCPA",
+      "Ordinance No. 2026-007 Final Oakley Seaver Recreation Rezone",
+      "Ordinance No. 2026-033 Final Clermont West - Fox Hill Annexation",
+      "Ordinance No. 2026-034 Final Clermont West - Fox Hill SSCPA",
+      "Ordinance No. 2026-035 Final Clermont West - Fox Hill Rezoning"
+     ],
+     "more": 0
+    },
+    {
+     "section": "New business",
+     "items": [
+      "Resolution No. 2026-042R Fine Ink Studios CUP",
+      "Unsolicited Proposal ARC Multi-Use Recreational Center",
+      "Ordinance No. 2026-037 Intro John's Lake Auto Annexation",
+      "Ordinance No. 2026-038 Intro Johns Lake Auto Small-scale Comprehensive Plan Amendment",
+      "Ordinance No. 2026-039 Intro Johns Lake Auto Rezoning",
+      "Ordinance No. 2026-040 Hartle Hills Intro Annex",
+      "Ordinance No. 2026-041 Hartle Hills I ntro Small-scale Comprehensive Plan Amendment",
+      "Ordinance No. 2026-042 Hartle Hills Intro Rezoning"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1807",
+   "jurisdiction": "Clermont",
+   "body": "Code Enforcement Board",
+   "title": "Code Enforcement Board Hearing",
+   "date": "2026-11-16",
+   "time": "6:00 PM",
+   "sort": "2026-11-16T18:00:00-05:00",
+   "address": null,
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1807/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5864,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5865,plainText=false)",
+   "items": [
+    {
+     "section": "Minutes",
+     "items": [
+      "Approval of the September 21, 2026 Code Enforcement Board meeting minutes"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Opening statement",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Swearing in witnesses",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Agenda",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Other business",
+     "items": [
+      "26-000185 Cortez"
+     ],
+     "more": 0
+    },
+    {
+     "section": "New business",
+     "items": [
+      "C2609-0009 Snodrass"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1875",
+   "jurisdiction": "Clermont",
+   "body": "Police Officers Retirement Plan Board of Trustees",
+   "title": "Police Officers Pension Board of Trustees",
+   "date": "2026-12-02",
+   "time": "9:00 AM",
+   "sort": "2026-12-02T09:00:00-05:00",
+   "address": "Council Chambers, Clermont",
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1875/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5871,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5872,plainText=false)",
+   "items": [
+    {
+     "section": "Approval of minutes",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Benefit approvals",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Interim financial statement",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Approval of expenses",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Other business",
+     "items": [],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1874",
+   "jurisdiction": "Clermont",
+   "body": "Firefighters Retirement Plan Board of Trustees",
+   "title": "Firefighters Pension Board of Trustees",
+   "date": "2026-12-02",
+   "time": "11:00 AM",
+   "sort": "2026-12-02T11:00:00-05:00",
+   "address": "Council Chambers, Clermont",
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1874/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5873,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5874,plainText=false)",
+   "items": [
+    {
+     "section": "Approval of minutes",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Benefit approvals",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Interim financial statement",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Approval of expenses",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Other business",
+     "items": [],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1873",
+   "jurisdiction": "Clermont",
+   "body": "Community Redevelopment Agency",
+   "title": "Community Redevelopment Agency (CRA) Meeting",
+   "date": "2026-12-08",
+   "time": "2:00 PM",
+   "sort": "2026-12-08T14:00:00-05:00",
+   "address": null,
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1873/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5887,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5888,plainText=false)",
+   "items": [
+    {
+     "section": "New business",
+     "items": [
+      "Meeting Minutes",
+      "Comprehensive Agreement 650 West Montrose Street"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1719",
+   "jurisdiction": "Clermont",
+   "body": "City Council",
+   "title": "City Council Meeting",
+   "date": "2026-12-08",
+   "time": "3:00 PM",
+   "sort": "2026-12-08T15:00:00-05:00",
+   "address": "685 W. Montrose Street, Clermont",
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1719/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5893,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5894,plainText=false)",
+   "items": [
+    {
+     "section": "Election results acceptance",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Administration of oath of office of elected officials for seats 1, 3 & 5",
+     "items": [],
+     "more": 0
+    },
+    {
+     "section": "Presentations",
+     "items": [
+      "Quarterly Budget Report",
+      "Independent Investigative Services RFQ Status Update"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Consent agenda",
+     "items": [
+      "​Council Meeting Minutes",
+      "Council Meeting Calendar Approval",
+      "​Board Appointment",
+      "Surplus Request",
+      "Resolution No. 2026-047R",
+      "Task Order Approval Pavement Assessment of City Roadways",
+      "Task Order Approval and ​Budget Amendment McKinney Park Community Center",
+      "Bid Award Vehicle Purchase",
+      "Bid Award Purchase and Delivery of Zero Turn Mowers",
+      "Piggyback Purchase Police K9 Vehicles",
+      "Bid Award Tire Supply and Roadside Services",
+      "Piggyback Term Contract Emergency Analytics Software"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Unfinished business",
+     "items": [
+      "Comprehensive Agreement 650 West Montrose Street",
+      "Bid Award, Agreement and Budget Amendment Meet Us in the Middle Presentation",
+      "Bishop Field Update",
+      "RFQ Ranking Results and Award and Budget Amendment TABLE",
+      "Ordinance No. 2026-040 Hartle Hills Annex Final",
+      "Ordinance No. 2026-041 Hartle Hills Final Small-scale Comprehensive Plan Amendment",
+      "Ordinance No. 2026-042 Final Hartle Hills Rezoning"
+     ],
+     "more": 0
+    },
+    {
+     "section": "New business",
+     "items": [
+      "Board Appointments"
+     ],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  }
+ ]
+}

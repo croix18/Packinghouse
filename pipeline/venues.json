@@ -1,0 +1,8 @@
+[
+ {"name": "Cooper Memorial Library", "match": ["cooper memorial library"], "address": "2525 Oakley Seaver Dr"},
+ {"name": "Clermont Performing Arts Center", "match": ["performing arts center"], "address": "3700 S US Hwy 27"},
+ {"name": "Clermont Arts & Recreation Center", "match": ["arts & recreation center", "arts and recreation center", "arts & rec"], "address": "3700 S US Hwy 27"},
+ {"name": "Clermont City Hall", "match": ["clermont city hall", "city hall"], "address": "685 W Montrose St"},
+ {"name": "Waterfront Park", "match": ["waterfront park"], "address": "330 3rd St"},
+ {"name": "Clermont Historic Village", "match": ["historic village"], "address": "490 West Ave"}
+]
