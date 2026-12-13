@@ -236,7 +236,8 @@ def civicclerk(which, days_back=60, days_ahead=200, detail_days=45):
             cancelled = bool(re.search(r"cancel", title, re.I))
             out.append({
                 "id": slug(f"{which}-{r['id']}"),
-                "jurisdiction": conf["jurisdiction"],
+                # the School Board streams its regular meetings through the county's portal; they are the schools' meetings
+                "jurisdiction": "Lake County Schools" if category == "Lake County Schools" else conf["jurisdiction"],
                 "body": body,
                 "title": re.sub(r"\s*[-–]?\s*cancel+ed\s*$", "", title, flags=re.I),
                 "date": start.date().isoformat(),
@@ -291,5 +292,5 @@ MEETING_SOURCES = [
     {"key": "clermont-calendar", "name": "City of Clermont meeting calendar", "url": "https://www.clermontfl.gov/calendar.aspx",
      "fetch": city_meeting_schedule},
     {"key": "lake-civicclerk", "name": "Lake County (CivicClerk)", "url": "https://lakecountyfl.portal.civicclerk.com/",
-     "fetch": civicclerk("lake", days_back=30, days_ahead=120)},
+     "fetch": civicclerk("lake", days_back=130, days_ahead=200)},
 ]

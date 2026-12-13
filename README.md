@@ -1,6 +1,6 @@
 # The Packinghouse
 
-Events, classes and public meetings in Clermont, Florida. The name, the newsletter (*Gem of the Hills*) and the funnies
+Events, classes, public meetings and Lake County Schools in Clermont, Florida. The name, the newsletter (*Gem of the Hills*) and the funnies
 (*the Minnehahas*) come from the Clermont Citrus Growers Association: its 1922 packinghouse shipped fruit under the
 "Gem of the Hills" and "Minnehaha" labels.
 
@@ -11,14 +11,18 @@ server code. Cloudflare deploys `main` on every push (Workers Builds, `wrangler.
 
 | Path | What it is |
 | --- | --- |
-| `site/` | Everything public. `index.html`, `events.html`, `meetings.html`, `404.html`, `assets/` (styles, the shared `ph.js`, fonts, Leaflet 1.9.4 vendored) |
+| `site/` | Everything public. `index.html`, `events.html`, `meetings.html`, `schools.html`, `404.html`, `assets/` (styles, the shared `ph.js`, fonts, Leaflet 1.9.4 vendored) |
 | `site/data/events.json` | Every event and program from yesterday through 180 days ahead, merged from the four event sources |
 | `site/data/meetings.json` | City and county meetings from 60 days back to a year ahead, with agenda files and agenda items |
+| `site/data/schools.json` | The district calendar's coming days, every school (grades, enrollment, address, site), six weeks of school and district announcements, the district's recent videos |
 | `site/data/home.json` | What the home page shows, precomputed: this week's events, the next meetings, the latest agenda, featured items |
 | `site/data/featured.json` | **Edited by hand.** Up to 3 featured items for the home page, with optional start/end times |
 | `pipeline/build.py` | The build: runs every source, merges, places events on the map, writes `site/data/` |
 | `pipeline/sources.py` | One function per source; the order of `EVENT_SOURCES` is the order of trust when two list the same event |
 | `pipeline/geocode.py` | Coordinates from Lake County's public address points, cached in `pipeline/state/geocode.json` |
+| `pipeline/schools.py` | Lake County Schools: school and district events, live feeds, BoardDocs agendas, YouTube |
+| `pipeline/schools_ref.json` | The 50 schools: their ids on the district's school platform joined to the federal school directory. Rebuild yearly with `tools/refresh_schools.py` |
+| `pipeline/school_calendar.json` | **Typed by hand** from the district's 2026–27 student calendar PDF. Replace when the 2027–28 calendar is approved |
 | `pipeline/venues.json` | Venues the feeds name without a street address (Cooper Memorial Library, the Arts & Recreation Center…) |
 | `pipeline/state/` | Not served. Each source's last good copy (`sources/`), the geocode cache and `run.json`, the last run's report |
 | `tools/contrast.py` | Checks every text colour against its surfaces in both themes (≥ 4.5:1); run it after changing a token |
@@ -35,6 +39,21 @@ server code. Cloudflare deploys `main` on every push (Workers Builds, `wrangler.
 | City of Clermont meetings (CivicClerk) | `clermontfl.api.civicclerk.com/v1/Events` | Agenda, packet and minutes PDFs and the agenda items |
 | City of Clermont meeting calendar | iCal, `catID=26` | Meetings scheduled beyond what CivicClerk has posted |
 | Lake County (CivicClerk) | `lakecountyfl.api.civicclerk.com/v1/Events` | County Commission, School Board, Water Authority, CRA |
+
+**Lake County Schools** (Dec 13, 2026, Croix: *"I also want as much school and school board data that can possibly be found"*):
+
+| Source | Feed | Notes |
+| --- | --- | --- |
+| The district's and South Lake schools' events | `thrillshare.com/api/v4/o/<org>/cms/events` | What each school site's Events page reads. Calendar repeats (winter break, grading periods) are dropped: `school_calendar.json` says them once. Athletics come through here where a school posts them (South Lake High does) |
+| Every school's and the district's announcements | `thrillshare.com/api/v4/o/<org>/cms/live_feeds` | Six weeks, all 50 schools. The district sends each school its own copy of a post (366 copies of 27 posts in 45 days); kept once, credited to the district |
+| School Board agendas | BoardDocs `go.boarddocs.com/fla/lake`, `BD-GetMeetingsList` and `BD-GetAgenda` | Every agenda item for meetings 60 days either side of today; the meeting's page links to BoardDocs |
+| School Board meeting times and rooms, bargaining sessions, Education Foundation | The district's events (org 19157) and Lake County's CivicClerk | The county portal lists the board's regular meetings a year ahead; BoardDocs' copy wins when both have a date |
+| Videos | YouTube feed of `@lakeschools` | Board meetings and workshops are matched to their meeting by the date in the title |
+| The school list | `schools_ref.json` (see above) | Enrollment is 2023–24, the newest federal year |
+
+Not included: **school grades** (FLDOE's site turns away scripts; send its "School Grades (Excel)" file once a year and it
+can be added to `schools_ref.json`) and **MaxPreps** schedules (its terms forbid copying). Every request carries the
+PackinghouseBot User-Agent; a source that refuses it is left out, not worked around.
 
 CivicClerk stores local wall-clock times with a "Z" on the end: the Dec 8, 2026 council meeting is `15:00:00Z` in the API
 and 3:00 PM on its agenda. The build reads those times as Eastern.

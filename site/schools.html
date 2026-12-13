@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>try{var m=localStorage.getItem('packinghouse.theme');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-theme',m)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Schools · The Packinghouse</title>
+<meta name="description" content="Lake County Schools in South Lake: the calendar, the School Board and its agendas, school announcements and events.">
+<meta name="theme-color" content="#FBF7EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/ph.css">
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <a class="mark" href="./">The Packinghouse</a>
+  <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings">Meetings</a><a href="schools" aria-current="page">Schools</a></nav>
+</div></header>
+
+<main>
+  <h1 class="page-h">Schools</h1>
+  <div class="tools">
+    <label class="sr" for="school">School</label>
+    <select class="field" id="school"><option value="">All South Lake schools</option></select>
+  </div>
+
+  <div class="two">
+    <section class="sec" aria-labelledby="newsH">
+      <div class="sec-h"><h2 id="newsH">Announcements</h2>
+        <div class="seg seg-sm" role="group" aria-label="From" id="from">
+          <button type="button" data-v="">All</button><button type="button" data-v="district">District</button><button type="button" data-v="schools">Schools</button>
+        </div>
+      </div>
+      <div class="card" id="posts"><div class="row muted">Loading…</div></div>
+    </section>
+
+    <div>
+      <section class="sec" aria-labelledby="calH">
+        <div class="sec-h"><h2 id="calH">Calendar</h2><span class="more muted" id="calYear"></span></div>
+        <div class="card" id="cal"></div>
+      </section>
+      <section class="sec" aria-labelledby="boardH">
+        <div class="sec-h"><h2 id="boardH">School Board</h2><a class="more" href="meetings?gov=Lake%20County%20Schools">All school meetings</a></div>
+        <div id="board"></div>
+      </section>
+      <section class="sec" aria-labelledby="upH">
+        <div class="sec-h"><h2 id="upH">At school this month</h2><a class="more" href="events?kind=school">All school events</a></div>
+        <div class="card" id="upcoming"></div>
+      </section>
+      <section class="sec" aria-labelledby="vidH">
+        <div class="sec-h"><h2 id="vidH">Videos</h2><a class="more" href="https://www.youtube.com/@lakeschools" rel="noopener">Channel</a></div>
+        <div class="card" id="videos"></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="sec" aria-labelledby="dirH">
+    <div class="sec-h"><h2 id="dirH">South Lake schools</h2><span class="more muted" id="dirNote"></span></div>
+    <div class="card dir" id="dir"></div>
+    <details class="others"><summary>Every other Lake County school</summary><div class="card dir" id="dirOther"></div></details>
+  </section>
+</main>
+<footer></footer>
+
+<script src="assets/ph.js"></script>
+<script>
+(function () {
+  'use strict';
+  var esc = PH.esc;
+  var KEY = 'packinghouse.school';
+  var data = null, events = [], meetings = [];
+  var st = { school: '', from: '', shown: 25 };
+  try { st.school = localStorage.getItem(KEY) || ''; } catch (e) { /* private mode */ }
+
+  function schoolBy(alias) { return data.schools.filter(function (s) { return s.alias === alias; })[0]; }
+
+  function range(d) {
+    return d.end ? PH.short(d.date) + ' – ' + PH.short(d.end) : PH.long(d.date);
+  }
+
+  function renderCalendar() {
+    document.getElementById('calYear').textContent = data.calendar.year || '';
+    var days = data.calendar.days.slice(0, 6);
+    document.getElementById('cal').innerHTML = days.length ? days.map(function (d) {
+      return '<div class="row">' + PH.when(d.date) + '<div class="what"><div class="t">' +
+        (d.kind === 'off' ? '<span class="tag">No school</span>' : '') + esc(d.title) + '</div><div class="m">' + esc(range(d)) +
+        '</div></div></div>';
+    }).join('') : '<div class="row muted">The 2026–27 school year is over.</div>';
+  }
+
+  function agendaList(m) {
+    if (!m.items || !m.items.length) return '';
+    var n = m.items.reduce(function (a, s) { return a + s.items.length; }, 0);
+    return '<details class="agenda"><summary>' + n + ' agenda items</summary>' + m.items.map(function (s) {
+      return '<h3>' + esc(s.section) + '</h3><ul>' + s.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') +
+        (s.more ? '<li class="muted">and ' + s.more + ' more</li>' : '') + '</ul>';
+    }).join('') + '</details>';
+  }
+
+  function renderBoard() {
+    var t = PH.today();
+    var next = meetings.filter(function (m) { return m.jurisdiction === 'Lake County Schools' && m.date >= t && !m.cancelled; });
+    var past = meetings.filter(function (m) { return m.jurisdiction === 'Lake County Schools' && m.date < t && m.body.indexOf('School Board') === 0; }).reverse();
+    var lead = next.filter(function (m) { return m.body.indexOf('School Board') === 0; })[0];
+    var html = '';
+    if (lead) {
+      var links = [];
+      if (lead.page_url) links.push('<a href="' + esc(lead.page_url) + '" rel="noopener">BoardDocs</a>');
+      if (lead.video_url) links.push('<a href="' + esc(lead.video_url) + '" rel="noopener">Video</a>');
+      html += '<div class="card mt"><div class="mt-top">' + PH.when(lead.date) + '<div class="what"><div class="t">' + esc(lead.body) +
+        '</div><div class="m">' + esc([PH.short(lead.date), lead.time].filter(Boolean).join(' · ')) + '</div>' +
+        (lead.address ? '<div class="m">' + esc(lead.address) + '</div>' : '') +
+        (links.length ? '<div class="links">' + links.join('') + '</div>' : '') + agendaList(lead) + '</div></div></div>';
+    }
+    var others = next.filter(function (m) { return m !== lead; }).slice(0, 4);
+    if (others.length) {
+      html += '<div class="card stack">' + others.map(function (m) {
+        return '<a class="row" href="meetings?id=' + encodeURIComponent(m.id) + '">' + PH.when(m.date) + '<div class="what"><div class="t">' +
+          esc(m.body) + '</div><div class="m">' + esc([m.time, m.address].filter(Boolean).join(' · ')) + '</div></div></a>';
+      }).join('') + '</div>';
+    }
+    var last = past[0];
+    if (last) {
+      html += '<div class="card stack"><a class="row" href="meetings?id=' + encodeURIComponent(last.id) + '">' + PH.when(last.date) +
+        '<div class="what"><div class="t">Last meeting: ' + esc(last.body) + '</div><div class="m">' +
+        (last.items && last.items.length ? last.items.reduce(function (a, s) { return a + s.items.length; }, 0) + ' agenda items' : '') +
+        (last.video_url ? (last.items && last.items.length ? ' · ' : '') + 'Video posted' : '') + '</div></div></a></div>';
+    }
+    document.getElementById('board').innerHTML = html || '<div class="empty">No School Board meetings scheduled.</div>';
+  }
+
+  function postRow(p) {
+    var from = p.district ? 'Lake County Schools' : p.author;
+    var where = !p.district && p.seen_at.length === 1 ? schoolBy(p.seen_at[0]) : null;
+    var meta = [PH.short(p.date), where && where.name !== from ? where.name : ''].filter(Boolean).join(' · ');
+    var long = p.text.length > 260;
+    return '<div class="row post">' + '<div class="what"><div class="t">' + esc(from) + '</div><div class="m">' + esc(meta) + '</div>' +
+      '<p class="ptext' + (long ? ' clamp' : '') + '">' + esc(p.text) + '</p>' +
+      '<div class="links">' + (long ? '<button type="button" class="linkbtn more-text">More</button>' : '') +
+      (p.link ? '<a href="' + esc(p.link) + '" rel="noopener">Link</a>' : '') + '<a href="' + esc(p.page) + '" rel="noopener">Live feed</a></div></div>' +
+      (p.image ? '<img class="thumb" src="' + esc(p.image) + '" alt="" loading="lazy">' : '') + '</div>';
+  }
+
+  function renderPosts() {
+    var alias = st.school;
+    var south = data.schools.filter(function (s) { return s.area === 'South Lake'; }).map(function (s) { return s.alias; });
+    var list = data.posts.filter(function (p) {
+      if (st.from === 'district' && !p.district) return false;
+      if (st.from === 'schools' && p.district) return false;
+      if (p.district) return true;
+      return p.seen_at.some(function (a) { return alias ? a === alias : south.indexOf(a) !== -1; });
+    });
+    var el = document.getElementById('posts');
+    el.innerHTML = list.length ? list.slice(0, st.shown).map(postRow).join('') +
+      (list.length > st.shown ? '<div class="morewrap pad"><button type="button" class="morebtn" id="morePosts">Show more</button></div>' : '') :
+      '<div class="row muted">No announcements in the last six weeks.</div>';
+    var more = document.getElementById('morePosts');
+    if (more) more.addEventListener('click', function () { st.shown += 25; renderPosts(); });
+    document.querySelectorAll('#from button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === st.from)); });
+  }
+
+  function renderUpcoming() {
+    var t = PH.today(), end = PH.addDays(t, 30), s = st.school ? schoolBy(st.school) : null;
+    var list = events.filter(function (e) {
+      if (e.kind !== 'school' || e.date > end || (e.end_date || e.date) < t) return false;
+      return !s || (e.schools || []).indexOf(s.name) !== -1;
+    }).slice(0, 12);
+    document.getElementById('upcoming').innerHTML = list.length ? list.map(function (e) {
+      return '<a class="row" href="events?id=' + encodeURIComponent(e.id) + '">' + PH.when(e.date) + '<div class="what"><div class="t">' +
+        esc(e.title) + '</div><div class="m">' + esc([e.time, (e.schools || []).join(', ')].filter(Boolean).join(' · ')) + '</div></div></a>';
+    }).join('') : '<div class="row muted">' + (s ? esc(s.name) + ' has nothing on its calendar this month.' : 'Nothing on the schools’ calendars this month.') + '</div>';
+  }
+
+  function renderVideos() {
+    var v = data.videos.slice(0, 6);
+    document.getElementById('videos').innerHTML = v.length ? v.map(function (x) {
+      return '<a class="row" href="' + esc(x.url) + '" rel="noopener"><div class="what"><div class="t">' + esc(x.title) + '</div><div class="m">' +
+        esc(PH.short(x.published)) + '</div></div></a>';
+    }).join('') : '<div class="row muted">No recent videos.</div>';
+  }
+
+  function dirRow(s) {
+    var facts = [s.level === 'Other' ? '' : s.level, s.grades ? 'Grades ' + s.grades : '', s.enrollment ? s.enrollment.toLocaleString() + ' students' : '',
+      s.charter ? 'Charter' : ''].filter(Boolean).join(' · ');
+    return '<div class="row"><div class="what"><div class="t"><a href="' + esc(s.url) + '" rel="noopener">' + esc(s.name) + '</a></div>' +
+      '<div class="m">' + esc(facts) + '</div><div class="m">' + esc([s.address, s.city].filter(Boolean).join(', ')) + '</div></div>' +
+      '<div class="side muted">' + (s.events ? s.events + (s.events === 1 ? ' event' : ' events') : '') + '</div></div>';
+  }
+
+  function renderDir() {
+    var south = data.schools.filter(function (s) { return s.area === 'South Lake'; });
+    var other = data.schools.filter(function (s) { return s.area !== 'South Lake'; });
+    document.getElementById('dir').innerHTML = south.map(dirRow).join('');
+    document.getElementById('dirOther').innerHTML = other.map(dirRow).join('');
+    document.getElementById('dirNote').textContent = 'Enrollment 2023–24';
+  }
+
+  function renderPicker() {
+    var sel = document.getElementById('school');
+    var south = data.schools.filter(function (s) { return s.area === 'South Lake'; });
+    var other = data.schools.filter(function (s) { return s.area !== 'South Lake'; });
+    sel.innerHTML = '<option value="">All South Lake schools</option><optgroup label="South Lake">' + south.map(function (s) {
+      return '<option value="' + esc(s.alias) + '">' + esc(s.name) + '</option>';
+    }).join('') + '</optgroup><optgroup label="Elsewhere in Lake County">' + other.map(function (s) {
+      return '<option value="' + esc(s.alias) + '">' + esc(s.name) + '</option>';
+    }).join('') + '</optgroup>';
+    if (st.school && !schoolBy(st.school)) st.school = '';
+    sel.value = st.school;
+  }
+
+  function render() { renderPosts(); renderUpcoming(); }
+
+  document.getElementById('school').addEventListener('change', function (ev) {
+    st.school = ev.target.value; st.shown = 25;
+    try { if (st.school) localStorage.setItem(KEY, st.school); else localStorage.removeItem(KEY); } catch (e) { /* private mode */ }
+    render();
+  });
+  document.querySelectorAll('#from button').forEach(function (b) {
+    b.addEventListener('click', function () { st.from = b.dataset.v; st.shown = 25; renderPosts(); });
+  });
+  document.getElementById('posts').addEventListener('click', function (ev) {
+    var b = ev.target.closest('.more-text'); if (!b) return;
+    var p = b.closest('.post').querySelector('.ptext');
+    p.classList.toggle('clamp'); b.textContent = p.classList.contains('clamp') ? 'More' : 'Less';
+  });
+
+  Promise.all([PH.load('schools'), PH.load('events'), PH.load('meetings')]).then(function (r) {
+    data = r[0]; events = r[1].events; meetings = r[2].meetings;
+    renderPicker(); renderCalendar(); renderBoard(); renderVideos(); renderDir(); render();
+    PH.footer(data.sources, data.generated);
+  }).catch(function () {
+    document.getElementById('posts').innerHTML = '<div class="row muted">Couldn’t load the schools’ data. Refresh to try again.</div>';
+    PH.footer([], null);
+  });
+})();
+</script>
+</body>
+</html>

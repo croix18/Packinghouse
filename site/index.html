@@ -14,7 +14,7 @@
 <body>
 <header class="bar"><div class="bar-in">
   <a class="mark" href="./">The Packinghouse</a>
-  <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings">Meetings</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings">Meetings</a><a href="schools">Schools</a></nav>
 </div></header>
 
 <main>
@@ -30,6 +30,10 @@
     <section class="sec" aria-labelledby="meetH">
       <div class="sec-h"><h2 id="meetH">Public meetings</h2><a class="more" href="meetings">All meetings</a></div>
       <div class="card" id="meet"><div class="row muted">Loading…</div></div>
+      <div id="schoolsBox" hidden>
+        <div class="sec-h latest-h"><h2>Schools</h2><a class="more" href="schools">Schools page</a></div>
+        <div class="card" id="schoolsCard"></div>
+      </div>
       <div id="latest"></div>
     </section>
   </div>
@@ -52,7 +56,7 @@
   }
 
   function meetingRow(m) {
-    var meta = [m.jurisdiction === 'Clermont' ? 'City of Clermont' : 'Lake County', m.time].filter(Boolean).join(' · ');
+    var meta = [PH.who(m.jurisdiction), m.time].filter(Boolean).join(' · ');
     return '<a class="row" href="meetings?id=' + encodeURIComponent(m.id) + '">' + PH.when(m.date) +
       '<div class="what"><div class="t">' + esc(m.body) + '</div><div class="m">' + esc(meta) +
       (m.agenda_url ? ' · Agenda posted' : '') + '</div></div></a>';
@@ -80,6 +84,34 @@
       '</div><div class="agenda flush">' + body + '</div></div>';
   }
 
+  function schoolsCard(s) {
+    if (!s) return;
+    var rows = [];
+    var dated = [];
+    if (s.next_off) dated.push(['off', s.next_off.date]);
+    if (s.board) dated.push(['board', s.board.date]);
+    dated.sort(function (a, b) { return a[1] < b[1] ? -1 : 1; });
+    var order = dated.map(function (d) { return d[0]; });
+    if (s.next_off) {
+      rows.push('<a class="row" href="schools">' + PH.when(s.next_off.date) + '<div class="what"><div class="t"><span class="tag">No school</span>' +
+        esc(s.next_off.title) + '</div><div class="m">' + esc(s.next_off.end ? PH.short(s.next_off.date) + ' – ' + PH.short(s.next_off.end) : PH.long(s.next_off.date)) +
+        '</div></div></a>');
+    }
+    if (s.board) {
+      rows.push('<a class="row" href="meetings?id=' + encodeURIComponent(s.board.id) + '">' + PH.when(s.board.date) + '<div class="what"><div class="t">' +
+        esc(s.board.body) + '</div><div class="m">' + esc(['Lake County Schools', s.board.time, s.board.items ? s.board.items + ' agenda items' : ''].filter(Boolean).join(' · ')) +
+        '</div></div></a>');
+    }
+    if (order[0] === 'board' && rows.length === 2) rows.reverse();
+    if (s.post) {
+      rows.push('<a class="row" href="schools"><div class="what"><div class="t">Lake County Schools · ' + esc(PH.short(s.post.date)) +
+        '</div><p class="ptext clamp2">' + esc(s.post.text) + '</p></div></a>');
+    }
+    if (!rows.length) return;
+    document.getElementById('schoolsCard').innerHTML = rows.join('');
+    document.getElementById('schoolsBox').hidden = false;
+  }
+
   PH.load('home').then(function (h) {
     featured(h.featured);
     var week = document.getElementById('week');
@@ -91,6 +123,7 @@
     var meet = document.getElementById('meet');
     meet.innerHTML = h.meetings.length ? h.meetings.map(meetingRow).join('') : '<div class="row muted">No meetings scheduled.</div>';
     latest(h.latest_agenda);
+    schoolsCard(h.schools);
     PH.footer(h.sources, h.generated);
   }).catch(function () {
     document.getElementById('week').innerHTML = '<div class="row muted">Couldn’t load this week’s listings. Refresh to try again.</div>';

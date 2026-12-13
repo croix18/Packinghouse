@@ -15,7 +15,7 @@
 <body>
 <header class="bar"><div class="bar-in">
   <a class="mark" href="./">The Packinghouse</a>
-  <nav class="nav" aria-label="Sections"><a href="events" aria-current="page">Events</a><a href="meetings">Meetings</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="events" aria-current="page">Events</a><a href="meetings">Meetings</a><a href="schools">Schools</a></nav>
 </div></header>
 
 <main>
@@ -23,7 +23,7 @@
 
   <div class="tools">
     <div class="seg" role="group" aria-label="What to show" id="kind">
-      <button type="button" data-v="event">Events</button><button type="button" data-v="program">Classes &amp; programs</button><button type="button" data-v="all">All</button>
+      <button type="button" data-v="event">Events</button><button type="button" data-v="program">Classes &amp; programs</button><button type="button" data-v="school">Schools</button><button type="button" data-v="all">All</button>
     </div>
     <div class="seg" role="group" aria-label="View" id="view">
       <button type="button" data-v="list">List</button><button type="button" data-v="calendar">Calendar</button><button type="button" data-v="map">Map</button>
@@ -100,6 +100,7 @@
   }
   function row(e) {
     var where = [e.venue, e.room].filter(Boolean).join(', ');
+    if (e.schools && e.schools.length && e.schools.indexOf(e.venue) === -1) where = e.schools.join(', ') + (where ? ' · ' + where : '');
     var meta = '<span class="tag">' + esc(e.category) + '</span>' + esc(where) +
       (e.end_date ? (where ? ' · ' : '') + 'Through ' + esc(PH.short(e.end_date)) : '');
     var links = [];
@@ -265,7 +266,7 @@
     all = data.events;
     var seen = {};
     all.forEach(function (e) { seen[e.category] = 1; });
-    cats = ['Community', 'Arts & Culture', 'Family', 'Sports & Fitness', 'Classes', 'Books & Library'].filter(function (c) { return seen[c]; });
+    cats = ['Community', 'Arts & Culture', 'Family', 'Sports & Fitness', 'Classes', 'Books & Library', 'Schools'].filter(function (c) { return seen[c]; });
     var id = p.get('id');
     if (id && all.some(function (e) { return e.id === id; })) {
       var e = all.filter(function (x) { return x.id === id; })[0];

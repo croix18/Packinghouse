@@ -41,6 +41,8 @@
       '</span><span class="dy">' + PH.dnum(iso) + '</span></div>';
   };
 
+  PH.who = function (j) { return j === 'Clermont' ? 'City of Clermont' : j; };
+
   PH.load = function (name) {
     return fetch('data/' + name + '.json', { cache: 'no-cache' }).then(function (r) {
       if (!r.ok) throw new Error(name + ' ' + r.status);
@@ -57,6 +59,15 @@
     var q = p.toString();
     history.replaceState(null, '', location.pathname + (q ? '?' + q : ''));
   };
+
+  // Inside mrshaffer.org's teacher section (/teacher/packinghouse/, behind its password) the pages offer the way back
+  PH.inCockpit = /^\/teacher\/packinghouse(\/|$)/.test(location.pathname);
+  if (PH.inCockpit) {
+    document.addEventListener('DOMContentLoaded', function () {
+      var nav = document.querySelector('.nav');
+      if (nav) nav.insertAdjacentHTML('afterbegin', '<a class="to-teacher" href="/teacher/">Teacher</a>');
+    });
+  }
 
   // ---- appearance: System, Light, Dark (the choice is this device's)
   var KEY = 'packinghouse.theme';
@@ -88,7 +99,7 @@
     }) : '';
     var mode = stored();
     el.innerHTML = '<div class="foot"><p>' + (uniq.length ? 'Listings from ' + uniq.join(', ') + '. ' : '') +
-      (stamp ? 'Updated ' + PH.esc(stamp) + '.' : '') + '</p>' +
+      (stamp ? 'Updated ' + PH.esc(stamp) + '.' : '') + (PH.inCockpit ? ' <a href="/teacher/">Back to Teacher</a>' : '') + '</p>' +
       '<div class="theme" role="radiogroup" aria-label="Appearance">' +
       ['system', 'light', 'dark'].map(function (m) {
         return '<button type="button" role="radio" data-mode="' + m + '" aria-checked="' + (m === mode) + '">' +

@@ -12,6 +12,7 @@ from datetime import date, datetime, timedelta
 
 from common import SITE_DATA, STATE, SourceError, now, read_json, title_key, today, write_json
 from geocode import Geocoder
+import schools
 from sources import EVENT_SOURCES, MEETING_SOURCES
 
 EVENT_DAYS_AHEAD = 180
@@ -61,7 +62,7 @@ def place(item, geo):
     return item
 
 
-def build_events(geo, report):
+def build_events(geo, report, extra=()):
     t = today()
     last_day = t + timedelta(days=EVENT_DAYS_AHEAD)
     seen, events = {}, []
@@ -77,6 +78,13 @@ def build_events(geo, report):
                 continue
             seen[key] = True
             events.append(place(dict(ev), geo))
+    for ev in extra:  # the schools' events, already placed at their school
+        ends = date.fromisoformat(ev.get("end_date") or ev["date"])
+        key = (ev["date"], title_key(ev["title"]))
+        if ends < t or date.fromisoformat(ev["date"]) > last_day or key in seen:
+            continue
+        seen[key] = True
+        events.append(dict(ev) if ev.get("lat") is not None else place(dict(ev), geo))
     events.sort(key=lambda e: (e["sort"], e["title"]))
     return events
 
@@ -90,7 +98,7 @@ def _same_meeting(a, b):
     return len(x & y) / min(len(x), len(y)) >= 0.6
 
 
-def build_meetings(report):
+def build_meetings(report, extra=()):
     t = today()
     lo, hi = t - timedelta(days=MEETING_DAYS_BACK), t + timedelta(days=MEETING_DAYS_AHEAD)
     got = {}
@@ -105,7 +113,17 @@ def build_meetings(report):
             match["cancelled"] = match["cancelled"] or m["cancelled"]
             continue
         meetings.append(m)
-    meetings += got.get("lake-civicclerk", [])
+    # the School Board: BoardDocs (with its agendas) stands in for the county portal's bare listing of the same day
+    board = {m["date"]: m for m in extra if m["body"].startswith("School Board")}
+    for m in got.get("lake-civicclerk", []):
+        twin = board.get(m["date"]) if m["body"] == "School Board" else None
+        if twin:  # keep the county portal's time and room on BoardDocs' copy when BoardDocs has none
+            twin["time"] = twin["time"] or m["time"]
+            twin["sort"] = m["sort"] if twin["time"] == m["time"] else twin["sort"]
+            twin["address"] = twin["address"] or m["address"]
+            continue
+        meetings.append(m)
+    meetings += list(extra)
     meetings = [m for m in meetings if lo <= date.fromisoformat(m["date"]) <= hi]
     # a portal can list the same meeting twice; keep the copy with the most attached
     meetings.sort(key=lambda m: -(len(m.get("items") or []) + 2 * bool(m.get("agenda_url"))))
@@ -153,7 +171,7 @@ def build_home(events, meetings, generated):
         "generated": generated,
         "week": [{k: e.get(k) for k in keep} for e in highlights[:10]],
         "week_events": len(highlights),
-        "week_programs": len(week) - len(highlights),
+        "week_programs": sum(1 for e in week if e["kind"] == "program"),
         "meetings": [{**{k: m.get(k) for k in mkeep}, "items": sum(len(s["items"]) for s in m.get("items", []))}
                      for m in upcoming[:6]],
         "latest_agenda": ({**{k: recent[0].get(k) for k in mkeep}, "sections": [s for s in recent[0]["items"] if s["items"]][:3]} if recent else None),
@@ -164,14 +182,66 @@ def build_home(events, meetings, generated):
     }
 
 
+def build_schools(events, meetings, posts, videos, generated):
+    t = today().isoformat()
+    upcoming = {}
+    for e in events:
+        for name in e.get("schools") or []:
+            upcoming[name] = upcoming.get(name, 0) + 1
+    rows = []
+    for s in schools.SCHOOLS:
+        posts_here = sum(1 for p in posts if s["alias"] in p["seen_at"])
+        rows.append({**s, "events": upcoming.get(s["name"], 0), "posts": posts_here})
+    board = [m for m in meetings if m["jurisdiction"] == "Lake County Schools"]
+    return {
+        "generated": generated,
+        "district": schools.DISTRICT,
+        "calendar": schools.calendar(),
+        "schools": rows,
+        "posts": posts,
+        "videos": [v for v in videos if v["published"] >= (today() - timedelta(days=180)).isoformat()],
+        "board_next": [m["id"] for m in board if m["date"] >= t and not m["cancelled"]][:4],
+    }
+
+
+def school_summary(data, meetings):
+    days = data["calendar"]["days"]
+    off = next((d for d in days if d["kind"] == "off"), None)
+    nxt = next((d for d in days if d["kind"] != "off"), None)
+    board = next((m for m in meetings if m["id"] in data["board_next"] and m["body"].startswith("School Board")), None)
+    post = next((p for p in data["posts"] if p["district"]), None)
+    return {
+        "next_off": off,
+        "next_date": nxt,
+        "board": {k: board.get(k) for k in ("id", "body", "title", "date", "time")} | {
+            "items": sum(len(s["items"]) for s in board.get("items", []))} if board else None,
+        "post": {k: post[k] for k in ("id", "date", "author", "text")} if post else None,
+    }
+
+
 def main():
     generated = now().isoformat(timespec="seconds")
     report = {"generated": generated, "sources": []}
     geo = Geocoder()
+    print("schools…")
+    videos, entry = run_source({"key": "lcs-videos", "name": "Lake County Schools (YouTube)",
+                                "url": "https://www.youtube.com/@lakeschools", "fetch": schools.videos}, report)
+    report["sources"].append(entry)
+    lcs, entry = run_source({"key": "lcs-events", "name": "Lake County Schools", "url": "https://www.lake.k12.fl.us/events",
+                             "fetch": schools.events}, report)
+    report["sources"].append(entry)
+    board, entry = run_source({"key": "lcs-board", "name": "Lake County School Board (BoardDocs)",
+                               "url": "https://go.boarddocs.com/fla/lake/Board.nsf/Public",
+                               "fetch": lambda: schools.board(lcs, videos)}, report)
+    report["sources"].append(entry)
+    posts, entry = run_source({"key": "lcs-posts", "name": "Lake County Schools live feeds",
+                               "url": "https://www.lake.k12.fl.us/live-feed", "fetch": schools.posts}, report)
+    report["sources"].append(entry)
+    school_events = [e for e in lcs if not e.get("_meeting")]
     print("events…")
-    events = build_events(geo, report)
+    events = build_events(geo, report, school_events)
     print("meetings…")
-    meetings = build_meetings(report)
+    meetings = build_meetings(report, board)
     for m in meetings:
         if m.get("address"):
             m["lat"], m["lng"] = geo.locate(m["address"])
@@ -180,7 +250,11 @@ def main():
     public_sources = [{k: s.get(k) for k in ("key", "name", "url", "count", "fetched", "ok")} for s in report["sources"]]
     write_json(SITE_DATA / "events.json", {"generated": generated, "sources": public_sources, "events": events}, compact=True)
     write_json(SITE_DATA / "meetings.json", {"generated": generated, "sources": public_sources, "meetings": meetings}, compact=True)
-    write_json(SITE_DATA / "home.json", {**build_home(events, meetings, generated), "sources": public_sources}, compact=True)
+    school_data = build_schools(events, meetings, posts, videos, generated)
+    write_json(SITE_DATA / "schools.json", {**school_data, "sources": public_sources}, compact=True)
+    home = build_home(events, meetings, generated)
+    home["schools"] = school_summary(school_data, meetings)
+    write_json(SITE_DATA / "home.json", {**home, "sources": public_sources}, compact=True)
 
     report["counts"] = {"events": len(events), "meetings": len(meetings),
                         "pinned": sum(1 for e in events if e["lat"] is not None),

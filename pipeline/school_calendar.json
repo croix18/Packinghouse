@@ -1,0 +1,29 @@
+{
+ "_readme": "Lake County Schools 2026-2027 Student Calendar (180 days), board approved Jan 27, 2025, typed from the district's PDF. Kinds: first, last, off (no school for students), resume, grading (end of a grading period). Replace this file when the 2027-28 calendar is approved.",
+ "year": "2026-27",
+ "source": "https://www.lake.k12.fl.us/article/1996435",
+ "days": [
+  {"date": "2026-08-10", "kind": "first", "title": "First day of classes; first grading period begins"},
+  {"date": "2026-09-07", "kind": "off", "title": "Labor Day"},
+  {"date": "2026-09-18", "kind": "off", "title": "No school for students: teacher professional learning day"},
+  {"date": "2026-10-09", "kind": "grading", "title": "End of first grading period"},
+  {"date": "2026-10-12", "kind": "off", "title": "No school for students: teacher work day"},
+  {"date": "2026-10-13", "kind": "resume", "title": "Classes resume; second grading period begins"},
+  {"date": "2026-11-11", "kind": "off", "title": "Veterans Day"},
+  {"date": "2026-11-23", "end": "2026-11-27", "kind": "off", "title": "Thanksgiving break"},
+  {"date": "2026-12-18", "kind": "grading", "title": "End of second grading period"},
+  {"date": "2026-12-21", "end": "2026-12-31", "kind": "off", "title": "Winter break"},
+  {"date": "2027-01-01", "kind": "off", "title": "New Year's Day"},
+  {"date": "2027-01-04", "kind": "off", "title": "No school for students: teacher work day"},
+  {"date": "2027-01-05", "kind": "off", "title": "No school for students: teacher professional learning day"},
+  {"date": "2027-01-06", "kind": "resume", "title": "Classes resume; third grading period begins"},
+  {"date": "2027-01-18", "kind": "off", "title": "Martin Luther King Jr. Day"},
+  {"date": "2027-02-15", "kind": "off", "title": "Presidents' Day"},
+  {"date": "2027-03-04", "kind": "grading", "title": "End of third grading period"},
+  {"date": "2027-03-05", "kind": "off", "title": "No school for students: teacher work day"},
+  {"date": "2027-03-08", "kind": "resume", "title": "Classes resume; fourth grading period begins"},
+  {"date": "2027-03-22", "end": "2027-03-26", "kind": "off", "title": "Spring break"},
+  {"date": "2027-04-16", "kind": "off", "title": "No school for students"},
+  {"date": "2027-05-28", "kind": "last", "title": "Last day of classes; end of fourth grading period"}
+ ]
+}

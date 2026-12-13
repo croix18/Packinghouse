@@ -14,7 +14,7 @@
 <body>
 <header class="bar"><div class="bar-in">
   <a class="mark" href="./">The Packinghouse</a>
-  <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings" aria-current="page">Meetings</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings" aria-current="page">Meetings</a><a href="schools">Schools</a></nav>
 </div></header>
 
 <main class="narrow">
@@ -24,7 +24,7 @@
       <button type="button" data-v="upcoming">Upcoming</button><button type="button" data-v="past">Past</button>
     </div>
     <div class="seg" role="group" aria-label="Government" id="gov">
-      <button type="button" data-v="">All</button><button type="button" data-v="Clermont">Clermont</button><button type="button" data-v="Lake County">Lake County</button>
+      <button type="button" data-v="">All</button><button type="button" data-v="Clermont">Clermont</button><button type="button" data-v="Lake County">Lake County</button><button type="button" data-v="Lake County Schools">Schools</button>
     </div>
     <label class="sr" for="body">Board</label>
     <select class="field" id="body"><option value="">Every board</option></select>
@@ -59,8 +59,9 @@
     if (m.agenda_url) links.push('<a href="' + esc(m.agenda_url) + '" rel="noopener">Agenda</a>');
     if (m.packet_url) links.push('<a href="' + esc(m.packet_url) + '" rel="noopener">Packet</a>');
     if (m.minutes_url) links.push('<a href="' + esc(m.minutes_url) + '" rel="noopener">Minutes</a>');
-    if (m.page_url) links.push('<a href="' + esc(m.page_url) + '" rel="noopener">Meeting page</a>');
-    var meta = [m.jurisdiction === 'Clermont' ? 'City of Clermont' : 'Lake County', PH.short(m.date), m.time].filter(Boolean).join(' · ');
+    if (m.page_url) links.push('<a href="' + esc(m.page_url) + '" rel="noopener">' + (m.source === 'lcs-boarddocs' ? 'BoardDocs' : 'Meeting page') + '</a>');
+    if (m.video_url) links.push('<a href="' + esc(m.video_url) + '" rel="noopener">Video</a>');
+    var meta = [PH.who(m.jurisdiction), PH.short(m.date), m.time].filter(Boolean).join(' · ');
     var title = m.title && m.title.toLowerCase().indexOf(m.body.toLowerCase()) === -1 ? m.title : '';
     return '<div class="card mt" id="m-' + esc(m.id) + '"><div class="mt-top">' + PH.when(m.date) + '<div class="what">' +
       '<div class="t">' + (m.cancelled ? '<span class="tag cancel">Canceled</span>' : '') + esc(m.body) + '</div>' +
