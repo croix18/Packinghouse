@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T00:03:26-05:00",
+ "fetched": "2026-12-15T09:49:49-05:00",
  "items": [
   {
    "id": "library-libcal-20114-16038757-2026-11-16",
@@ -3773,6 +3773,31 @@
    "url": "https://mylakelibrary.libcal.com/event/17919644",
    "source": "library",
    "room": "Story Room"
+  },
+  {
+   "id": "library-libcal-20114-18201485-2027-02-04",
+   "title": "Discover American Mahjong with Debbie Barnett",
+   "kind": "event",
+   "category": "Arts & Culture",
+   "tags": [
+    "Arts & Entertainment",
+    "Community Engagement",
+    "Educational",
+    "Lifelong Learning"
+   ],
+   "date": "2027-02-04",
+   "end_date": null,
+   "time": "2:00 PM",
+   "end_time": "4:00 PM",
+   "sort": "2027-02-04T14:00:00-05:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "Learn American Mahjong at Cooper Memorial Library with certified instructor Debbie Barnett! This limited-time hands-on series covers the fundamentals, rules, and strategies for beginners and experienced players alike. Come enjoy the…",
+   "url": "https://mylakelibrary.libcal.com/event/18201485",
+   "source": "library",
+   "room": null
   },
   {
    "id": "library-libcal-20114-17950178-2027-02-04",
@@ -11273,29 +11298,6 @@
    "url": "https://mylakelibrary.libcal.com/event/18091548",
    "source": "library",
    "room": "Friends' Room"
-  },
-  {
-   "id": "library-libcal-20114-17950222-2027-12-09",
-   "title": "Cooper Crafter's Group",
-   "kind": "program",
-   "category": "Books & Library",
-   "tags": [
-    "Community Engagement",
-    "Crafts"
-   ],
-   "date": "2027-12-09",
-   "end_date": null,
-   "time": "2:00 PM",
-   "end_time": "5:00 PM",
-   "sort": "2027-12-09T14:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Bring your current project (be it yarn, thread, bead, fiber or paper) and craft with us! The Crafter's Group meets every Thursday from 2 PM to 5 PM. Registration not required.",
-   "url": "https://mylakelibrary.libcal.com/event/17950222",
-   "source": "library",
-   "room": null
   }
  ]
 }
