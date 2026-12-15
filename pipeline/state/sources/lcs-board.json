@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T16:52:22-05:00",
+ "fetched": "2026-12-15T00:02:53-05:00",
  "items": [
   {
    "id": "lcs-board-dzft2e753f0d",
@@ -7,9 +7,9 @@
    "body": "School Board",
    "title": "Regular School Board Meeting - Revised",
    "date": "2026-12-14",
-   "time": "6:00 PM",
-   "sort": "2026-12-14T18:00:00-05:00",
-   "address": "Commission Chambers of the Lake County Administration Building, 315 W. Main St., Tavares, FL",
+   "time": null,
+   "sort": "2026-12-14T18:00",
+   "address": null,
    "cancelled": false,
    "page_url": "https://go.boarddocs.com/fla/lake/Board.nsf/goto?open&id=DZFT2E753F0D",
    "video_url": null,
@@ -29,7 +29,7 @@
      "items": [
       "Attorney Report (Scott Cole, School Board Attorney)",
       "Education Foundation Report (Dr. Elizabeth Johnson, Executive Director)",
-      "Superintendent Student Advisory Committee Update - Tavares High School (Diane Kornegay, Superintendent)"
+      "Superintendent Student Advisory Committee Update - Mount Dora High School (Diane Kornegay, Superintendent)"
      ],
      "more": 0
     },
