@@ -195,6 +195,10 @@ select.field{flex:0 1 auto}
 .thumb{flex:0 0 76px;width:76px;height:76px;object-fit:cover;border-radius:10px;background:var(--raised)}
 .dir .row{align-items:center}
 .dir .side{font-size:14px;white-space:nowrap}
+.row > .side{flex:none;font-size:14px;color:var(--muted);white-space:nowrap;padding-top:1px}
+#school{flex:1 1 170px;width:0;max-width:340px}
+.jump{font-weight:600;white-space:nowrap;padding:8px 2px}
+#jobs{scroll-margin-top:64px}
 .others{margin-top:12px}
 .others summary{cursor:pointer;font-weight:600;color:var(--link);padding:6px 2px}
 .morewrap.pad{padding:12px 0 16px;margin:0}

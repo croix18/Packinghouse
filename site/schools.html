@@ -22,6 +22,7 @@
   <div class="tools">
     <label class="sr" for="school">School</label>
     <select class="field" id="school"><option value="">All South Lake schools</option></select>
+    <a class="jump" id="jobsJump" href="#jobs" hidden></a>
   </div>
 
   <div class="two">
@@ -46,6 +47,11 @@
       <section class="sec" aria-labelledby="upH">
         <div class="sec-h"><h2 id="upH">At school this month</h2><a class="more" href="events?kind=school">All school events</a></div>
         <div class="card" id="upcoming"></div>
+      </section>
+      <section class="sec" id="jobs" aria-labelledby="jobsH">
+        <div class="sec-h"><h2 id="jobsH">Teaching jobs</h2><a class="more" href="https://lakecsd.schoolspring.com/" rel="noopener">All openings</a></div>
+        <div class="card" id="jobsList"><div class="row muted">Loading…</div></div>
+        <details class="others" id="jobsOther" hidden><summary></summary><div class="card"></div></details>
       </section>
       <section class="sec" aria-labelledby="vidH">
         <div class="sec-h"><h2 id="vidH">Videos</h2><a class="more" href="https://www.youtube.com/@lakeschools" rel="noopener">Channel</a></div>
@@ -179,6 +185,71 @@
     }).join('') : '<div class="row muted">No recent videos.</div>';
   }
 
+  // ---------- teaching jobs: never in this repository; whoever serves the page (the app, the cockpit) asks SchoolSpring itself
+  var BOARD = 'https://lakecsd.schoolspring.com/';
+  var SOUTH_CITIES = ['clermont', 'minneola', 'groveland', 'mascotte', 'montverde'];
+  var jobs = null, jobsAll = false;
+
+  function nameKey(n) {
+    return n.toLowerCase().replace(/\bmt\.?\s/g, 'mount ').replace(/^the\s|\bschool\b|\bof lady lake\b|[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  function teaching(title) {
+    return /\b(teacher|instructor)\b/i.test(title) && !/\b(assistant|aide|substitute|sub|para\w*)\b/i.test(title);
+  }
+
+  function readJobs(list) {
+    var byName = {};
+    data.schools.forEach(function (s) { byName[nameKey(s.name)] = s; });
+    return list.filter(function (j) { return j && j.id && teaching(j.title || ''); }).map(function (j) {
+      var s = byName[nameKey(j.employer || '')], city = (j.location || '').split(',')[0].trim();
+      return {
+        id: j.id, date: String(j.date || '').slice(0, 10), title: j.title.replace(/\s*\(\d{4}\s*-\s*\d{4} School Year\)/i, '').trim(),
+        alias: s ? s.alias : '', school: s ? s.name : j.employer || '', city: city,
+        south: s ? s.area === 'South Lake' : SOUTH_CITIES.indexOf(city.toLowerCase()) !== -1
+      };
+    }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : a.title < b.title ? -1 : 1; });
+  }
+
+  function jobRow(j) {
+    return '<a class="row" href="' + BOARD + 'jobdetail?jobId=' + encodeURIComponent(j.id) + '" rel="noopener"><div class="what"><div class="t">' + esc(j.title) +
+      '</div><div class="m">' + esc([j.school, j.city].filter(Boolean).join(' · ')) + '</div></div>' +
+      (/^\d{4}-\d\d-\d\d$/.test(j.date) ? '<div class="side">' + esc(PH.mon(j.date) + ' ' + (j.date.slice(0, 4) === PH.today().slice(0, 4) ? PH.dnum(j.date) : j.date.slice(0, 4))) + '</div>' : '') + '</a>';
+  }
+
+  function renderJobs() {
+    if (!jobs) return;
+    var s = st.school ? schoolBy(st.school) : null;
+    var here = jobs.filter(function (j) { return s ? j.alias === s.alias : j.south; });
+    var rest = s ? [] : jobs.filter(function (j) { return !j.south; });
+    var cut = here.length > 8 && !jobsAll ? 6 : here.length;
+    document.getElementById('jobsList').innerHTML = (here.slice(0, cut).map(jobRow).join('') ||
+      '<div class="row muted">' + (s ? esc(s.name) + ' has no teaching jobs posted.' : 'No teaching jobs posted in South Lake.') + '</div>') +
+      (cut < here.length ? '<div class="morewrap pad"><button type="button" class="morebtn" id="moreJobs">Show all ' + here.length + '</button></div>' : '');
+    var more = document.getElementById('moreJobs');
+    if (more) more.addEventListener('click', function () { jobsAll = true; renderJobs(); });
+    var other = document.getElementById('jobsOther');
+    other.hidden = !rest.length;
+    other.querySelector('summary').textContent = 'Elsewhere in Lake County (' + rest.length + ')';
+    other.querySelector('.card').innerHTML = rest.map(jobRow).join('');
+    var jump = document.getElementById('jobsJump');
+    jump.hidden = !here.length;
+    jump.textContent = here.length + (here.length === 1 ? ' teaching job' : ' teaching jobs');
+  }
+
+  function loadJobs() {
+    fetch('live/jobs.json', { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('jobs ' + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (!d || !Array.isArray(d.jobs)) throw new Error('jobs');
+      jobs = readJobs(d.jobs);
+      renderJobs();
+    }).catch(function () {
+      document.getElementById('jobsList').innerHTML = '<a class="row" href="' + BOARD + '" rel="noopener"><div class="what"><div class="t">See the openings on SchoolSpring</div></div></a>';
+    });
+  }
+
   function dirRow(s) {
     var facts = [s.level === 'Other' ? '' : s.level, s.grades ? 'Grades ' + s.grades : '', s.enrollment ? s.enrollment.toLocaleString() + ' students' : '',
       s.charter ? 'Charter' : ''].filter(Boolean).join(' · ');
@@ -208,7 +279,7 @@
     sel.value = st.school;
   }
 
-  function render() { renderPosts(); renderUpcoming(); }
+  function render() { renderPosts(); renderUpcoming(); renderJobs(); }
 
   document.getElementById('school').addEventListener('change', function (ev) {
     st.school = ev.target.value; st.shown = 25;
@@ -226,10 +297,11 @@
 
   Promise.all([PH.load('schools'), PH.load('events'), PH.load('meetings')]).then(function (r) {
     data = r[0]; events = r[1].events; meetings = r[2].meetings;
-    renderPicker(); renderCalendar(); renderBoard(); renderVideos(); renderDir(); render();
+    renderPicker(); renderCalendar(); renderBoard(); renderVideos(); renderDir(); render(); loadJobs();
     PH.footer(data.sources, data.generated);
   }).catch(function () {
     document.getElementById('posts').innerHTML = '<div class="row muted">Couldn’t load the schools’ data. Refresh to try again.</div>';
+    document.getElementById('jobs').hidden = true;
     PH.footer([], null);
   });
 })();

@@ -51,6 +51,13 @@ server code. Cloudflare deploys `main` on every push (Workers Builds, `wrangler.
 | Videos | YouTube feed of `@lakeschools` | Board meetings and workshops are matched to their meeting by the date in the title |
 | The school list | `schools_ref.json` (see above) | Enrollment is 2023–24, the newest federal year |
 
+**Teaching jobs** (Dec 15, 2026) are on the Schools page but not in this repository, on purpose. Lake County Schools posts its
+openings on SchoolSpring (lakecsd.schoolspring.com), whose terms allow personal, noncommercial use and not redistribution. So
+the page asks `live/jobs.json`, which is not a file here: the Android app and mrshaffer.org's teacher section each answer it
+by asking SchoolSpring for the one person using them. Anywhere else, the request finds nothing and the section is a link to the board.
+Don't add a pipeline source for it or serve `live/jobs.json` publicly without PowerSchool's written approval. (Beware
+applitrack.com/lake: that is Lake County, *Illinois*.)
+
 Not included: **school grades** (FLDOE's site turns away scripts; send its "School Grades (Excel)" file once a year and it
 can be added to `schools_ref.json`) and **MaxPreps** schedules (its terms forbid copying). Every request carries the
 PackinghouseBot User-Agent; a source that refuses it is left out, not worked around.

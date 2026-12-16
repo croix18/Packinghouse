@@ -188,6 +188,24 @@
    "area": "South Lake"
   },
   {
+   "org": 19712,
+   "alias": "lpec",
+   "name": "Lincoln Park Education Center",
+   "level": "Other",
+   "url": "https://www.lake.k12.fl.us",
+   "grades": null,
+   "enrollment": null,
+   "address": "680 E Highland Ave",
+   "city": "Clermont",
+   "zip": "34711",
+   "lat": null,
+   "lng": null,
+   "phone": null,
+   "charter": false,
+   "nces": null,
+   "area": "South Lake"
+  },
+  {
    "org": 19727,
    "alias": "lles",
    "name": "Lost Lake Elementary",
@@ -581,24 +599,6 @@
    "phone": "(352)787-5047",
    "charter": false,
    "nces": "120105001097",
-   "area": "North Lake"
-  },
-  {
-   "org": 19712,
-   "alias": "lpec",
-   "name": "Lincoln Park Education Center",
-   "level": "Other",
-   "url": "https://www.lake.k12.fl.us",
-   "grades": null,
-   "enrollment": null,
-   "address": null,
-   "city": "Leesburg",
-   "zip": null,
-   "lat": null,
-   "lng": null,
-   "phone": null,
-   "charter": false,
-   "nces": null,
    "area": "North Lake"
   },
   {

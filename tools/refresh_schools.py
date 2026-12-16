@@ -18,7 +18,7 @@ from common import ROOT, get  # noqa: E402
 
 YEAR = sys.argv[1] if len(sys.argv) > 1 else "2023"
 SOUTH = {"CLERMONT", "MINNEOLA", "GROVELAND", "MASCOTTE", "MONTVERDE", "CLEMONT"}
-OVERRIDE = {"mha": "Minneola", "ae": "Astatula", "lpec": "Leesburg"}   # no federal record yet, or a wrong one
+OVERRIDE = {"mha": "Minneola", "ae": "Astatula", "lpec": "Clermont"}   # no federal record yet, or a wrong one
 STOP = {"school", "academy", "charter", "the", "of", "at", "conversion", "center", "early", "learning", "education",
         "franchise", "sch"}
 
