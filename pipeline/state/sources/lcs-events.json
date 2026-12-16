@@ -1,72 +1,6 @@
 {
- "fetched": "2026-12-15T22:43:05-05:00",
+ "fetched": "2026-12-16T03:59:44-05:00",
  "items": [
-  {
-   "id": "lcs-68050120-2026-12-15",
-   "title": "Santa Shop",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-15",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2026-12-15T00:00:00-05:00",
-   "venue": "MCS Media Center",
-   "address": "MCS Media Center",
-   "lat": 28.580001,
-   "lng": -81.74116,
-   "summary": "• Elementary: During scheduled Media Center time (students can shop both weeks) • Middle School: 8:00 – 8:25 AM daily • Family Night: Wednesday, Dec 16 from 3:00 – 6:00 PM Payment options: Cash, Card, Tap, or pre-paid RevTrak Gift Cards",
-   "url": "https://moe.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Minneola Charter"
-   ]
-  },
-  {
-   "id": "lcs-68688030-2026-12-15",
-   "title": "Holiday Stroll",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-15",
-   "end_date": null,
-   "time": "5:00 PM",
-   "end_time": "7:00 PM",
-   "sort": "2026-12-15T17:00:00-05:00",
-   "venue": "Mascotte Charter",
-   "address": "460 Midway Ave, Mascotte",
-   "lat": 28.572444,
-   "lng": -81.885776,
-   "summary": "Click here for more details!",
-   "url": "https://mse.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Mascotte Charter"
-   ]
-  },
-  {
-   "id": "lcs-68016508-2026-12-15",
-   "title": "Basketball, Girls VR vs Lake Buena Vista (Orlando)",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-15",
-   "end_date": null,
-   "time": "6:00 PM",
-   "end_time": "8:00 PM",
-   "sort": "2026-12-15T18:00:00-05:00",
-   "venue": "South Lake High",
-   "address": "15600 Silver Eagle Rd, Groveland",
-   "lat": 28.574162,
-   "lng": -81.816533,
-   "summary": "",
-   "url": "https://slh.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "South Lake High"
-   ]
-  },
   {
    "id": "lcs-68689355-2026-12-16",
    "title": "Early Release",
@@ -3721,6 +3655,28 @@
    ]
   },
   {
+   "id": "lcs-31488287-2027-06-14",
+   "title": "Booster/SAC Meeting starting",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-06-14",
+   "end_date": null,
+   "time": "6:00 PM",
+   "end_time": "7:00 PM",
+   "sort": "2027-06-14T18:00:00-04:00",
+   "venue": "South Lake High",
+   "address": "15600 Silver Eagle Rd, Groveland",
+   "lat": 28.574162,
+   "lng": -81.816533,
+   "summary": "",
+   "url": "https://slh.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "South Lake High"
+   ]
+  },
+  {
    "_meeting": true,
    "id": 66913498,
    "title": "Canceled- Education Foundation Executive Board Meeting",
@@ -3829,6 +3785,14 @@
    "id": 68194291,
    "title": "Regular School Board Meeting",
    "start": "2027-05-24T18:00:00-04:00",
+   "venue": "Lake County Administration Building- Commission Chambers- 315 West Main St., Tavares, FL",
+   "all_day": false
+  },
+  {
+   "_meeting": true,
+   "id": 68194305,
+   "title": "Regular School Board Meeting",
+   "start": "2027-06-14T18:00:00-04:00",
    "venue": "Lake County Administration Building- Commission Chambers- 315 West Main St., Tavares, FL",
    "all_day": false
   }
