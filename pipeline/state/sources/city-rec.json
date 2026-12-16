@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T09:49:49-05:00",
+ "fetched": "2026-12-15T22:43:28-05:00",
  "items": [
   {
    "id": "city-rec-8964-2028-08-08",
@@ -2982,44 +2982,6 @@
    "lng": null,
    "summary": "",
    "url": "https://www.clermontfl.gov/calendar.aspx?EID=8373",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-8982-2026-12-15",
-   "title": "Open Volleyball (Ages 13U)",
-   "kind": "program",
-   "category": "Sports & Fitness",
-   "tags": [],
-   "date": "2026-12-15",
-   "end_date": null,
-   "time": "6:00 PM",
-   "end_time": "9:00 PM",
-   "sort": "2026-12-15T18:00:00-05:00",
-   "venue": "Clermont Arts & Recreation Center Gymnasium",
-   "address": "3700 S Highway 27, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=8982",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-8878-2026-12-15",
-   "title": "Morning Mingle: Arts & Connection Class",
-   "kind": "program",
-   "category": "Arts & Culture",
-   "tags": [],
-   "date": "2026-12-15",
-   "end_date": null,
-   "time": "9:00 AM",
-   "end_time": "11:30 AM",
-   "sort": "2026-12-15T09:00:00-05:00",
-   "venue": "Highlander",
-   "address": "330 Third Street, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=8878",
    "source": "city-rec"
   }
  ]

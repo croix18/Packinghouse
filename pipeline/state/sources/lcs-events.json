@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T09:49:25-05:00",
+ "fetched": "2026-12-15T22:43:05-05:00",
  "items": [
   {
    "id": "lcs-68050120-2026-12-15",
@@ -1806,6 +1806,28 @@
    ]
   },
   {
+   "id": "lcs-67020464-2027-02-03",
+   "title": "CLT 10 Test",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-02-03",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "11:00 AM",
+   "sort": "2027-02-03T08:15:00-05:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
+   ]
+  },
+  {
    "id": "lcs-68016563-2027-02-04",
    "title": "Competitive Cheerleading VR @",
    "kind": "school",
@@ -2180,6 +2202,28 @@
    ]
   },
   {
+   "id": "lcs-67020465-2027-02-23",
+   "title": "PERT Test",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-02-23",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "11:00 AM",
+   "sort": "2027-02-23T08:15:00-05:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
+   ]
+  },
+  {
    "id": "lcs-55893838-2027-03-04",
    "title": "End of the 3rd Nine Weeks",
    "kind": "school",
@@ -2268,6 +2312,28 @@
    ]
   },
   {
+   "id": "lcs-67020473-2027-03-09",
+   "title": "SAT (11th Graders)",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-03-09",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "11:00 AM",
+   "sort": "2027-03-09T08:15:00-05:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
+   ]
+  },
+  {
    "id": "lcs-58861693-2027-03-09",
    "title": "Game - Soccer VS EAST RIDGE",
    "kind": "school",
@@ -2353,6 +2419,28 @@
    "source": "lcs-events",
    "schools": [
     "South Lake High"
+   ]
+  },
+  {
+   "id": "lcs-67020474-2027-03-16",
+   "title": "ACT NR Test",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-03-16",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "11:00 AM",
+   "sort": "2027-03-16T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
    ]
   },
   {
@@ -2532,6 +2620,28 @@
    ]
   },
   {
+   "id": "lcs-67020475-2027-04-06",
+   "title": "CLT Test",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-04-06",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-04-06T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
+   ]
+  },
+  {
    "id": "lcs-58861696-2027-04-06",
    "title": "Game - Soccer VS MINNEOLA HORIZON",
    "kind": "school",
@@ -2551,6 +2661,50 @@
    "source": "lcs-events",
    "schools": [
     "Windy Hill Middle"
+   ]
+  },
+  {
+   "id": "lcs-67020478-2027-04-07",
+   "title": "BEST Writing Test",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-04-07",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-04-07T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
+   ]
+  },
+  {
+   "id": "lcs-67020482-2027-04-08",
+   "title": "FLCE (LCVS Students)",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-04-08",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-04-08T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
    ]
   },
   {
@@ -2775,6 +2929,28 @@
    ]
   },
   {
+   "id": "lcs-67020477-2027-04-21",
+   "title": "CLT 10 Test",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-04-21",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-04-21T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
+   ]
+  },
+  {
    "id": "lcs-68681719-2027-05-03",
    "title": "FAST ELA (2nd Grade)",
    "kind": "school",
@@ -2816,6 +2992,28 @@
    "source": "lcs-events",
    "schools": [
     "Minneola Charter"
+   ]
+  },
+  {
+   "id": "lcs-67020483-2027-05-04",
+   "title": "FAST Test (9th/10th)",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-05-04",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-05-04T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
    ]
   },
   {
@@ -2973,6 +3171,28 @@
    ]
   },
   {
+   "id": "lcs-67020485-2027-05-10",
+   "title": "Algebra 1 End of Course Exam",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-05-10",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-05-10T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
+   ]
+  },
+  {
    "id": "lcs-31488286-2027-05-10",
    "title": "Booster/SAC Meeting starting",
    "kind": "school",
@@ -3061,6 +3281,28 @@
    ]
   },
   {
+   "id": "lcs-67020486-2027-05-11",
+   "title": "Geometry End of Course Exam",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-05-11",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-05-11T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
+   ]
+  },
+  {
    "id": "lcs-68681872-2027-05-12",
    "title": "FAST MATH (Kindergarten)",
    "kind": "school",
@@ -3080,6 +3322,28 @@
    "source": "lcs-events",
    "schools": [
     "Minneola Charter"
+   ]
+  },
+  {
+   "id": "lcs-67020487-2027-05-12",
+   "title": "Biology End of Course Exam",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-05-12",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-05-12T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
    ]
   },
   {
@@ -3124,6 +3388,28 @@
    "source": "lcs-events",
    "schools": [
     "Minneola Charter"
+   ]
+  },
+  {
+   "id": "lcs-67020488-2027-05-13",
+   "title": "US History End of Course Exam",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-05-13",
+   "end_date": null,
+   "time": "8:15 AM",
+   "end_time": "9:00 AM",
+   "sort": "2027-05-13T08:15:00-04:00",
+   "venue": "Lincoln Park Education Center",
+   "address": "680 E Highland Ave, Clermont",
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://www.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Lincoln Park Education Center"
    ]
   },
   {
@@ -3437,7 +3723,7 @@
   {
    "_meeting": true,
    "id": 66913498,
-   "title": "Education Foundation Executive Board Meeting",
+   "title": "Canceled- Education Foundation Executive Board Meeting",
    "start": "2026-12-16T16:00:00-05:00",
    "venue": "2045 Pruitt St, Leesburg, FL 34748, USA",
    "all_day": false

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T09:49:49-05:00",
+ "fetched": "2026-12-15T22:43:28-05:00",
  "items": [
   {
    "id": "library-libcal-20114-16038757-2026-11-16",
@@ -4910,28 +4910,6 @@
    "lng": null,
    "summary": "Stop by the Kids' Room to pick up a kit for our weekly crafts! These kits are geared toward our preschool age patrons, but are open to all ages and ability levels. No registration is required, but kits are limited to first come, first…",
    "url": "https://mylakelibrary.libcal.com/event/18202662",
-   "source": "library",
-   "room": null
-  },
-  {
-   "id": "library-libcal-20114-16916664-2027-03-03",
-   "title": "Individual Tech Help",
-   "kind": "program",
-   "category": "Classes",
-   "tags": [
-    "Technology Class"
-   ],
-   "date": "2027-03-03",
-   "end_date": null,
-   "time": "9:30 AM",
-   "end_time": "11:30 AM",
-   "sort": "2027-03-03T09:30:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Need help logging into Libby or cloudLibrary? How about setting up a new email account? We’ve got your back! Register today for one of our specialized one-on-one 30-minute sessions, where we can assist with your technical questions. No…",
-   "url": "https://mylakelibrary.libcal.com/event/16916664",
    "source": "library",
    "room": null
   },
@@ -11298,6 +11276,29 @@
    "url": "https://mylakelibrary.libcal.com/event/18091548",
    "source": "library",
    "room": "Friends' Room"
+  },
+  {
+   "id": "library-libcal-20114-17950222-2027-12-09",
+   "title": "Cooper Crafter's Group",
+   "kind": "program",
+   "category": "Books & Library",
+   "tags": [
+    "Community Engagement",
+    "Crafts"
+   ],
+   "date": "2027-12-09",
+   "end_date": null,
+   "time": "2:00 PM",
+   "end_time": "5:00 PM",
+   "sort": "2027-12-09T14:00:00-05:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "Bring your current project (be it yarn, thread, bead, fiber or paper) and craft with us! The Crafter's Group meets every Thursday from 2 PM to 5 PM. Registration not required.",
+   "url": "https://mylakelibrary.libcal.com/event/17950222",
+   "source": "library",
+   "room": null
   }
  ]
 }
