@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T04:00:21-05:00",
+ "fetched": "2026-12-16T13:55:58-05:00",
  "items": [
   {
    "id": "city-rec-8964-2028-08-08",
@@ -2963,25 +2963,6 @@
    "lng": null,
    "summary": "",
    "url": "https://www.clermontfl.gov/calendar.aspx?EID=8985",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-8373-2026-12-16",
-   "title": "Jazzercise",
-   "kind": "program",
-   "category": "Sports & Fitness",
-   "tags": [],
-   "date": "2026-12-16",
-   "end_date": null,
-   "time": "9:00 AM",
-   "end_time": "10:30 AM",
-   "sort": "2026-12-16T09:00:00-05:00",
-   "venue": "Clermont Arts & Recreation Center Gymnasium",
-   "address": "3700 S Highway 27, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=8373",
    "source": "city-rec"
   }
  ]

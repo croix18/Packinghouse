@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T03:59:44-05:00",
+ "fetched": "2026-12-16T13:55:29-05:00",
  "items": [
   {
    "id": "lcs-68689355-2026-12-16",
@@ -156,28 +156,6 @@
    ]
   },
   {
-   "id": "lcs-68532493-2026-12-19",
-   "title": "Wreaths Across America",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-19",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2026-12-19T00:00:00-05:00",
-   "venue": "Minneola Cemetery, Grassy Lake Rd, Minneola, FL 34715, USA",
-   "address": "Minneola Cemetery, Grassy Lake Rd, Minneola, FL 34715, USA",
-   "lat": "28.5790433",
-   "lng": "-81.73872519999999",
-   "summary": "Continuing a meaningful holiday tradition, Minneola Charter School invites our school community to honor local heroes by participating in this year's Wreaths Across America observance at Minneola Cemetery. There are 80 veterans laid to…",
-   "url": "https://moe.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Minneola Charter"
-   ]
-  },
-  {
    "id": "lcs-68016509-2026-12-19",
    "title": "Competitive Cheerleading JV @",
    "kind": "school",
@@ -219,6 +197,28 @@
    "source": "lcs-events",
    "schools": [
     "South Lake High"
+   ]
+  },
+  {
+   "id": "lcs-68532493-2026-12-19",
+   "title": "Wreaths Across America",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2026-12-19",
+   "end_date": null,
+   "time": "9:00 AM",
+   "end_time": "10:00 AM",
+   "sort": "2026-12-19T09:00:00-05:00",
+   "venue": "Minneola Cemetery, Grassy Lake Rd, Minneola, FL 34715, USA",
+   "address": "Minneola Cemetery, Grassy Lake Rd, Minneola, FL 34715, USA",
+   "lat": "28.5790433",
+   "lng": "-81.73872519999999",
+   "summary": "Continuing a meaningful holiday tradition, Minneola Charter School invites our school community to honor local heroes by participating in this year's Wreaths Across America observance at Minneola Cemetery. There are 80 veterans laid to…",
+   "url": "https://moe.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Minneola Charter"
    ]
   },
   {

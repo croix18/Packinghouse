@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T04:00:21-05:00",
+ "fetched": "2026-12-16T13:55:58-05:00",
  "items": [
   {
    "id": "library-libcal-20114-16038757-2026-11-16",
@@ -1674,9 +1674,9 @@
    ],
    "date": "2026-12-17",
    "end_date": null,
-   "time": "5:30 PM",
+   "time": "5:00 PM",
    "end_time": "6:30 PM",
-   "sort": "2026-12-17T17:30:00-05:00",
+   "sort": "2026-12-17T17:00:00-05:00",
    "venue": "Cooper Memorial Library",
    "address": null,
    "lat": null,
