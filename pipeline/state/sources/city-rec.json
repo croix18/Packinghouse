@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T13:55:58-05:00",
+ "fetched": "2026-12-16T20:04:39-05:00",
  "items": [
   {
    "id": "city-rec-8964-2028-08-08",
@@ -2944,25 +2944,6 @@
    "lng": null,
    "summary": "",
    "url": "https://www.clermontfl.gov/calendar.aspx?EID=8446",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-8985-2026-12-16",
-   "title": "Open Basketball",
-   "kind": "program",
-   "category": "Sports & Fitness",
-   "tags": [],
-   "date": "2026-12-16",
-   "end_date": null,
-   "time": "11:30 AM",
-   "end_time": "3:30 PM",
-   "sort": "2026-12-16T11:30:00-05:00",
-   "venue": "Clermont Arts & Recreation Center Gymnasium",
-   "address": "3700 S Highway 27, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=8985",
    "source": "city-rec"
   }
  ]

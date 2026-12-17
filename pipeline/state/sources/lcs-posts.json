@@ -1,6 +1,48 @@
 {
- "fetched": "2026-12-16T13:55:57-05:00",
+ "fetched": "2026-12-16T20:04:37-05:00",
  "items": [
+  {
+   "id": "14081761",
+   "date": "2026-12-16",
+   "sort": "2026-12-16T19:00:00-05:00",
+   "author": "Tracey Hanson",
+   "district": false,
+   "text": "Congrats to your amazing teachers and staff who were named Teacher and Staff of the Month for December.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32978329/large_2026_dec__teachers.jpg",
+   "page": "https://ths.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "ths"
+   ]
+  },
+  {
+   "id": "14120618",
+   "date": "2026-12-16",
+   "sort": "2026-12-16T17:58:32-05:00",
+   "author": "Windy Hill Middle School",
+   "district": false,
+   "text": "🎶 SIX WOLVES ARE HEADED TO ALL-STATE! 🎶 The Windy Hill Middle School Chorus Department is incredibly proud to announce that six of our outstanding student musicians have been selected for the prestigious 2027 Florida Music Education Association All-State Middle School Choruses! 🏆 ALL-STATE MIDDLE SCHOOL TREBLE CHORUS • Taryn C. • Daniella C. 🏆 ALL-STATE MIDDLE SCHOOL MIXED CHORUS • Mia’Giadorno C. • Rory C. • Elinor R. • Dylanne T. Earning a position in an All-State Chorus requires exceptional musicianship, preparation, dedication, and perseverance. These students successfully completed a…",
+   "link": null,
+   "image": null,
+   "page": "https://whm.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "whm"
+   ]
+  },
+  {
+   "id": "14116960",
+   "date": "2026-12-16",
+   "sort": "2026-12-16T15:00:39-05:00",
+   "author": "Lake Minneola High",
+   "district": false,
+   "text": "Day 92: What a magical holiday concert! ✨ Tuesday evening on the Hill was filled with incredible music from our talented bands and choir. Such an exquisite night—so proud of our students and directors! 🎶🎄 #OneHawk",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33095563/large_IMG_7474.JPG",
+   "page": "https://lmh.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "lmh"
+   ]
+  },
   {
    "id": "14102586",
    "date": "2026-12-16",
@@ -2070,20 +2112,6 @@
    ]
   },
   {
-   "id": "14000899",
-   "date": "2026-12-04",
-   "sort": "2026-12-04T14:53:58-05:00",
-   "author": "Lake Minneola High",
-   "district": false,
-   "text": "Enjoy hot cocoa while watching your favorite Christmas movie this holiday season! Designed by Digital Design 2 students, the mug is filled with 2 hot cocoa packets, a peppermint spoon, and a snowman marshmallow topper. A great gift for your favorite teacher, loved one, or even keep one for yourself! Available in room 148, cash and school cash payment accepted.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32707335/large_Holiday_cococa_mugs.jpg",
-   "page": "https://lmh.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "lmh"
-   ]
-  },
-  {
    "id": "13999662",
    "date": "2026-12-04",
    "sort": "2026-12-04T13:59:41-05:00",
@@ -2781,20 +2809,6 @@
    "page": "https://lhs.lake.k12.fl.us/live-feed",
    "seen_at": [
     "lhs"
-   ]
-  },
-  {
-   "id": "13847763",
-   "date": "2026-11-27",
-   "sort": "2026-11-27T19:00:00-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Our Teacher's of the Month.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32216659/large_nov_teachers_2026.jpg",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -4122,20 +4136,6 @@
    "seen_at": [
     "erh",
     "slh"
-   ]
-  },
-  {
-   "id": "13717407",
-   "date": "2026-11-04",
-   "sort": "2026-11-04T13:02:57-05:00",
-   "author": "Windy Hill Middle School",
-   "district": false,
-   "text": "Are you ready to decorate for the holidays? Consider a wreath or centerpiece from Sherwood Forest Farms Wreaths & Garlands. Proceeds benefit our Sunshine Committee. Order through SchoolCashOnline: https://lakecounty.schoolcashonline.com/Fee/Details/15915/552/False/True",
-   "link": "https://lakecounty.schoolcashonline.com/Fee/Details/15915/552/False/True",
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31804312/large_Wreath_Sale.png",
-   "page": "https://whm.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "whm"
    ]
   },
   {

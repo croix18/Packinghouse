@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T13:55:58-05:00",
+ "fetched": "2026-12-16T20:04:39-05:00",
  "items": [
   {
    "id": "library-libcal-20114-16038757-2026-11-16",
@@ -1674,14 +1674,14 @@
    ],
    "date": "2026-12-17",
    "end_date": null,
-   "time": "5:00 PM",
+   "time": "5:30 PM",
    "end_time": "6:30 PM",
-   "sort": "2026-12-17T17:00:00-05:00",
+   "sort": "2026-12-17T17:30:00-05:00",
    "venue": "Cooper Memorial Library",
    "address": null,
    "lat": null,
    "lng": null,
-   "summary": "",
+   "summary": "Doors Open at 5:00pm.",
    "url": "https://mylakelibrary.libcal.com/event/17228803",
    "source": "library",
    "room": "Community Room (108A)"
