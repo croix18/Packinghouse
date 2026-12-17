@@ -1,6 +1,20 @@
 {
- "fetched": "2026-12-16T20:04:37-05:00",
+ "fetched": "2026-12-17T10:03:58-05:00",
  "items": [
+  {
+   "id": "14124079",
+   "date": "2026-12-17",
+   "sort": "2026-12-17T08:48:02-05:00",
+   "author": "Lake Minneola High",
+   "district": false,
+   "text": "Day 93: What an unforgettable way to start the morning! ✨ Huge thank you to our amazing Spanish Club for filling the hallways with joy, music, and tradition during today’s parrandas—and for brightening our teachers’ day with gorgeous handmade flowers. 🌸🎶 It truly felt like a celebration across the whole school! #OneHawk",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33121065/large_spanish_club.jpeg",
+   "page": "https://lmh.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "lmh"
+   ]
+  },
   {
    "id": "14081761",
    "date": "2026-12-16",
@@ -1176,20 +1190,6 @@
    ]
   },
   {
-   "id": "14048798",
-   "date": "2026-12-10",
-   "sort": "2026-12-10T09:45:00-05:00",
-   "author": "Tavares Elementary School",
-   "district": false,
-   "text": "🎄 Light Up TES Reminder! Tickets are $5 for a bundle of 5 (CASH ONLY). Use them for hot dogs, nachos, popcorn, cotton candy, snow cones, hot chocolate, drinks, and temporary tattoos! The PTO will also have TES Spirit Shirts for sale. See you there, Bullpups! 🐾 Friday, December 11th from 5:30 pm until 7:30 pm.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32864771/large_Light_Up_TES_Ticket_Flyer__1_.jpg",
-   "page": "https://tel.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "taes"
-   ]
-  },
-  {
    "id": "14045429",
    "date": "2026-12-10",
    "sort": "2026-12-10T08:00:00-05:00",
@@ -1983,20 +1983,6 @@
    "page": "https://tel.lake.k12.fl.us/live-feed",
    "seen_at": [
     "taes"
-   ]
-  },
-  {
-   "id": "14001355",
-   "date": "2026-12-06",
-   "sort": "2026-12-06T06:20:00-05:00",
-   "author": "Lake Minneola High",
-   "district": false,
-   "text": "Hawks, 🦅 It is officially Holiday Dress-Up Week! 🎄✨ Come ready to show off your LMHS holiday pride and passion all week long! 🎅🧣 Also included is the early release form 📄 for the last three days of the semester—be sure to get those turned in on time. Have a wonderful and fun-filled week! 🎉❄️",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32709078/large_1796415108403-0bdd4410-2d7c-480a-b2b1-a485b5d3ae2b_1.jpg",
-   "page": "https://lmh.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "lmh"
    ]
   },
   {
@@ -2879,6 +2865,20 @@
    "page": "https://mms.lake.k12.fl.us/live-feed",
    "seen_at": [
     "mdm"
+   ]
+  },
+  {
+   "id": "13911154",
+   "date": "2026-11-25",
+   "sort": "2026-11-25T12:20:00-05:00",
+   "author": "Andrie White",
+   "district": false,
+   "text": "Happy Thanksgiving from our third grade team! 🧡 We’re thankful for our Bullpup bunch and hope your holiday is filled with cozy moments, happy hearts, and plenty of pumpkin pie! 🐾🥧",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32428427/large_409EA89A-62F2-4326-B96C-AE63FE415074.png",
+   "page": "https://tel.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "taes"
    ]
   },
   {
@@ -4221,20 +4221,6 @@
    "page": "https://sce.lake.k12.fl.us/live-feed",
    "seen_at": [
     "sce"
-   ]
-  },
-  {
-   "id": "13602001",
-   "date": "2026-11-02",
-   "sort": "2026-11-02T07:00:00-05:00",
-   "author": "Aurelia M. Cole Academy",
-   "district": false,
-   "text": "Happy School Psychologist Week!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31376793/large_Roxana.png",
-   "page": "https://aca.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "amcaes"
    ]
   }
  ]

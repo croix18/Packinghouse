@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T20:04:03-05:00",
+ "fetched": "2026-12-17T10:03:38-05:00",
  "items": [
   {
    "id": "lcs-68689355-2026-12-16",
@@ -17,72 +17,6 @@
    "lat": 28.580001,
    "lng": -81.74116,
    "summary": "EARLY RELEASE Wed, Dec 16; Thurs, Dec 17; Fri, Dec 18 Follow the Wednesday dismissal times for all 3 days",
-   "url": "https://moe.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Minneola Charter"
-   ]
-  },
-  {
-   "id": "lcs-68050121-2026-12-16",
-   "title": "Santa Shop",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-16",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2026-12-16T00:00:00-05:00",
-   "venue": "MCS Media Center",
-   "address": "MCS Media Center",
-   "lat": 28.580001,
-   "lng": -81.74116,
-   "summary": "• Elementary: During scheduled Media Center time (students can shop both weeks) • Middle School: 8:00 – 8:25 AM daily • Family Night: Wednesday, Dec 16 from 3:00 – 6:00 PM Payment options: Cash, Card, Tap, or pre-paid RevTrak Gift Cards",
-   "url": "https://moe.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Minneola Charter"
-   ]
-  },
-  {
-   "id": "lcs-68050050-2026-12-16",
-   "title": "Santa Shop - Family Night",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-16",
-   "end_date": null,
-   "time": "3:00 PM",
-   "end_time": "6:00 PM",
-   "sort": "2026-12-16T15:00:00-05:00",
-   "venue": "MCS Media Center",
-   "address": "MCS Media Center",
-   "lat": 28.580001,
-   "lng": -81.74116,
-   "summary": "",
-   "url": "https://moe.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Minneola Charter"
-   ]
-  },
-  {
-   "id": "lcs-68069827-2026-12-16",
-   "title": "Winter Dance Concert",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-16",
-   "end_date": null,
-   "time": "6:00 PM",
-   "end_time": "8:00 PM",
-   "sort": "2026-12-16T18:00:00-05:00",
-   "venue": "MCS Cafeteria",
-   "address": "MCS Cafeteria",
-   "lat": 28.580001,
-   "lng": -81.74116,
-   "summary": "Adults: $5.25 Students/Staff: $3.25 Children under 4 are free Tickets on VANCO: https://www.vancoevents.com/us/events/landing/70396",
    "url": "https://moe.lake.k12.fl.us/events",
    "source": "lcs-events",
    "schools": [
@@ -3675,14 +3609,6 @@
    "schools": [
     "South Lake High"
    ]
-  },
-  {
-   "_meeting": true,
-   "id": 66913498,
-   "title": "Canceled- Education Foundation Executive Board Meeting",
-   "start": "2026-12-16T16:00:00-05:00",
-   "venue": "2045 Pruitt St, Leesburg, FL 34748, USA",
-   "all_day": false
   },
   {
    "_meeting": true,

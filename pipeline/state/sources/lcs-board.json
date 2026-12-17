@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T20:04:06-05:00",
+ "fetched": "2026-12-17T10:03:41-05:00",
  "items": [
   {
    "id": "lcs-board-dzft2e753f0d",
@@ -391,21 +391,6 @@
    "video_url": null,
    "items": [],
    "source": "lcs-boarddocs"
-  },
-  {
-   "id": "lcs-district-66913498-2026-12-16",
-   "jurisdiction": "Lake County Schools",
-   "body": "Education Foundation",
-   "title": "Canceled- Education Foundation Executive Board Meeting",
-   "date": "2026-12-16",
-   "time": "4:00 PM",
-   "sort": "2026-12-16T16:00:00-05:00",
-   "address": "2045 Pruitt St, Leesburg, FL 34748, USA",
-   "cancelled": true,
-   "page_url": "https://www.lake.k12.fl.us/events",
-   "video_url": null,
-   "items": [],
-   "source": "lcs-events"
   },
   {
    "id": "lcs-district-68830536-2027-01-11",

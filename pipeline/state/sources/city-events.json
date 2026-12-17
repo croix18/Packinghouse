@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T20:04:38-05:00",
+ "fetched": "2026-12-17T10:03:59-05:00",
  "items": [
   {
    "id": "city-events-7049-2027-03-17",
@@ -322,25 +322,6 @@
    "lng": null,
    "summary": "",
    "url": "https://www.clermontfl.gov/calendar.aspx?EID=8970",
-   "source": "city-events"
-  },
-  {
-   "id": "city-events-7046-2026-12-16",
-   "title": "Smoke Alarm Battery Replacements",
-   "kind": "event",
-   "category": "Community",
-   "tags": [],
-   "date": "2026-12-16",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2026-12-16T00:00",
-   "venue": null,
-   "address": "Clermont FL 34711",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=7046",
    "source": "city-events"
   }
  ]
