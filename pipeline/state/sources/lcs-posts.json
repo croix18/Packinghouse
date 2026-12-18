@@ -1,6 +1,48 @@
 {
- "fetched": "2026-12-17T18:05:34-05:00",
+ "fetched": "2026-12-18T10:00:14-05:00",
  "items": [
+  {
+   "id": "14137744",
+   "date": "2026-12-18",
+   "sort": "2026-12-18T06:46:49-05:00",
+   "author": "Tavares Middle School",
+   "district": false,
+   "text": "Congrats to Ocean Hernandez and Zoey Roque. Ocean is our spelling bee winner and Zoey is our runner up! 🐝 🏆 🐝",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33169463/large_cFLSkbQwqHb6OyppsMT3qA.png",
+   "page": "https://tms.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "tms"
+   ]
+  },
+  {
+   "id": "14134822",
+   "date": "2026-12-17",
+   "sort": "2026-12-17T19:30:00-05:00",
+   "author": "Cecil E. Gray Middle",
+   "district": false,
+   "text": "Court is in session for our AVID class! ⚖️ Huge thank you to Judge Sara Jones at the Tavares courthouse for hosting us this past Tuesday and letting our students hold their own mock trial. What an incredible, real-world learning experience! Go Gators! 🐊",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33159382/large_IMG_0902.jpeg",
+   "page": "https://gms.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "cegms"
+   ]
+  },
+  {
+   "id": "14073975",
+   "date": "2026-12-17",
+   "sort": "2026-12-17T19:02:51-05:00",
+   "author": "Tracey Hanson",
+   "district": false,
+   "text": "Attention anyone interested in trying out for the Softball team please see the information in the flyer.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32954912/large_ge2tysBM6kcw1JDHgelSqw.png",
+   "page": "https://ths.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "ths"
+   ]
+  },
   {
    "id": "14134939",
    "date": "2026-12-17",
@@ -2434,20 +2476,6 @@
    ]
   },
   {
-   "id": "13969383",
-   "date": "2026-12-02",
-   "sort": "2026-12-02T18:00:00-05:00",
-   "author": "Tavares Middle School",
-   "district": false,
-   "text": "Get Ready for Holiday Spirit Week! (Dec 11 – Dec 18)🎄✨ Our Patriot is showing us how it’s done! Join us next week as we celebrate the season with six days of festive dress-up themes. Participation is optional, so join in for a day or go all out for the full week: Friday, Dec 11 – Winter Sweatshirts & Tees: Kick things off in your favorite ugly holiday sweater, festive graphic tee, or snowflake hoodie. Monday, Dec 14 – Holiday Headgear: Top off your outfit with Santa hats, reindeer antlers, elf ears, or festive headbands. Tuesday, Dec 15 – Lumberjacks vs. Christmas Trees: Pick a side! Wear…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32607398/large_Holiday_Spirit_Days.png",
-   "page": "https://tms.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "tms"
-   ]
-  },
-  {
    "id": "13975862",
    "date": "2026-12-02",
    "sort": "2026-12-02T15:44:49-05:00",
@@ -2557,20 +2585,6 @@
    "page": "https://tel.lake.k12.fl.us/live-feed",
    "seen_at": [
     "taes"
-   ]
-  },
-  {
-   "id": "13932801",
-   "date": "2026-12-01",
-   "sort": "2026-12-01T17:00:00-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "The THS Teaching Academy/Future Educators of America attended the Annual LSSC Future Educators Day field trip on November 19. The students met the two people responsible for starting the program here at THS, which was the first of its kind in Lake County: Mrs. Bonnie Watkins and Mrs. Marni Kay-Martinez, Director of the Bachelor of Education program at LSSC. Each group of students participated in breakout sessions, including solving a murder mystery using claims and evidence, ASL, Improv Theatre, and Technology (robotics). Other schools participated, including the Villages and East Ridge High.…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32509594/large_Future_Educators-15.jpg",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -3661,7 +3675,6 @@
     "alhs",
     "amcaes",
     "bse",
-    "cegms",
     "cms",
     "cres",
     "ees",

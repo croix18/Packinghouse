@@ -1,50 +1,6 @@
 {
- "fetched": "2026-12-17T18:04:59-05:00",
+ "fetched": "2026-12-18T09:59:37-05:00",
  "items": [
-  {
-   "id": "lcs-68689355-2026-12-16",
-   "title": "Early Release",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-16",
-   "end_date": "2026-12-18",
-   "time": null,
-   "end_time": null,
-   "sort": "2026-12-16T00:00:00-05:00",
-   "venue": "Minneola Charter",
-   "address": "320 E Pearl St, Minneola",
-   "lat": 28.580001,
-   "lng": -81.74116,
-   "summary": "EARLY RELEASE Wed, Dec 16; Thurs, Dec 17; Fri, Dec 18 Follow the Wednesday dismissal times for all 3 days",
-   "url": "https://moe.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Minneola Charter"
-   ]
-  },
-  {
-   "id": "lcs-68050123-2026-12-17",
-   "title": "Santa Shop",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2026-12-17",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2026-12-17T00:00:00-05:00",
-   "venue": "MCS Media Center",
-   "address": "MCS Media Center",
-   "lat": 28.580001,
-   "lng": -81.74116,
-   "summary": "• Elementary: During scheduled Media Center time (students can shop both weeks) • Middle School: 8:00 – 8:25 AM daily • Family Night: Wednesday, Dec 16 from 3:00 – 6:00 PM Payment options: Cash, Card, Tap, or pre-paid RevTrak Gift Cards",
-   "url": "https://moe.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Minneola Charter"
-   ]
-  },
   {
    "id": "lcs-68050127-2026-12-18",
    "title": "Santa Shop",

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T18:05:36-05:00",
+ "fetched": "2026-12-18T10:00:16-05:00",
  "items": [
   {
    "id": "city-rec-8964-2028-08-08",
@@ -2887,44 +2887,6 @@
    "lng": null,
    "summary": "",
    "url": "https://www.clermontfl.gov/calendar.aspx?EID=8374",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-7440-2026-12-17",
-   "title": "Fierce Tiger Martial Arts",
-   "kind": "program",
-   "category": "Sports & Fitness",
-   "tags": [],
-   "date": "2026-12-17",
-   "end_date": null,
-   "time": "6:00 PM",
-   "end_time": "8:00 PM",
-   "sort": "2026-12-17T18:00:00-05:00",
-   "venue": "Clermont Arts & Recreation Center Rehearsal Room",
-   "address": "3700 S Highway 27, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=7440",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-8987-2026-12-17",
-   "title": "Open Volleyball (Ages 14+)",
-   "kind": "program",
-   "category": "Sports & Fitness",
-   "tags": [],
-   "date": "2026-12-17",
-   "end_date": null,
-   "time": "6:00 PM",
-   "end_time": "9:00 PM",
-   "sort": "2026-12-17T18:00:00-05:00",
-   "venue": "Clermont Arts & Recreation Center Gymnasium",
-   "address": "3700 S Highway 27, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=8987",
    "source": "city-rec"
   }
  ]
