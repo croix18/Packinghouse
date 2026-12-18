@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T10:00:16-05:00",
+ "fetched": "2026-12-18T18:05:33-05:00",
  "items": [
   {
    "id": "city-rec-8964-2028-08-08",
@@ -2830,63 +2830,6 @@
    "lng": null,
    "summary": "",
    "url": "https://www.clermontfl.gov/calendar.aspx?EID=8989",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-8555-2026-12-18",
-   "title": "Mad Science Stem Labs Summer Camp",
-   "kind": "program",
-   "category": "Classes",
-   "tags": [],
-   "date": "2026-12-18",
-   "end_date": null,
-   "time": "12:30 PM",
-   "end_time": "2:30 PM",
-   "sort": "2026-12-18T12:30:00-05:00",
-   "venue": "Clermont Arts & Recreation Center Room 5",
-   "address": "3700 S Hwy 27, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://cfl.madscience.org/parents-register-a.aspx",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-8976-2026-12-18",
-   "title": "Open Pickleball",
-   "kind": "program",
-   "category": "Sports & Fitness",
-   "tags": [],
-   "date": "2026-12-18",
-   "end_date": null,
-   "time": "11:30 AM",
-   "end_time": "3:30 PM",
-   "sort": "2026-12-18T11:30:00-05:00",
-   "venue": "Clermont Arts & Recreation Center Gymnasium",
-   "address": "3700 S Highway 27, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=8976",
-   "source": "city-rec"
-  },
-  {
-   "id": "city-rec-8374-2026-12-18",
-   "title": "Jazzercise",
-   "kind": "program",
-   "category": "Sports & Fitness",
-   "tags": [],
-   "date": "2026-12-18",
-   "end_date": null,
-   "time": "9:00 AM",
-   "end_time": "10:30 AM",
-   "sort": "2026-12-18T09:00:00-05:00",
-   "venue": "Clermont Arts & Recreation Center Gymnasium",
-   "address": "3700 S Highway 27, Clermont",
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://www.clermontfl.gov/calendar.aspx?EID=8374",
    "source": "city-rec"
   }
  ]
