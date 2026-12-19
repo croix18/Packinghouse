@@ -1,34 +1,6 @@
 {
- "fetched": "2026-12-18T18:06:11-05:00",
+ "fetched": "2026-12-19T09:08:26-05:00",
  "items": [
-  {
-   "id": "lake-3996",
-   "jurisdiction": "Lake County",
-   "body": "County Commission",
-   "title": "Parks, Recreation and Trails Advisory Board",
-   "date": "2026-08-10",
-   "time": "3:30 PM",
-   "sort": "2026-08-10T15:30:00-04:00",
-   "address": "315 West Main Street, Tavares",
-   "cancelled": false,
-   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/3996/overview",
-   "items": [],
-   "source": "lake-civicclerk"
-  },
-  {
-   "id": "lake-4012",
-   "jurisdiction": "Lake County Schools",
-   "body": "School Board",
-   "title": "School Board - Regular Meeting - 2nd Monday",
-   "date": "2026-08-10",
-   "time": "6:00 PM",
-   "sort": "2026-08-10T18:00:00-04:00",
-   "address": "Commission Chambers, Tavares",
-   "cancelled": false,
-   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4012/overview",
-   "items": [],
-   "source": "lake-civicclerk"
-  },
   {
    "id": "lake-2903",
    "jurisdiction": "Lake County",
@@ -433,77 +405,7 @@
    "page_url": "https://lakecountyfl.portal.civicclerk.com/event/2989/overview",
    "agenda_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7835,plainText=false)",
    "packet_url": "https://lakecountyfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7836,plainText=false)",
-   "items": [
-    {
-     "section": "Agenda update",
-     "items": [],
-     "more": 0
-    },
-    {
-     "section": "Minutes approval",
-     "items": [
-      "Mintues"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Citizen question and comment period",
-     "items": [],
-     "more": 0
-    },
-    {
-     "section": "Presentation of proclamations",
-     "items": [
-      "National Veterans and Military Families Month",
-      "Refuge Church 90th Anniversary Proclamation"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Clerk of court's consent agenda",
-     "items": [
-      "Clerk's Consent Agenda"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Consent agenda",
-     "items": [
-      "Infrastructure and transportation services"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Public hearings",
-     "items": [
-      "Ordinance amending Section 23-80, Lake County Code, entitled Hardship assistance, non-accessible premise refund and annual vacancy refund"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Annexation report",
-     "items": [],
-     "more": 0
-    },
-    {
-     "section": "Public hearings: rezonings (see separate agenda)",
-     "items": [
-      "Public Hearings on Rezonings, Conditional Use Permits, Comprehensive Plan Amendments and Variances."
-     ],
-     "more": 0
-    },
-    {
-     "section": "Commissioner reports",
-     "items": [
-      "Commissioner Sabatini - District #1",
-      "Commissioner Parks - District #2",
-      "Commissioner Smith - District #3",
-      "Commissioner Morris - District #5",
-      "Commissioner Campione - ​Chairman and District #4"
-     ],
-     "more": 0
-    }
-   ],
+   "items": [],
    "source": "lake-civicclerk"
   },
   {

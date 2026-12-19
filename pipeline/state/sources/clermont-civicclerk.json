@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T18:05:49-05:00",
+ "fetched": "2026-12-19T09:08:08-05:00",
  "items": [
   {
    "id": "clermont-1730",
@@ -30,34 +30,7 @@
    "page_url": "https://clermontfl.portal.civicclerk.com/event/1769/overview",
    "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5849,plainText=false)",
    "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5851,plainText=false)",
-   "items": [
-    {
-     "section": "Minutes",
-     "items": [
-      "Approval of the October 6, 2026 Planning and Zoning Commission meeting minutes",
-      "Approval of the October 12, 2026 Special Planning and Zoning Commission meeting minutes"
-     ],
-     "more": 0
-    },
-    {
-     "section": "New business",
-     "items": [
-      "Resolution No. 2026-042R Fine Ink Studios Conditional Use Permit",
-      "Resolution No. 2026-043R WITHDRAWN Pups Pub Conditional Use Permit",
-      "Ordinance No. 2026-038 Johns Lake Auto Small-scale Comprehensive Plan Amendment",
-      "Ordinance No. 2026-039 Johns Lake Auto Rezoning",
-      "Resolution 2026-044R Johns Lake Auto Conditional Use Permit",
-      "Ordinance No. 2026-041 Hartle Hills Small-scale Comprehensive Plan Amendment",
-      "Ordinance No. 2026-042 Hartle Hills Rezoning"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Discussion of non-agenda items",
-     "items": [],
-     "more": 0
-    }
-   ],
+   "items": [],
    "source": "clermont-civicclerk"
   },
   {

@@ -1,25 +1,6 @@
 {
- "fetched": "2026-12-18T18:05:32-05:00",
+ "fetched": "2026-12-19T09:07:54-05:00",
  "items": [
-  {
-   "id": "main-street-6966982a8bb7906c87b47d30-2026-12-18",
-   "title": "December Wine Stroll",
-   "kind": "event",
-   "category": "Community",
-   "tags": [],
-   "date": "2026-12-18",
-   "end_date": null,
-   "time": "6:30 PM",
-   "end_time": "9:00 PM",
-   "sort": "2026-12-18T18:30:00.061000-05:00",
-   "venue": "Downtown Clermont",
-   "address": "756 West Montrose Street, Clermont, FL, 34711",
-   "lat": null,
-   "lng": null,
-   "summary": "Rain or shine, come to Downtown Clermont and enjoy sampling a variety of red, white, and rose wines at over 20 participating local businesses. Wine sampling starts at 6:30pm at each of the 20+ locations. You will receive a map of…",
-   "url": "https://clermontdowntown.com/events/2026-wine-stroll-rp5aw-kehrg-y65l2-axxhb-rtn7t-3ye9h-yssak-xdtz2-t546m-ek7rf-fb26b",
-   "source": "main-street"
-  },
   {
    "id": "main-street-69669d9200b6f960813ab85f-2026-12-20",
    "title": "Downtown Clermont Farmers Market",

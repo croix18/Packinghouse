@@ -1,121 +1,6 @@
 {
- "fetched": "2026-12-18T18:05:33-05:00",
+ "fetched": "2026-12-19T09:07:55-05:00",
  "items": [
-  {
-   "id": "library-libcal-20114-15937150-2026-11-18",
-   "title": "Cooper Tech Series: Individual Tech Help",
-   "kind": "program",
-   "category": "Classes",
-   "tags": [
-    "Technology Class"
-   ],
-   "date": "2026-11-18",
-   "end_date": null,
-   "time": "9:30 AM",
-   "end_time": "11:30 AM",
-   "sort": "2026-11-18T09:30:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Need help using Libby or cloudLibrary? Want to learn Microsoft Word, create an email account, or build your computer skills? Join us for Cooper Tech Series: Individual Tech Help, featuring beginner-friendly, one-on-one technology…",
-   "url": "https://mylakelibrary.libcal.com/event/15937150",
-   "source": "library",
-   "room": null
-  },
-  {
-   "id": "library-libcal-20114-17580593-2026-11-18",
-   "title": "Pastfinders: Genealogy Research Assistance",
-   "kind": "program",
-   "category": "Books & Library",
-   "tags": [
-    "Community Engagement",
-    "Genealogy",
-    "Partner Organization"
-   ],
-   "date": "2026-11-18",
-   "end_date": null,
-   "time": "11:00 AM",
-   "end_time": "1:00 PM",
-   "sort": "2026-11-18T11:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Let us help you discover the hidden stories of your ancestors with our genealogy research assistance! Whether you're tracing your lineage, building a family tree, or unearthing long-lost relatives, we can help you uncover the rich history…",
-   "url": "https://mylakelibrary.libcal.com/event/17580593",
-   "source": "library",
-   "room": null
-  },
-  {
-   "id": "library-libcal-20114-16039024-2026-11-18",
-   "title": "Coloring and Activity Sheets",
-   "kind": "program",
-   "category": "Family",
-   "tags": [
-    "Crafts",
-    "Youth Program"
-   ],
-   "date": "2026-11-18",
-   "end_date": null,
-   "time": "12:00 PM",
-   "end_time": "7:00 PM",
-   "sort": "2026-11-18T12:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Stop by the Coloring Sheet table and grab a free activity sheet. Stick around to color, or take it home! New sheets are always available. This is an all-ages program; no registration needed.",
-   "url": "https://mylakelibrary.libcal.com/event/16039024",
-   "source": "library",
-   "room": null
-  },
-  {
-   "id": "library-libcal-20114-17565704-2026-11-18",
-   "title": "Family History Research Class: Session 3",
-   "kind": "program",
-   "category": "Family",
-   "tags": [
-    "Genealogy"
-   ],
-   "date": "2026-11-18",
-   "end_date": null,
-   "time": "1:00 PM",
-   "end_time": "3:00 PM",
-   "sort": "2026-11-18T13:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Family History Research: Obituary Notes, Steps in the Naturalization Process, Government Website Sources Session 3: This class will cover the various types of obituary notices and their genealogical value. The phases of the US…",
-   "url": "https://mylakelibrary.libcal.com/event/17565704",
-   "source": "library",
-   "room": null
-  },
-  {
-   "id": "library-libcal-20114-16039384-2026-11-18",
-   "title": "Crafternoon with Plaster Cottage",
-   "kind": "event",
-   "category": "Family",
-   "tags": [
-    "Arts & Entertainment",
-    "Community Engagement",
-    "Youth Program"
-   ],
-   "date": "2026-11-18",
-   "end_date": null,
-   "time": "4:00 PM",
-   "end_time": "5:00 PM",
-   "sort": "2026-11-18T16:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Join us for a fun, creative afternoon with Plaster Cottage! Teens can choose a plaster piece to paint while enjoying a relaxed, social atmosphere. For ages 12–18.",
-   "url": "https://mylakelibrary.libcal.com/event/16039384",
-   "source": "library",
-   "room": "Friends' Room"
-  },
   {
    "id": "library-libcal-20114-15048402-2026-11-19",
    "title": "Mahjong @ Cooper & Cooper Game Day",
@@ -11297,6 +11182,29 @@
    "url": "https://mylakelibrary.libcal.com/event/18091549",
    "source": "library",
    "room": "Friends' Room"
+  },
+  {
+   "id": "library-libcal-20114-17950223-2027-12-16",
+   "title": "Cooper Crafter's Group",
+   "kind": "program",
+   "category": "Books & Library",
+   "tags": [
+    "Community Engagement",
+    "Crafts"
+   ],
+   "date": "2027-12-16",
+   "end_date": null,
+   "time": "2:00 PM",
+   "end_time": "5:00 PM",
+   "sort": "2027-12-16T14:00:00-05:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "Bring your current project (be it yarn, thread, bead, fiber or paper) and craft with us! The Crafter's Group meets every Thursday from 2 PM to 5 PM. Registration not required.",
+   "url": "https://mylakelibrary.libcal.com/event/17950223",
+   "source": "library",
+   "room": null
   }
  ]
 }
