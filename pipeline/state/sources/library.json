@@ -1,73 +1,6 @@
 {
- "fetched": "2026-12-19T17:33:13-05:00",
+ "fetched": "2026-12-20T09:30:29-05:00",
  "items": [
-  {
-   "id": "library-libcal-20114-15048402-2026-11-19",
-   "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
-   "tags": [
-    "Arts & Entertainment"
-   ],
-   "date": "2026-11-19",
-   "end_date": null,
-   "time": "10:00 AM",
-   "end_time": "1:00 PM",
-   "sort": "2026-11-19T10:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Cooper Game Day: Gather your family and friends and join us for a day of board games, card games, and friendly competition! (Games and instructions are provided.) Thursdays: 10:00 AM to 1:00 PM The Friends' Room Mahjong @ Cooper: Looking…",
-   "url": "https://mylakelibrary.libcal.com/event/15048402",
-   "source": "library",
-   "room": "Friends' Room"
-  },
-  {
-   "id": "library-libcal-20114-16038874-2026-11-19",
-   "title": "Library & Me Storytime",
-   "kind": "program",
-   "category": "Family",
-   "tags": [
-    "Storytime"
-   ],
-   "date": "2026-11-19",
-   "end_date": null,
-   "time": "11:00 AM",
-   "end_time": "11:30 AM",
-   "sort": "2026-11-19T11:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Join us in our Story Room for a weekly themed storytime full of music, movement, and fun! Stick around after for our sensory play time and explore new skills with our fun sensory stations. This program is for children ages 2-4, but…",
-   "url": "https://mylakelibrary.libcal.com/event/16038874",
-   "source": "library",
-   "room": "Story Room"
-  },
-  {
-   "id": "library-libcal-20114-16882258-2026-11-19",
-   "title": "Cooper Crafter's Group",
-   "kind": "program",
-   "category": "Books & Library",
-   "tags": [
-    "Community Engagement",
-    "Crafts"
-   ],
-   "date": "2026-11-19",
-   "end_date": null,
-   "time": "2:00 PM",
-   "end_time": "5:00 PM",
-   "sort": "2026-11-19T14:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Bring your current project (be it yarn, thread, bead, fiber or paper) and craft with us! The Crafter's Group meets every Thursday from 2 PM to 5 PM. Registration not required.",
-   "url": "https://mylakelibrary.libcal.com/event/16882258",
-   "source": "library",
-   "room": null
-  },
   {
    "id": "library-libcal-20114-16913582-2026-11-21",
    "title": "Weekly Scavenger Hunt",
@@ -11205,6 +11138,29 @@
    "url": "https://mylakelibrary.libcal.com/event/17950223",
    "source": "library",
    "room": null
+  },
+  {
+   "id": "library-libcal-20114-17756535-2027-12-20",
+   "title": "Clermont Ukuleles",
+   "kind": "event",
+   "category": "Arts & Culture",
+   "tags": [
+    "Arts & Entertainment",
+    "Community Engagement"
+   ],
+   "date": "2027-12-20",
+   "end_date": null,
+   "time": "1:00 PM",
+   "end_time": "3:00 PM",
+   "sort": "2027-12-20T13:00:00-05:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "Bring your ukulele and join us for intermediate to advanced group play! The Ukulele Club meets every third Monday afternoon from 1 pm to 3 pm. Chords and lyrics will be projected on a large TV monitor for easy following and we have a…",
+   "url": "https://mylakelibrary.libcal.com/event/17756535",
+   "source": "library",
+   "room": "Friends' Room"
   }
  ]
 }
