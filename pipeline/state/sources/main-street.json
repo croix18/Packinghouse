@@ -1,25 +1,6 @@
 {
- "fetched": "2026-12-20T09:30:29-05:00",
+ "fetched": "2026-12-20T17:50:39-05:00",
  "items": [
-  {
-   "id": "main-street-69669d9200b6f960813ab85f-2026-12-20",
-   "title": "Downtown Clermont Farmers Market",
-   "kind": "event",
-   "category": "Community",
-   "tags": [],
-   "date": "2026-12-20",
-   "end_date": null,
-   "time": "9:00 AM",
-   "end_time": "2:00 PM",
-   "sort": "2026-12-20T09:00:00.501000-05:00",
-   "venue": "Downtown Clermont",
-   "address": "752 West Montrose Street, Clermont, FL, 34711",
-   "lat": null,
-   "lng": null,
-   "summary": "Nestled in the heart of Clermont, the Clermont Farmer’s Market has become a beloved gathering place for those seeking fresh produce, handcrafted goods, and a delightful outing.",
-   "url": "https://clermontdowntown.com/events/cyz4sxzrnerxdsz-ccphs-xextr-tjbrf-mdehg-fk45s-84rgl-2dwpp-n3hec-5csnn-eng73-zj5r2-w8epg-8prws-lkmj7-nfxmz-4ja68-hh64a-erp2t-89dmc-n2bbx",
-   "source": "main-street"
-  },
   {
    "id": "main-street-6966a863efb2857314ccee54-2026-12-23",
    "title": "Clermont Matters",

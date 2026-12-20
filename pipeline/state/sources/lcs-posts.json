@@ -1,6 +1,20 @@
 {
- "fetched": "2026-12-20T09:30:28-05:00",
+ "fetched": "2026-12-20T17:50:38-05:00",
  "items": [
+  {
+   "id": "14106372",
+   "date": "2026-12-20",
+   "sort": "2026-12-20T13:00:00-05:00",
+   "author": "Tracey Hanson",
+   "district": false,
+   "text": "Thank you to the Sunday Cool Team for being so generous and donating to Tavares High. Our counselors and support staff will ensure these items go directly to the students who need them the most this winter. Thank you.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33057831/large_Sunday_Cool_2.jpeg",
+   "page": "https://ths.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "ths"
+   ]
+  },
   {
    "id": "14152878",
    "date": "2026-12-19",
@@ -1062,7 +1076,6 @@
     "slh",
     "sses",
     "taes",
-    "ths",
     "tms",
     "tres",
     "twes",
@@ -1099,6 +1112,20 @@
    "page": "https://tel.lake.k12.fl.us/live-feed",
    "seen_at": [
     "taes"
+   ]
+  },
+  {
+   "id": "14041569",
+   "date": "2026-12-13",
+   "sort": "2026-12-13T14:00:00-05:00",
+   "author": "Tracey Hanson",
+   "district": false,
+   "text": "Early release starts Wednesday, December 16-18, 2026, see flyer for more information.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32839376/large_large_early_release.jpeg",
+   "page": "https://ths.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "ths"
    ]
   },
   {
@@ -1164,7 +1191,6 @@
     "slh",
     "sses",
     "taes",
-    "ths",
     "tms",
     "tres",
     "twes",
@@ -1243,20 +1269,6 @@
    "page": "https://tms.lake.k12.fl.us/live-feed",
    "seen_at": [
     "tms"
-   ]
-  },
-  {
-   "id": "14041547",
-   "date": "2026-12-11",
-   "sort": "2026-12-11T19:00:00-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Early release starts Wednesday, December 16-18, 2026, see flyer for more information.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32839204/large_early_release.jpeg",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -4198,34 +4210,6 @@
     "ums",
     "vell",
     "whm"
-   ]
-  },
-  {
-   "id": "13730174",
-   "date": "2026-11-05",
-   "sort": "2026-11-05T12:52:06-05:00",
-   "author": "Oak Park Middle School",
-   "district": false,
-   "text": "🎓✨ COLLEGE & CAREER NIGHT IS COMING TO THE CASTLE! ✨🎓 Oak Park Middle School invites our Silver Knight families to join us for an exciting evening of exploration, inspiration, and opportunities! 📅 Tuesday, November 17, 2026 ⏰ 5:30 PM – 7:00 PM 📍 Oak Park Middle School 2101 South Street, Leesburg, FL 34748 🌟 What can you look forward to? 🎓 Explore college and career opportunities 🤝 Meet community partners 📚 Learn about valuable resources 🏪 Connect with and support local businesses Whether your student is beginning to think about their future or already has big dreams, this is a wonderful…",
-   "link": "https://forms.gle/XM9i9rEqGSCBX3zH6",
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31845552/large_Copy_of_College___Career_Night_2026.png",
-   "page": "https://oms.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "opm"
-   ]
-  },
-  {
-   "id": "13730103",
-   "date": "2026-11-05",
-   "sort": "2026-11-05T12:48:20-05:00",
-   "author": "Oak Park Middle School",
-   "district": false,
-   "text": "🏰⚔️ WHAT WE ARE TEACHING AT THE CASTLE! 📚✏️ Silver Knight families, here's a look at what our students are learning in their classrooms at Oak Park Middle School! 💙🤍 📖 ELA: Exploring text features, author's purpose, and character development. 🔢 Math: Strengthening skills with integers, equations, and linear relationships. 🔬 Science: Investigating heat transfer, the Sun's energy, and atomic theory. 🌎 Social Studies: Discovering early civilizations, the Declaration of Independence, and colonial regions. 📐 High School Math: Exploring the Pythagorean Theorem, similarity, congruence, and linear…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31845306/large_Oak_Park_Social_Media_Newsletter__1_.jpg",
-   "page": "https://oms.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "opm"
    ]
   }
  ]
