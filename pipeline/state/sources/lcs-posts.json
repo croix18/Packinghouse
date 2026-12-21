@@ -1,6 +1,34 @@
 {
- "fetched": "2026-12-20T17:50:38-05:00",
+ "fetched": "2026-12-21T12:54:36-05:00",
  "items": [
+  {
+   "id": "14155623",
+   "date": "2026-12-21",
+   "sort": "2026-12-21T09:09:45-05:00",
+   "author": "Tavares Middle School",
+   "district": false,
+   "text": "We understood the assignment. 📸✨ Matching outfits? Check. Ridiculous poses? Check. Trying not to burst out laughing in front of the studio backdrop? Barely. Presenting our official entry for the JCPenney Family Photo Challenge! Wishing our TMS staff and families a Merry Christmas and Happy Holidays!",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33240789/large_Staff_Christmas_Card.png",
+   "page": "https://tms.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "tms"
+   ]
+  },
+  {
+   "id": "14147835",
+   "date": "2026-12-21",
+   "sort": "2026-12-21T03:20:00-05:00",
+   "author": "Lake Minneola High",
+   "district": false,
+   "text": "🎄✨ Merry Christmas & Happy Holidays, Hawk Family! 🦅💚💛 As we celebrate this special season, we extend our warmest wishes to our incredible students, staff, families, and community! May your holidays be filled with love, laughter, joy, and cherished memories with those who mean the most to you. Thank you for making Lake Minneola High School such an extraordinary place to learn, grow, and soar together! Enjoy your well-deserved break, stay safe, and may 2027 bring you happiness, good health, and endless opportunities to soar to new heights! 🎄 Merry Christmas! ❄️ Happy Holidays! 🎆 Happy New Year!…",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33209679/large_Screenshot_2026-12-18_150757.png",
+   "page": "https://lmh.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "lmh"
+   ]
+  },
   {
    "id": "14106372",
    "date": "2026-12-20",
@@ -848,7 +876,6 @@
     "slh",
     "sses",
     "taes",
-    "ths",
     "tms",
     "tres",
     "twes",
@@ -885,20 +912,6 @@
    "page": "https://tel.lake.k12.fl.us/live-feed",
    "seen_at": [
     "taes"
-   ]
-  },
-  {
-   "id": "14080883",
-   "date": "2026-12-14",
-   "sort": "2026-12-14T19:00:00-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "THS Speech and Debate Team Esme Dellinger - 1st place Dec 12th in the Central Florida Qualifier for her event at South Lake HS. Other two are Abby Bautista (middle) and Parris Thomas.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32973556/large_1000003458.jpg",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -2164,20 +2177,6 @@
    ]
   },
   {
-   "id": "14018698",
-   "date": "2026-12-07",
-   "sort": "2026-12-07T13:15:21-05:00",
-   "author": "Lake Minneola High",
-   "district": false,
-   "text": "Day 85: Our Hawks are constantly leveling up! Shoutout to this week’s super math students who solved our Geometry Problem of the Week. Keep pushing schoolwide math achievement—way to go! #OneHawk",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32763817/large_IMG_7214.JPEG",
-   "page": "https://lmh.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "lmh"
-   ]
-  },
-  {
    "id": "14013395",
    "date": "2026-12-07",
    "sort": "2026-12-07T11:06:24-05:00",
@@ -2413,20 +2412,6 @@
    "page": "https://tel.lake.k12.fl.us/live-feed",
    "seen_at": [
     "taes"
-   ]
-  },
-  {
-   "id": "14003410",
-   "date": "2026-12-04",
-   "sort": "2026-12-04T17:05:41-05:00",
-   "author": "Tavares Middle School",
-   "district": false,
-   "text": "Our Beginning and Jazz Band put on a wonderful concert last night. Thank you, Mrs. Hall, for organizing a fantastic event. 🎷🎶🎺🎶",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32716509/large_9rKqfbwKpz18aKD4pN2uVw.png",
-   "page": "https://tms.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "tms"
    ]
   },
   {
@@ -3903,6 +3888,61 @@
    ]
   },
   {
+   "id": "13804328",
+   "date": "2026-11-12",
+   "sort": "2026-11-12T11:32:58-05:00",
+   "author": "LCS Communications",
+   "district": true,
+   "text": "Ready to find the path that fits your student best? From Culinary Arts and TV Production to AP courses, marching band, and beyond, Lake County Schools offers endless ways to connect, learn, and grow. Whether your student is looking for a full-time academic experience or single a la carte courses, there’s a place for them here. SAVE THE DATE: Lake County Schools Choice Expo When: January 27, 2027 Where: Lake Square Mall, Leesburg Time: 5 p.m. to 7 p.m. Don't wait to discover what's possible where your student's interests come to life! Tap the link to register today…",
+   "link": "https://forms.gle/FrPwK5trcjRsQwXM6",
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32082380/large_EXPO_111226.jpg",
+   "page": "https://www.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "ae",
+    "alhs",
+    "amcaes",
+    "bse",
+    "cegms",
+    "cms",
+    "cres",
+    "ees",
+    "ehes",
+    "ehs",
+    "ems",
+    "erh",
+    "erm",
+    "fpes",
+    "ges",
+    "gles",
+    "les",
+    "lhe",
+    "lhs",
+    "lles",
+    "lpaes",
+    "lsa",
+    "lse",
+    "lves",
+    "mdh",
+    "mdm",
+    "mha",
+    "opm",
+    "pres",
+    "relc",
+    "sbes",
+    "ses",
+    "slh",
+    "sses",
+    "taes",
+    "tres",
+    "twes",
+    "ues",
+    "umh",
+    "ums",
+    "vell",
+    "whm"
+   ]
+  },
+  {
    "id": "13800132",
    "date": "2026-11-12",
    "sort": "2026-11-12T11:30:07-05:00",
@@ -4154,61 +4194,6 @@
    "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31916542/large_Cheer_Team_roster_.png",
    "page": "https://whm.lake.k12.fl.us/live-feed",
    "seen_at": [
-    "whm"
-   ]
-  },
-  {
-   "id": "13738071",
-   "date": "2026-11-06",
-   "sort": "2026-11-06T08:53:36-05:00",
-   "author": "LCS Communications",
-   "district": true,
-   "text": "Ready to find the path that fits your student best? From Culinary Arts and TV Production to AP courses, marching band, and beyond, Lake County Schools offers endless ways to connect, learn, and grow. Whether your student is looking for a full-time academic experience or single a la carte courses, there’s a place for them here. SAVE THE DATE: Lake County Schools Choice Expo When: January 27, 2027 Where: Lake Square Mall, Leesburg Time: 5 p.m. to 7 p.m. Don't wait to discover what's possible where your student's interests come to life! Tap the link to register today…",
-   "link": "https://forms.gle/FrPwK5trcjRsQwXM6",
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31873475/large_Imagine_110626.jpg",
-   "page": "https://www.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ae",
-    "alhs",
-    "amcaes",
-    "bse",
-    "cegms",
-    "cms",
-    "cres",
-    "ees",
-    "ehes",
-    "ehs",
-    "ems",
-    "erh",
-    "erm",
-    "fpes",
-    "ges",
-    "gles",
-    "les",
-    "lhe",
-    "lhs",
-    "lles",
-    "lpaes",
-    "lsa",
-    "lse",
-    "lves",
-    "mdh",
-    "mdm",
-    "mha",
-    "opm",
-    "pres",
-    "relc",
-    "sbes",
-    "ses",
-    "slh",
-    "sses",
-    "taes",
-    "tres",
-    "twes",
-    "ues",
-    "umh",
-    "ums",
-    "vell",
     "whm"
    ]
   }

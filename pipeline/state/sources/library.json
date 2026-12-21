@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T17:50:40-05:00",
+ "fetched": "2026-12-21T12:54:37-05:00",
  "items": [
   {
    "id": "library-libcal-20114-16913582-2026-11-21",
@@ -11159,6 +11159,29 @@
    "lng": null,
    "summary": "Bring your ukulele and join us for intermediate to advanced group play! The Ukulele Club meets every third Monday afternoon from 1 pm to 3 pm. Chords and lyrics will be projected on a large TV monitor for easy following and we have a…",
    "url": "https://mylakelibrary.libcal.com/event/17756535",
+   "source": "library",
+   "room": "Friends' Room"
+  },
+  {
+   "id": "library-libcal-20114-17950151-2027-12-21",
+   "title": "Cooper Quilters Group",
+   "kind": "program",
+   "category": "Arts & Culture",
+   "tags": [
+    "Crafts",
+    "Partner Organization"
+   ],
+   "date": "2027-12-21",
+   "end_date": null,
+   "time": "9:00 AM",
+   "end_time": "2:00 PM",
+   "sort": "2027-12-21T09:00:00-05:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "Calling all quilters! Bring your current project and quilt with us! The Cooper Quilters Group meets every Tuesday from 9 AM to 2 PM. Registration not required.",
+   "url": "https://mylakelibrary.libcal.com/event/17950151",
    "source": "library",
    "room": "Friends' Room"
   }
