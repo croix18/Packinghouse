@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-21T20:52:54-05:00",
+ "fetched": "2026-12-22T10:51:38-05:00",
  "items": [
   {
    "id": "14155623",
@@ -517,20 +517,6 @@
    "page": "https://lmh.lake.k12.fl.us/live-feed",
    "seen_at": [
     "lmh"
-   ]
-  },
-  {
-   "id": "14102586",
-   "date": "2026-12-16",
-   "sort": "2026-12-16T13:00:00-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Calling all alumni football players... we are looking for you. Please spread the word, share the flyer.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33043931/large_dawson_2.jpeg",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -4164,20 +4150,6 @@
    "text": "Congratulations to our wolves who participated in the Florida Bandmaster's Association District 19 Star Spangled Middle School Honor Band yesterday at The Villages High School. Your represented Windy Hill with pride!",
    "link": null,
    "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31923735/large_yaGV23jJE3pB8mvDp0sKzw.png",
-   "page": "https://whm.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "whm"
-   ]
-  },
-  {
-   "id": "13751791",
-   "date": "2026-11-07",
-   "sort": "2026-11-07T08:02:23-05:00",
-   "author": "Windy Hill Middle School",
-   "district": false,
-   "text": "First, a massive thank you to every single athlete who tried out for cheer this past week—you made our decisions so difficult! We are proud to announce the student athletes who will be taking the mat as WHMS Cheerleaders this season!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31916542/large_Cheer_Team_roster_.png",
    "page": "https://whm.lake.k12.fl.us/live-feed",
    "seen_at": [
     "whm"

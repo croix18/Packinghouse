@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:52:04-05:00",
+ "generated": "2026-12-22T10:50:56-05:00",
  "sources": [
   {
    "key": "lcs-videos",
@@ -7,7 +7,7 @@
    "url": "https://www.youtube.com/@lakeschools",
    "ok": true,
    "count": 15,
-   "fetched": "2026-12-21T20:52:04-05:00"
+   "fetched": "2026-12-22T10:50:57-05:00"
   },
   {
    "key": "lcs-events",
@@ -15,7 +15,7 @@
    "url": "https://www.lake.k12.fl.us/events",
    "ok": true,
    "count": 171,
-   "fetched": "2026-12-21T20:52:21-05:00"
+   "fetched": "2026-12-22T10:51:11-05:00"
   },
   {
    "key": "lcs-board",
@@ -23,15 +23,15 @@
    "url": "https://go.boarddocs.com/fla/lake/Board.nsf/Public",
    "ok": true,
    "count": 15,
-   "fetched": "2026-12-21T20:52:24-05:00"
+   "fetched": "2026-12-22T10:51:14-05:00"
   },
   {
    "key": "lcs-posts",
    "name": "Lake County Schools live feeds",
    "url": "https://www.lake.k12.fl.us/live-feed",
    "ok": true,
-   "count": 277,
-   "fetched": "2026-12-21T20:52:54-05:00"
+   "count": 275,
+   "fetched": "2026-12-22T10:51:38-05:00"
   },
   {
    "key": "city-events",
@@ -49,15 +49,15 @@
    "url": "https://clermontdowntown.com/events",
    "ok": true,
    "count": 2,
-   "fetched": "2026-12-21T20:52:55-05:00"
+   "fetched": "2026-12-22T10:51:39-05:00"
   },
   {
    "key": "library",
    "name": "Cooper Memorial Library",
    "url": "https://mylakelibrary.libcal.com/calendar/cml",
    "ok": true,
-   "count": 495,
-   "fetched": "2026-12-21T20:52:56-05:00"
+   "count": 494,
+   "fetched": "2026-12-22T10:51:40-05:00"
   },
   {
    "key": "city-rec",
@@ -75,7 +75,7 @@
    "url": "https://clermontfl.portal.civicclerk.com/",
    "ok": true,
    "count": 9,
-   "fetched": "2026-12-21T20:53:08-05:00"
+   "fetched": "2026-12-22T10:51:54-05:00"
   },
   {
    "key": "clermont-calendar",
@@ -93,13 +93,13 @@
    "url": "https://lakecountyfl.portal.civicclerk.com/",
    "ok": true,
    "count": 81,
-   "fetched": "2026-12-21T20:53:26-05:00"
+   "fetched": "2026-12-22T10:52:11-05:00"
   }
  ],
  "counts": {
-  "events": 534,
+  "events": 528,
   "meetings": 128,
-  "pinned": 531,
+  "pinned": 525,
   "geocode_lookups": 0
  },
  "unplaced": []

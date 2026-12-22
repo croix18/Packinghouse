@@ -1,51 +1,6 @@
 {
- "fetched": "2026-12-21T20:52:56-05:00",
+ "fetched": "2026-12-22T10:51:40-05:00",
  "items": [
-  {
-   "id": "library-libcal-20114-16913582-2026-11-21",
-   "title": "Weekly Scavenger Hunt",
-   "kind": "program",
-   "category": "Family",
-   "tags": [
-    "Youth Program"
-   ],
-   "date": "2026-11-21",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2026-11-21T00:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Join our Scavenger Hunt in the Children's Room! Young explorers are invited to search throughout the children’s area all week long to find hidden clues, characters, or objects. This fun activity encourages observation, reading, and library…",
-   "url": "https://mylakelibrary.libcal.com/event/16913582",
-   "source": "library",
-   "room": null
-  },
-  {
-   "id": "library-libcal-20114-15920714-2026-11-21",
-   "title": "MTG Commander League",
-   "kind": "event",
-   "category": "Arts & Culture",
-   "tags": [
-    "Arts & Entertainment",
-    "Community Engagement"
-   ],
-   "date": "2026-11-21",
-   "end_date": null,
-   "time": "9:30 AM",
-   "end_time": "12:30 PM",
-   "sort": "2026-11-21T09:30:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Come sling spells with the local community as we gather for MTG Commander League! As a more social format, Commander is a way to focus on having fun with friends playing Magic rather than simply defeating opponents. It's not the victory…",
-   "url": "https://mylakelibrary.libcal.com/event/15920714",
-   "source": "library",
-   "room": "Friends' Room"
-  },
   {
    "id": "library-libcal-20114-16038758-2026-11-23",
    "title": "Baby & Me Storytime",
@@ -11182,6 +11137,29 @@
    "lng": null,
    "summary": "Calling all quilters! Bring your current project and quilt with us! The Cooper Quilters Group meets every Tuesday from 9 AM to 2 PM. Registration not required.",
    "url": "https://mylakelibrary.libcal.com/event/17950151",
+   "source": "library",
+   "room": "Friends' Room"
+  },
+  {
+   "id": "library-libcal-20114-17950068-2027-12-22",
+   "title": "Cooper Writer's Group",
+   "kind": "event",
+   "category": "Arts & Culture",
+   "tags": [
+    "Arts & Entertainment",
+    "Community Engagement"
+   ],
+   "date": "2027-12-22",
+   "end_date": null,
+   "time": "1:00 PM",
+   "end_time": "3:00 PM",
+   "sort": "2027-12-22T13:00:00-05:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "Find your inspiration, hone your skills, and receive constructive feedback with this supportive writers group. Cooper Writer's Group meets on the 2nd and 4th Wednesdays of the month from 1 PM to 3 PM. Registration not required.",
+   "url": "https://mylakelibrary.libcal.com/event/17950068",
    "source": "library",
    "room": "Friends' Room"
   }
