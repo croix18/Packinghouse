@@ -1,25 +1,6 @@
 {
- "fetched": "2026-12-23T10:47:18-05:00",
+ "fetched": "2026-12-23T18:52:45-05:00",
  "items": [
-  {
-   "id": "main-street-6966a863efb2857314ccee54-2026-12-23",
-   "title": "Clermont Matters",
-   "kind": "event",
-   "category": "Community",
-   "tags": [],
-   "date": "2026-12-23",
-   "end_date": null,
-   "time": "9:00 AM",
-   "end_time": "10:00 AM",
-   "sort": "2026-12-23T09:00:00.066000-05:00",
-   "venue": "Clermont Historic Village",
-   "address": "490 West Avenue, Clermont, FL, 34711",
-   "lat": null,
-   "lng": null,
-   "summary": "Every fourth Wednesday, join us in the Historic Village to learn what's happening downtown directly from the people making it happen!",
-   "url": "https://clermontdowntown.com/events/clermont-matters-2026-y5w67-x4zer-txxmg-k796t-g6xe2-g8e8c-h5nxc-snw8b-n55ln-km6dw",
-   "source": "main-street"
-  },
   {
    "id": "main-street-69669d9fad562d37d811f365-2026-12-27",
    "title": "Downtown Clermont Farmers Market",

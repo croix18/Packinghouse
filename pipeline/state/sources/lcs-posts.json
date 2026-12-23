@@ -1,6 +1,20 @@
 {
- "fetched": "2026-12-23T10:47:17-05:00",
+ "fetched": "2026-12-23T18:52:44-05:00",
  "items": [
+  {
+   "id": "14168099",
+   "date": "2026-12-23",
+   "sort": "2026-12-23T12:58:36-05:00",
+   "author": "LPEC",
+   "district": false,
+   "text": "Panther Spotlight: Meet Ms. Oliver Lincoln Park Education Center is fortunate to have many talented, knowledgeable and dedicated professionals serving our students. Today, we are excited to recognize Tammy Oliver, who serves in two important roles at LPEC as our instructional dean and VE teacher. Ms. Oliver is a proud member of our LPEC team and recently earned a master’s degree in educational leadership. We celebrate her accomplishment and her continued commitment to professional growth, student success and supporting our staff. What motivated you to pursue your degree, and how do you hope…",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33288764/large_Ms-Oliver-option-B-yellow-photo-frame.png",
+   "page": "https://www.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "lpec"
+   ]
+  },
   {
    "id": "14106260",
    "date": "2026-12-23",
@@ -349,20 +363,6 @@
    "page": "https://ehs.lake.k12.fl.us/live-feed",
    "seen_at": [
     "ehs"
-   ]
-  },
-  {
-   "id": "14106916",
-   "date": "2026-12-18",
-   "sort": "2026-12-18T10:00:01-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Congratulations to our Students of the Month!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33060211/large_Y07FMXWGTsKeYjrDmXn8Ig.png",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -2300,20 +2300,6 @@
    "page": "https://gms.lake.k12.fl.us/live-feed",
    "seen_at": [
     "cegms"
-   ]
-  },
-  {
-   "id": "14008254",
-   "date": "2026-12-06",
-   "sort": "2026-12-06T11:22:21-05:00",
-   "author": "Jennifer Foote",
-   "district": false,
-   "text": "🌟 **Inspiring the Next Generation of Leaders and Engineers!** 🌟 A special thank-you to Mr. Maurice Smith for joining Lincoln Park’s Career and Postsecondary class last week! 🔬 Mr. Smith shared his life experiences, the challenges he overcame, and his professional journey from engineer to management at Lockheed Martin, giving students valuable insight into this career pathway. His story highlighted the importance of perseverance, education, leadership, and embracing opportunities for growth. ⚙️💡 We’re grateful to professionals like Mr. Smith who invest their time in our students, share…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32733301/large_LM_5.jpg",
-   "page": "https://www.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "lpec"
    ]
   },
   {
