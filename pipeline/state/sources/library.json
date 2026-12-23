@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T18:58:12-05:00",
+ "fetched": "2026-12-23T10:47:19-05:00",
  "items": [
   {
    "id": "library-libcal-20114-16038758-2026-11-23",
@@ -11162,6 +11162,51 @@
    "url": "https://mylakelibrary.libcal.com/event/17950068",
    "source": "library",
    "room": "Friends' Room"
+  },
+  {
+   "id": "library-libcal-20114-18245235-2027-12-23",
+   "title": "Library Closed for Christmas Eve (Observed)",
+   "kind": "program",
+   "category": "Community",
+   "tags": [
+    "Library Closed"
+   ],
+   "date": "2027-12-23",
+   "end_date": null,
+   "time": null,
+   "end_time": null,
+   "sort": "2027-12-23T00:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://mylakelibrary.libcal.com/event/18245235",
+   "source": "library",
+   "room": null
+  },
+  {
+   "id": "library-libcal-20114-17950224-2027-12-23",
+   "title": "Cancelled - Cooper Crafter's Group",
+   "kind": "program",
+   "category": "Books & Library",
+   "tags": [
+    "Community Engagement",
+    "Crafts"
+   ],
+   "date": "2027-12-23",
+   "end_date": null,
+   "time": "2:00 PM",
+   "end_time": "5:00 PM",
+   "sort": "2027-12-23T14:00:00-05:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "This program is cancelled due to the holiday closure. Bring your current project (be it yarn, thread, bead, fiber or paper) and craft with us! The Crafter's Group meets every Thursday from 2 PM to 5 PM. Registration not required.",
+   "url": "https://mylakelibrary.libcal.com/event/17950224",
+   "source": "library",
+   "room": null
   }
  ]
 }

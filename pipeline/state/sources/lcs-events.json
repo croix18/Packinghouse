@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T18:57:43-05:00",
+ "fetched": "2026-12-23T10:46:43-05:00",
  "items": [
   {
    "id": "lcs-68016512-2027-01-02",
@@ -3454,6 +3454,28 @@
    "source": "lcs-events",
    "schools": [
     "South Lake High"
+   ]
+  },
+  {
+   "id": "lcs-65524462-2027-06-21",
+   "title": "Governing Board Meeting",
+   "kind": "school",
+   "category": "Schools",
+   "tags": [],
+   "date": "2027-06-21",
+   "end_date": null,
+   "time": null,
+   "end_time": null,
+   "sort": "2027-06-21T00:00:00-04:00",
+   "venue": "Mascotte Charter",
+   "address": "460 Midway Ave, Mascotte",
+   "lat": 28.572444,
+   "lng": -81.885776,
+   "summary": "Please click here for more details.",
+   "url": "https://mse.lake.k12.fl.us/events",
+   "source": "lcs-events",
+   "schools": [
+    "Mascotte Charter"
    ]
   },
   {

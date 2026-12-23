@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:57:29-05:00",
+ "generated": "2026-12-23T10:46:26-05:00",
  "sources": [
   {
    "key": "lcs-videos",
@@ -7,23 +7,23 @@
    "url": "https://www.youtube.com/@lakeschools",
    "ok": true,
    "count": 15,
-   "fetched": "2026-12-22T18:57:29-05:00"
+   "fetched": "2026-12-23T10:46:27-05:00"
   },
   {
    "key": "lcs-events",
    "name": "Lake County Schools",
    "url": "https://www.lake.k12.fl.us/events",
    "ok": true,
-   "count": 171,
-   "fetched": "2026-12-22T18:57:43-05:00"
+   "count": 172,
+   "fetched": "2026-12-23T10:46:43-05:00"
   },
   {
    "key": "lcs-board",
    "name": "Lake County School Board (BoardDocs)",
    "url": "https://go.boarddocs.com/fla/lake/Board.nsf/Public",
    "ok": true,
-   "count": 15,
-   "fetched": "2026-12-22T18:57:46-05:00"
+   "count": 14,
+   "fetched": "2026-12-23T10:46:46-05:00"
   },
   {
    "key": "lcs-posts",
@@ -31,7 +31,7 @@
    "url": "https://www.lake.k12.fl.us/live-feed",
    "ok": true,
    "count": 273,
-   "fetched": "2026-12-22T18:58:11-05:00"
+   "fetched": "2026-12-23T10:47:17-05:00"
   },
   {
    "key": "city-events",
@@ -49,15 +49,15 @@
    "url": "https://clermontdowntown.com/events",
    "ok": true,
    "count": 2,
-   "fetched": "2026-12-22T18:58:12-05:00"
+   "fetched": "2026-12-23T10:47:18-05:00"
   },
   {
    "key": "library",
    "name": "Cooper Memorial Library",
    "url": "https://mylakelibrary.libcal.com/calendar/cml",
    "ok": true,
-   "count": 494,
-   "fetched": "2026-12-22T18:58:12-05:00"
+   "count": 496,
+   "fetched": "2026-12-23T10:47:19-05:00"
   },
   {
    "key": "city-rec",
@@ -75,7 +75,7 @@
    "url": "https://clermontfl.portal.civicclerk.com/",
    "ok": true,
    "count": 9,
-   "fetched": "2026-12-22T18:58:24-05:00"
+   "fetched": "2026-12-23T10:47:30-05:00"
   },
   {
    "key": "clermont-calendar",
@@ -93,13 +93,13 @@
    "url": "https://lakecountyfl.portal.civicclerk.com/",
    "ok": true,
    "count": 81,
-   "fetched": "2026-12-22T18:58:41-05:00"
+   "fetched": "2026-12-23T10:47:47-05:00"
   }
  ],
  "counts": {
-  "events": 528,
+  "events": 524,
   "meetings": 128,
-  "pinned": 525,
+  "pinned": 521,
   "geocode_lookups": 0
  },
  "unplaced": []

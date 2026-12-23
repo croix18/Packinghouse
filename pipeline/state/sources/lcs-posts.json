@@ -1,6 +1,34 @@
 {
- "fetched": "2026-12-22T18:58:11-05:00",
+ "fetched": "2026-12-23T10:47:17-05:00",
  "items": [
+  {
+   "id": "14106260",
+   "date": "2026-12-23",
+   "sort": "2026-12-23T10:00:00-05:00",
+   "author": "Tracey Hanson",
+   "district": false,
+   "text": "Happy Holiday from us at Tavares High to everyone. A special happy holiday from our out Senior Class President and our SGA President.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33057592/large_26_kids.jpg",
+   "page": "https://ths.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "ths"
+   ]
+  },
+  {
+   "id": "14166511",
+   "date": "2026-12-23",
+   "sort": "2026-12-23T08:30:20-05:00",
+   "author": "Mount Dora High",
+   "district": false,
+   "text": "WHY CHOOSE MDHS? More Than a Diploma. A Hurricane Experience. Florida families have choices when it comes to educating their children. Virtual, charter, private, homeschool, and traditional public education each offer different pathways. We want to make sure families know what is available right here in their own community! At Mount Dora High School, we believe education is about more than earning credits and receiving a diploma. It's about discovering talents, exploring careers, building relationships, developing leadership skills, celebrating achievements, and preparing for life beyond high…",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33283201/large_photo_1798032601842.png",
+   "page": "https://mdh.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "mdh"
+   ]
+  },
   {
    "id": "14155623",
    "date": "2026-12-21",
@@ -363,20 +391,6 @@
    "page": "https://gms.lake.k12.fl.us/live-feed",
    "seen_at": [
     "cegms"
-   ]
-  },
-  {
-   "id": "14073975",
-   "date": "2026-12-17",
-   "sort": "2026-12-17T19:02:51-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Attention anyone interested in trying out for the Softball team please see the information in the flyer.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32954912/large_ge2tysBM6kcw1JDHgelSqw.png",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -3599,6 +3613,20 @@
    ]
   },
   {
+   "id": "13831791",
+   "date": "2026-11-16",
+   "sort": "2026-11-16T05:26:52-05:00",
+   "author": "Mount Dora High",
+   "district": false,
+   "text": "This week in Cane Country:",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32170372/large_photo_1794824797247.png",
+   "page": "https://mdh.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "mdh"
+   ]
+  },
+  {
    "id": "13828992",
    "date": "2026-11-15",
    "sort": "2026-11-15T11:20:37-05:00",
@@ -4097,34 +4125,6 @@
    "page": "https://aca.lake.k12.fl.us/live-feed",
    "seen_at": [
     "amcaes"
-   ]
-  },
-  {
-   "id": "13754364",
-   "date": "2026-11-08",
-   "sort": "2026-11-08T11:53:14-05:00",
-   "author": "Mount Dora High",
-   "district": false,
-   "text": "This week in Cane Country!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31924911/large_photo_1794156762355.png",
-   "page": "https://mdh.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "mdh"
-   ]
-  },
-  {
-   "id": "13753973",
-   "date": "2026-11-08",
-   "sort": "2026-11-08T09:03:08-05:00",
-   "author": "Windy Hill Middle School",
-   "district": false,
-   "text": "Congratulations to our wolves who participated in the Florida Bandmaster's Association District 19 Star Spangled Middle School Honor Band yesterday at The Villages High School. Your represented Windy Hill with pride!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31923735/large_yaGV23jJE3pB8mvDp0sKzw.png",
-   "page": "https://whm.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "whm"
    ]
   }
  ]

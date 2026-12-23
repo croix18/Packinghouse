@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22T18:57:46-05:00",
+ "fetched": "2026-12-23T10:46:46-05:00",
  "items": [
   {
    "id": "lcs-board-dzft2e753f0d",
@@ -358,21 +358,6 @@
    "address": null,
    "cancelled": false,
    "page_url": "https://go.boarddocs.com/fla/lake/Board.nsf/goto?open&id=DX5GPK44C860",
-   "video_url": null,
-   "items": [],
-   "source": "lcs-boarddocs"
-  },
-  {
-   "id": "lcs-board-dwlqvf69a7f9",
-   "jurisdiction": "Lake County Schools",
-   "body": "School Board",
-   "title": "Regular School Board Meeting",
-   "date": "2026-08-24",
-   "time": null,
-   "sort": "2026-08-24T18:00",
-   "address": null,
-   "cancelled": false,
-   "page_url": "https://go.boarddocs.com/fla/lake/Board.nsf/goto?open&id=DWLQVF69A7F9",
    "video_url": null,
    "items": [],
    "source": "lcs-boarddocs"
