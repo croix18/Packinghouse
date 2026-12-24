@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T18:53:25-05:00",
+ "fetched": "2026-12-24T10:42:33-05:00",
  "items": [
   {
    "id": "lake-2805",
@@ -1474,6 +1474,20 @@
    "address": "Commission Chambers, Tavares",
    "cancelled": false,
    "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4123/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4111",
+   "jurisdiction": "Lake County Schools",
+   "body": "School Board",
+   "title": "School Board - Regular Meeting - 2nd Monday",
+   "date": "2027-07-12",
+   "time": "6:00 PM",
+   "sort": "2027-07-12T18:00:00-04:00",
+   "address": "Commission Chambers, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4111/overview",
    "items": [],
    "source": "lake-civicclerk"
   }

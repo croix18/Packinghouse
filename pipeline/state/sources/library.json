@@ -1,74 +1,6 @@
 {
- "fetched": "2026-12-23T18:52:46-05:00",
+ "fetched": "2026-12-24T10:42:09-05:00",
  "items": [
-  {
-   "id": "library-libcal-20114-16038758-2026-11-23",
-   "title": "Baby & Me Storytime",
-   "kind": "program",
-   "category": "Family",
-   "tags": [
-    "Storytime"
-   ],
-   "date": "2026-11-23",
-   "end_date": null,
-   "time": "11:00 AM",
-   "end_time": "11:30 AM",
-   "sort": "2026-11-23T11:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Join us for a lapsit storytime aimed at our youngest learners! During this storytime we will read books, sing songs and practice important pre-literacy skills for children ages 0-2. No registration is required, but space is limited to…",
-   "url": "https://mylakelibrary.libcal.com/event/16038758",
-   "source": "library",
-   "room": "Story Room"
-  },
-  {
-   "id": "library-libcal-20114-16882394-2026-11-23",
-   "title": "Irish Special Interest Group",
-   "kind": "program",
-   "category": "Books & Library",
-   "tags": [
-    "Educational",
-    "Genealogy",
-    "Partner Organization"
-   ],
-   "date": "2026-11-23",
-   "end_date": null,
-   "time": "1:00 PM",
-   "end_time": "2:30 PM",
-   "sort": "2026-11-23T13:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Virtual Meeting Discover Your Irish Roots with Pastfinders! Join our Irish Heritage SIG and explore the rich stories of your ancestry! We meet on the fourth Monday each month at 1 pm on Zoom. Registration is required. Meeting details and…",
-   "url": "https://mylakelibrary.libcal.com/event/16882394",
-   "source": "library",
-   "room": null
-  },
-  {
-   "id": "library-libcal-20114-16882430-2026-11-23",
-   "title": "Pastfinders Family Book Creator",
-   "kind": "program",
-   "category": "Family",
-   "tags": [
-    "Genealogy"
-   ],
-   "date": "2026-11-23",
-   "end_date": null,
-   "time": "7:00 PM",
-   "end_time": "8:00 PM",
-   "sort": "2026-11-23T19:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Family Book Creator Special Interest Group. This SIG is a continuation of the FBC Study Group sponsored by Pastfinders and Kinseekers. SIG Membership is limited to members of the Study Group at this time, we expect to open membership to…",
-   "url": "https://mylakelibrary.libcal.com/event/16882430",
-   "source": "library",
-   "room": null
-  },
   {
    "id": "library-libcal-20114-16882221-2026-11-24",
    "title": "Cooper Quilters Group",
@@ -11205,6 +11137,28 @@
    "lng": null,
    "summary": "This program is cancelled due to the holiday closure. Bring your current project (be it yarn, thread, bead, fiber or paper) and craft with us! The Crafter's Group meets every Thursday from 2 PM to 5 PM. Registration not required.",
    "url": "https://mylakelibrary.libcal.com/event/17950224",
+   "source": "library",
+   "room": null
+  },
+  {
+   "id": "library-libcal-20114-18245220-2027-12-24",
+   "title": "Library Closed for Christmas (Observed)",
+   "kind": "program",
+   "category": "Community",
+   "tags": [
+    "Library Closed"
+   ],
+   "date": "2027-12-24",
+   "end_date": null,
+   "time": null,
+   "end_time": null,
+   "sort": "2027-12-24T00:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://mylakelibrary.libcal.com/event/18245220",
    "source": "library",
    "room": null
   }

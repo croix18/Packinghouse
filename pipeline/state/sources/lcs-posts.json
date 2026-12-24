@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23T18:52:44-05:00",
+ "fetched": "2026-12-24T10:42:08-05:00",
  "items": [
   {
    "id": "14168099",
@@ -226,20 +226,6 @@
    ]
   },
   {
-   "id": "13985766",
-   "date": "2026-12-18",
-   "sort": "2026-12-18T19:00:00-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Happy Holidays from our Admin. Please be safe and enjoy the break.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32657490/large_Gemini_Generated_Image_8ylrvn8ylrvn8ylr.jpg",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
-   ]
-  },
-  {
    "id": "14150705",
    "date": "2026-12-18",
    "sort": "2026-12-18T18:25:55-05:00",
@@ -265,20 +251,6 @@
    "page": "https://lsa.lake.k12.fl.us/live-feed",
    "seen_at": [
     "lsa"
-   ]
-  },
-  {
-   "id": "14144246",
-   "date": "2026-12-18",
-   "sort": "2026-12-18T14:08:01-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Today at school, we had a special guest, Mr. Grinch!!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33193584/large_VKbXSDIUpXzs6Guj1vZsfA.png",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
