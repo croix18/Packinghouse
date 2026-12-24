@@ -1,6 +1,20 @@
 {
- "fetched": "2026-12-24T10:42:08-05:00",
+ "fetched": "2026-12-24T18:47:01-05:00",
  "items": [
+  {
+   "id": "14171228",
+   "date": "2026-12-24",
+   "sort": "2026-12-24T17:44:09-05:00",
+   "author": "Windy Hill Middle School",
+   "district": false,
+   "text": "PRISM has a new date! Get your tickets today! Tickets purchased for the Dec. show will be honored.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33298953/large_x5NCLKImS_7cr2yKc6wuVA.png",
+   "page": "https://whm.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "whm"
+   ]
+  },
   {
    "id": "14168099",
    "date": "2026-12-23",
@@ -181,20 +195,6 @@
    "page": "https://www.lake.k12.fl.us/live-feed",
    "seen_at": [
     "lpec"
-   ]
-  },
-  {
-   "id": "14144345",
-   "date": "2026-12-18",
-   "sort": "2026-12-18T20:23:21-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Once again, Mr. Grinch visited us today. Here are a few more photos. If you want to see more look tomorrow on our sister page the Tavares high newsroom on Facebook or Instagram for more photos happy holidays and thank you Mr. Grinch.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33194059/large_LAPfdM3q5txXc8V-msJ9MA.png",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -4041,48 +4041,6 @@
    "page": "https://whm.lake.k12.fl.us/live-feed",
    "seen_at": [
     "whm"
-   ]
-  },
-  {
-   "id": "13769969",
-   "date": "2026-11-09",
-   "sort": "2026-11-09T16:25:39-05:00",
-   "author": "Kelly Ferrie",
-   "district": false,
-   "text": "Spring Creek Charter November Newsletter is Ready! Click here to access: https://www.canva.com/design/DAHXwe79Fig/kh2bSXH6zbDkSf4XidgjOw/view?utm_content=DAHXwe79Fig&utm_campaign=designshare&utm_medium=link&utm_source=viewer",
-   "link": "https://www.canva.com/design/DAHXwe79Fig/kh2bSXH6zbDkSf4XidgjOw/view?utm_content=DAHXwe79Fig&utm_campaign=designshare&utm_medium=link&utm_source=viewer",
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31972166/large_Screenshot_2026-11-09_162253.png",
-   "page": "https://sce.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "sce"
-   ]
-  },
-  {
-   "id": "13768458",
-   "date": "2026-11-09",
-   "sort": "2026-11-09T15:27:23-05:00",
-   "author": "Kayla Hufstedler",
-   "district": false,
-   "text": "Today was full of smiles, stories, and lots of fun! Some of our kindergarten students had some very special visitors as Mrs. Neu's sixth-period middle school class came to spend time reading with them. Although some of the middle schoolers were a bit timid to begin with, these kindergarten kids brought them right out of their shells with all of the goofy things they said! They are so unintentionally funny. We can't wait to continue this with the rest of the kindergarten classes. Thank you Mrs. Neu and your students for making reading so much fun!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31966785/large_IMG_4754.jpeg",
-   "page": "https://sce.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "sce"
-   ]
-  },
-  {
-   "id": "13762181",
-   "date": "2026-11-09",
-   "sort": "2026-11-09T10:49:05-05:00",
-   "author": "Aurelia M. Cole Academy",
-   "district": false,
-   "text": "Veterans Day Wall of Heroes Help us honor our Veterans!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31947629/large_large_Vet_Flyer.png",
-   "page": "https://aca.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "amcaes"
    ]
   }
  ]

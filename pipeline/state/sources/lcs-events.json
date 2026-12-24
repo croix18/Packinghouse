@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T10:41:44-05:00",
+ "fetched": "2026-12-24T18:46:40-05:00",
  "items": [
   {
    "id": "lcs-68016512-2027-01-02",
@@ -398,28 +398,6 @@
    ]
   },
   {
-   "id": "lcs-63177407-2027-01-11",
-   "title": "SAC Meeting",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2027-01-11",
-   "end_date": null,
-   "time": "7:00 PM",
-   "end_time": "8:00 PM",
-   "sort": "2027-01-11T19:00:00-05:00",
-   "venue": "South Lake High",
-   "address": "15600 Silver Eagle Rd, Groveland",
-   "lat": 28.574162,
-   "lng": -81.816533,
-   "summary": "",
-   "url": "https://slh.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "South Lake High"
-   ]
-  },
-  {
    "id": "lcs-68016531-2027-01-12",
    "title": "Soccer, Boys JV @ Mount Dora",
    "kind": "school",
@@ -703,28 +681,6 @@
    "source": "lcs-events",
    "schools": [
     "Windy Hill Middle"
-   ]
-  },
-  {
-   "id": "lcs-63147848-2027-01-18",
-   "title": "Booster Meeting",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2027-01-18",
-   "end_date": null,
-   "time": "6:00 PM",
-   "end_time": "7:00 PM",
-   "sort": "2027-01-18T18:00:00-05:00",
-   "venue": "South Lake High",
-   "address": "15600 Silver Eagle Rd, Groveland",
-   "lat": 28.574162,
-   "lng": -81.816533,
-   "summary": "",
-   "url": "https://slh.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "South Lake High"
    ]
   },
   {
