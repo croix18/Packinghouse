@@ -1,97 +1,6 @@
 {
- "fetched": "2026-12-24T18:47:01-05:00",
+ "fetched": "2026-12-25T10:43:14-05:00",
  "items": [
-  {
-   "id": "library-libcal-20114-16882221-2026-11-24",
-   "title": "Cooper Quilters Group",
-   "kind": "program",
-   "category": "Arts & Culture",
-   "tags": [
-    "Crafts",
-    "Partner Organization"
-   ],
-   "date": "2026-11-24",
-   "end_date": null,
-   "time": "9:00 AM",
-   "end_time": "2:00 PM",
-   "sort": "2026-11-24T09:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Calling all quilters! Bring your current project and quilt with us! The Cooper Quilters Group meets every Tuesday from 9 AM to 2 PM. Registration not required.",
-   "url": "https://mylakelibrary.libcal.com/event/16882221",
-   "source": "library",
-   "room": "Friends' Room"
-  },
-  {
-   "id": "library-libcal-20114-16038819-2026-11-24",
-   "title": "Library & Me Storytime",
-   "kind": "program",
-   "category": "Family",
-   "tags": [
-    "Storytime"
-   ],
-   "date": "2026-11-24",
-   "end_date": null,
-   "time": "11:00 AM",
-   "end_time": "11:30 AM",
-   "sort": "2026-11-24T11:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Join us in our Story Room for a weekly themed storytime full of music, movement, and fun! Stick around after for our sensory play time and explore new skills with our fun sensory stations. This program is for children ages 2-4, but…",
-   "url": "https://mylakelibrary.libcal.com/event/16038819",
-   "source": "library",
-   "room": "Story Room"
-  },
-  {
-   "id": "library-libcal-20114-16038960-2026-11-24",
-   "title": "Weekly Kids Crafts",
-   "kind": "program",
-   "category": "Family",
-   "tags": [
-    "Crafts",
-    "Youth Program"
-   ],
-   "date": "2026-11-24",
-   "end_date": null,
-   "time": "12:00 PM",
-   "end_time": "7:00 PM",
-   "sort": "2026-11-24T12:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Stop by the Kids' Room to pick up a kit for our weekly crafts! These kits are geared toward our preschool age patrons, but are open to all ages and ability levels. No registration is required, but kits are limited to first come, first…",
-   "url": "https://mylakelibrary.libcal.com/event/16038960",
-   "source": "library",
-   "room": null
-  },
-  {
-   "id": "library-libcal-20114-15596574-2026-11-24",
-   "title": "Cooper Presents: Mike Morley Duo",
-   "kind": "event",
-   "category": "Family",
-   "tags": [
-    "Arts & Entertainment",
-    "Family Event"
-   ],
-   "date": "2026-11-24",
-   "end_date": null,
-   "time": "5:00 PM",
-   "end_time": "6:00 PM",
-   "sort": "2026-11-24T17:00:00-05:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "Cooper Memorial Library is pleased to welcome back local guitarist and vocalist Mike Morley for an encore performance. Joined by fellow musician John Kulin, they'll have you tapping your feet and dancing in your seat.",
-   "url": "https://mylakelibrary.libcal.com/event/15596574",
-   "source": "library",
-   "room": "Community Room (108A)"
-  },
   {
    "id": "library-libcal-20114-17868002-2026-11-25",
    "title": "Library Closing at 5pm",
@@ -11159,6 +11068,28 @@
    "lng": null,
    "summary": "",
    "url": "https://mylakelibrary.libcal.com/event/18245220",
+   "source": "library",
+   "room": null
+  },
+  {
+   "id": "library-libcal-20114-18245219-2027-12-25",
+   "title": "Library Closed",
+   "kind": "program",
+   "category": "Books & Library",
+   "tags": [
+    "Library Closed"
+   ],
+   "date": "2027-12-25",
+   "end_date": null,
+   "time": null,
+   "end_time": null,
+   "sort": "2027-12-25T00:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://mylakelibrary.libcal.com/event/18245219",
    "source": "library",
    "room": null
   }

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T18:47:29-05:00",
+ "fetched": "2026-12-25T10:43:40-05:00",
  "items": [
   {
    "id": "lake-2805",
@@ -1488,6 +1488,20 @@
    "address": "Commission Chambers, Tavares",
    "cancelled": false,
    "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4111/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4089",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "BCC - Regular Board Meeting",
+   "date": "2027-07-13",
+   "time": "9:00 AM",
+   "sort": "2027-07-13T09:00:00-04:00",
+   "address": "315 W Main St, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4089/overview",
    "items": [],
    "source": "lake-civicclerk"
   }

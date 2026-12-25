@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T18:47:01-05:00",
+ "fetched": "2026-12-25T10:43:12-05:00",
  "items": [
   {
    "id": "14171228",
@@ -100,6 +100,20 @@
    ]
   },
   {
+   "id": "14105795",
+   "date": "2026-12-19",
+   "sort": "2026-12-19T19:00:00-05:00",
+   "author": "Tracey Hanson",
+   "district": false,
+   "text": "Happy Holiday from us at Tavares High to everyone.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33055989/large_1.jpg",
+   "page": "https://ths.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "ths"
+   ]
+  },
+  {
    "id": "14152878",
    "date": "2026-12-19",
    "sort": "2026-12-19T14:42:39-05:00",
@@ -139,20 +153,6 @@
    "page": "https://www.lake.k12.fl.us/live-feed",
    "seen_at": [
     "lpec"
-   ]
-  },
-  {
-   "id": "14106169",
-   "date": "2026-12-19",
-   "sort": "2026-12-19T10:00:00-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Happy Holiday from us at Tavares High to everyone.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33057289/large_21.jpg",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
