@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:42:19-05:00",
+ "generated": "2026-12-25T18:33:55-05:00",
  "sources": [
   {
    "key": "lcs-videos",
@@ -7,7 +7,7 @@
    "url": "https://www.youtube.com/@lakeschools",
    "ok": true,
    "count": 15,
-   "fetched": "2026-12-25T10:42:20-05:00"
+   "fetched": "2026-12-25T18:33:55-05:00"
   },
   {
    "key": "lcs-events",
@@ -15,7 +15,7 @@
    "url": "https://www.lake.k12.fl.us/events",
    "ok": true,
    "count": 170,
-   "fetched": "2026-12-25T10:42:37-05:00"
+   "fetched": "2026-12-25T18:34:06-05:00"
   },
   {
    "key": "lcs-board",
@@ -23,15 +23,15 @@
    "url": "https://go.boarddocs.com/fla/lake/Board.nsf/Public",
    "ok": true,
    "count": 14,
-   "fetched": "2026-12-25T10:42:40-05:00"
+   "fetched": "2026-12-25T18:34:09-05:00"
   },
   {
    "key": "lcs-posts",
    "name": "Lake County Schools live feeds",
    "url": "https://www.lake.k12.fl.us/live-feed",
    "ok": true,
-   "count": 267,
-   "fetched": "2026-12-25T10:43:12-05:00"
+   "count": 261,
+   "fetched": "2026-12-25T18:34:26-05:00"
   },
   {
    "key": "city-events",
@@ -49,7 +49,7 @@
    "url": "https://clermontdowntown.com/events",
    "ok": true,
    "count": 1,
-   "fetched": "2026-12-25T10:43:13-05:00"
+   "fetched": "2026-12-25T18:34:26-05:00"
   },
   {
    "key": "library",
@@ -57,7 +57,7 @@
    "url": "https://mylakelibrary.libcal.com/calendar/cml",
    "ok": true,
    "count": 491,
-   "fetched": "2026-12-25T10:43:14-05:00"
+   "fetched": "2026-12-25T18:34:27-05:00"
   },
   {
    "key": "city-rec",
@@ -75,7 +75,7 @@
    "url": "https://clermontfl.portal.civicclerk.com/",
    "ok": true,
    "count": 9,
-   "fetched": "2026-12-25T10:43:25-05:00"
+   "fetched": "2026-12-25T18:34:35-05:00"
   },
   {
    "key": "clermont-calendar",
@@ -93,7 +93,7 @@
    "url": "https://lakecountyfl.portal.civicclerk.com/",
    "ok": true,
    "count": 83,
-   "fetched": "2026-12-25T10:43:40-05:00"
+   "fetched": "2026-12-25T18:34:52-05:00"
   }
  ],
  "counts": {

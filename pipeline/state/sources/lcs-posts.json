@@ -1,6 +1,20 @@
 {
- "fetched": "2026-12-25T10:43:12-05:00",
+ "fetched": "2026-12-25T18:34:26-05:00",
  "items": [
+  {
+   "id": "14172337",
+   "date": "2026-12-25",
+   "sort": "2026-12-25T14:56:06-05:00",
+   "author": "LPEC",
+   "district": false,
+   "text": "Merry Christmas from Lincoln Park Education Center! From our Panther family to yours, we wish our students, families and community a season filled with peace and joy.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33303394/large_C4F3F00E-26AE-437A-ABEA-38D21E68835C.jpeg",
+   "page": "https://www.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "lpec"
+   ]
+  },
   {
    "id": "14171228",
    "date": "2026-12-24",
@@ -125,20 +139,6 @@
    "page": "https://lhs.lake.k12.fl.us/live-feed",
    "seen_at": [
     "lhs"
-   ]
-  },
-  {
-   "id": "14083385",
-   "date": "2026-12-19",
-   "sort": "2026-12-19T14:05:00-05:00",
-   "author": "Tracey Hanson",
-   "district": false,
-   "text": "Thank You Sunday Cool Team......",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32982720/large_Sunday_Cool_2.jpeg",
-   "page": "https://ths.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ths"
    ]
   },
   {
@@ -2247,20 +2247,6 @@
    ]
   },
   {
-   "id": "14008570",
-   "date": "2026-12-06",
-   "sort": "2026-12-06T12:46:21-05:00",
-   "author": "Jennifer Foote",
-   "district": false,
-   "text": "🎤 **Taking the Stage and Building Future-Ready Skills!** Last week, students in Mrs. Steele’s class took the stage to deliver speeches highlighting essential workforce skills. 🗣️ They collaborated in groups to develop their presentations while practicing key abilities such as teamwork, communication, and public speaking. 🤝 We’re incredibly proud 💙 of the hard work, dedication, and preparation our students demonstrated. It was wonderful to see them share their knowledge, support one another, and showcase their talents in front of an audience. 🙌 Way to go, Mrs. Steele’s class! Keep growing and…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32734014/large_IMG_5707_2.jpeg",
-   "page": "https://www.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "lpec"
-   ]
-  },
-  {
    "id": "14008516",
    "date": "2026-12-06",
    "sort": "2026-12-06T12:26:30-05:00",
@@ -3968,79 +3954,6 @@
    "page": "https://mms.lake.k12.fl.us/live-feed",
    "seen_at": [
     "mdm"
-   ]
-  },
-  {
-   "id": "13784284",
-   "date": "2026-11-10",
-   "sort": "2026-11-10T16:18:08-05:00",
-   "author": "Treadway Elementary",
-   "district": false,
-   "text": "Treadyway would like to say THANK YOU to all the veterans out there. We have some special veterans here on campus as well. Our Kindergarten kiddos surprised some of our veterans today with a token of gratitude. A quick snapshot ...",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32012671/large_Veterans_1.jpg",
-   "page": "https://twe.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "twes"
-   ]
-  },
-  {
-   "id": "13783745",
-   "date": "2026-11-10",
-   "sort": "2026-11-10T15:55:45-05:00",
-   "author": "The Villages Elementary of Lady Lake",
-   "district": false,
-   "text": "Interested in becoming a PE Teacher Assistant? Call for more information!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32010890/large_Hootie_PE_TA.png",
-   "page": "https://vel.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "vell"
-   ]
-  },
-  {
-   "id": "13782633",
-   "date": "2026-11-10",
-   "sort": "2026-11-10T15:09:38-05:00",
-   "author": "LCS Communications",
-   "district": true,
-   "text": "✨ Last Chance to Register! ✨ The Lake County Schools College and Career Expo is just around the corner! Join us on December 10th for an inspiring event dedicated to empowering students and building our local workforce. Let’s create opportunities together! 💼 The last day to register for this event is November 13th. Check with your school’s guidance office to see if there is still space available and how to register! #FutureWorkforce #LakeCountyExpo #YouthEmpowerment",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32007647/large_Expo_111026.jpg",
-   "page": "https://www.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "erh",
-    "mdh",
-    "slh",
-    "umh"
-   ]
-  },
-  {
-   "id": "13777523",
-   "date": "2026-11-10",
-   "sort": "2026-11-10T11:19:24-05:00",
-   "author": "Astatula Elementary",
-   "district": false,
-   "text": "World Kindness Day! Friday, November 13th",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31992006/large_Blue_and_White_Modern_World_Water_Day_Instagram_Story.png",
-   "page": "https://ael.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ae"
-   ]
-  },
-  {
-   "id": "13777461",
-   "date": "2026-11-10",
-   "sort": "2026-11-10T11:16:08-05:00",
-   "author": "Windy Hill Middle School",
-   "district": false,
-   "text": "IT’S OFFICIAL! Huge congratulations to all the student-athletes who made the Boys and Girls Basketball teams! Hard work pays off. Get ready for a great season!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31992102/large_girls_basketball_roster.png",
-   "page": "https://whm.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "whm"
    ]
   }
  ]
