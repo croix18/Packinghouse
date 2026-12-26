@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T18:34:35-05:00",
+ "fetched": "2026-12-26T09:54:23-05:00",
  "items": [
   {
    "id": "clermont-1730",
@@ -46,17 +46,7 @@
    "page_url": "https://clermontfl.portal.civicclerk.com/event/1847/overview",
    "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5856,plainText=false)",
    "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5857,plainText=false)",
-   "items": [
-    {
-     "section": "New business",
-     "items": [
-      "Main Street Agreement",
-      "Update from Groups",
-      "Downtown Master Plan Update"
-     ],
-     "more": 0
-    }
-   ],
+   "items": [],
    "source": "clermont-civicclerk"
   },
   {
@@ -72,58 +62,7 @@
    "page_url": "https://clermontfl.portal.civicclerk.com/event/1718/overview",
    "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5854,plainText=false)",
    "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5855,plainText=false)",
-   "items": [
-    {
-     "section": "Presentations",
-     "items": [
-      "Employee of the Quarter",
-      "Annual Investment Review Presentation"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Consent agenda",
-     "items": [
-      "​Meeting Minutes",
-      "Addendum to First Amended Interlocal Agreement School Facilities Planning and Siting",
-      "Resolution No. 2026-046R FYE 2026 Amend Budget",
-      "RFQ Evaluation On-Call Professional Consult Svcs.",
-      "Piggyback Term Contract Fire Station No. 2",
-      "Piggyback Term Contract SCADA Services",
-      "Sommer Sports",
-      "Clermont Main Street",
-      "Clermont Special Events"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Unfinished business",
-     "items": [
-      "Ordinance No. 2026-025 Final",
-      "Resolution 2026-022R ​",
-      "Ordinance No. 2026-006 Final Oakley Seaver Recreation SSCPA",
-      "Ordinance No. 2026-007 Final Oakley Seaver Recreation Rezone",
-      "Ordinance No. 2026-033 Final Clermont West - Fox Hill Annexation",
-      "Ordinance No. 2026-034 Final Clermont West - Fox Hill SSCPA",
-      "Ordinance No. 2026-035 Final Clermont West - Fox Hill Rezoning"
-     ],
-     "more": 0
-    },
-    {
-     "section": "New business",
-     "items": [
-      "Resolution No. 2026-042R Fine Ink Studios CUP",
-      "Unsolicited Proposal ARC Multi-Use Recreational Center",
-      "Ordinance No. 2026-037 Intro John's Lake Auto Annexation",
-      "Ordinance No. 2026-038 Intro Johns Lake Auto Small-scale Comprehensive Plan Amendment",
-      "Ordinance No. 2026-039 Intro Johns Lake Auto Rezoning",
-      "Ordinance No. 2026-040 Hartle Hills Intro Annex",
-      "Ordinance No. 2026-041 Hartle Hills I ntro Small-scale Comprehensive Plan Amendment",
-      "Ordinance No. 2026-042 Hartle Hills Intro Rezoning"
-     ],
-     "more": 0
-    }
-   ],
+   "items": [],
    "source": "clermont-civicclerk"
   },
   {

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25T18:34:26-05:00",
+ "fetched": "2026-12-26T09:54:14-05:00",
  "items": [
   {
    "id": "14172337",
@@ -114,14 +114,14 @@
    ]
   },
   {
-   "id": "14105795",
-   "date": "2026-12-19",
-   "sort": "2026-12-19T19:00:00-05:00",
+   "id": "14106179",
+   "date": "2026-12-20",
+   "sort": "2026-12-20T10:00:00-05:00",
    "author": "Tracey Hanson",
    "district": false,
    "text": "Happy Holiday from us at Tavares High to everyone.",
    "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33055989/large_1.jpg",
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33057319/large_22.jpg",
    "page": "https://ths.lake.k12.fl.us/live-feed",
    "seen_at": [
     "ths"
@@ -3898,62 +3898,6 @@
    "page": "https://uhs.lake.k12.fl.us/live-feed",
    "seen_at": [
     "umh"
-   ]
-  },
-  {
-   "id": "13731754",
-   "date": "2026-11-11",
-   "sort": "2026-11-11T08:00:00-05:00",
-   "author": "Oak Park Middle School",
-   "district": false,
-   "text": "VETERANS DAY | HONORING OUR OWN Today, we proudly recognize two members of our Silver Knight family who answered the call to serve our nation before continuing their commitment to making a difference in the lives of others. ❤️🤍💙 ⚓ Mr. John Mason United States Navy — Petty Officer Second Class (PO2) United States Army Reserve — Officer Candidate (E-5) 🎖️ Mr. Brian Coy United States Marine Corps — Sergeant From serving our country to inspiring the next generation, these gentlemen remind us that service, dedication, and commitment extend far beyond the uniform. The photographs featured in our…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/31851139/large_Oak_Park_Veterans_Day_Tribute.png",
-   "page": "https://oms.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "opm"
-   ]
-  },
-  {
-   "id": "13788375",
-   "date": "2026-11-11",
-   "sort": "2026-11-11T07:55:08-05:00",
-   "author": "Windy Hill Middle School",
-   "district": false,
-   "text": "On this Veterans Day we want to thank three very special Wolves who served in the US Military. Thank you Officer Biggs, Mr. Heller, and Mr. Perkins for your dedication to our county and our Wolves! 🇺🇸",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32023667/large_xt9JDMLoZJ6_uwmWMlxLUw.png",
-   "page": "https://whm.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "whm"
-   ]
-  },
-  {
-   "id": "13787989",
-   "date": "2026-11-11",
-   "sort": "2026-11-11T06:00:47-05:00",
-   "author": "Mount Dora High",
-   "district": false,
-   "text": "Happy Veterans Day! Reminder: No School Today. Today, Mount Dora High School proudly honors the brave men and women who have served our nation. To our veterans, including members of our Hurricane families and community, THANK YOU for your service, sacrifice, and dedication to protecting our freedoms. Your courage and commitment inspire us all! 🇺🇸 🧡🤍 One Team. One Purpose.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32022890/large_photo_1794394743494.png",
-   "page": "https://mdh.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "mdh"
-   ]
-  },
-  {
-   "id": "13784482",
-   "date": "2026-11-11",
-   "sort": "2026-11-11T00:00:00-05:00",
-   "author": "Mt. Dora Middle",
-   "district": false,
-   "text": "We honor those who have served. Thank you personally for your service and for the sacrifices your families make. Our school community is grateful and proud to have you as part of our Mount Dora Middle School family. A reminder that there is no school today, Wednesday, November 11, in observance of Veterans Day. Classes resume Thursday, November 12. Wishing you a meaningful day of remembrance and time with your loved ones.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32013200/large_Blue_Red_White_Modern_Veterans_Day_Instagram_Post__1_.png",
-   "page": "https://mms.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "mdm"
    ]
   }
  ]
