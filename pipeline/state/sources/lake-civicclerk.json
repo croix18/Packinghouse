@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26T18:01:52-05:00",
+ "fetched": "2026-12-27T10:19:21-05:00",
  "items": [
   {
    "id": "lake-2805",
@@ -1502,6 +1502,20 @@
    "address": "315 W Main St, Tavares",
    "cancelled": false,
    "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4089/overview",
+   "items": [],
+   "source": "lake-civicclerk"
+  },
+  {
+   "id": "lake-4103",
+   "jurisdiction": "Lake County",
+   "body": "County Commission",
+   "title": "Public Lands and Trails Acquisition Advisory Committee",
+   "date": "2027-07-15",
+   "time": "9:00 AM",
+   "sort": "2027-07-15T09:00:00-04:00",
+   "address": "315 West Main Street, Tavares",
+   "cancelled": false,
+   "page_url": "https://lakecountyfl.portal.civicclerk.com/event/4103/overview",
    "items": [],
    "source": "lake-civicclerk"
   }

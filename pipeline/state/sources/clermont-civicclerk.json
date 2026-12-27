@@ -1,22 +1,6 @@
 {
- "fetched": "2026-12-26T18:01:37-05:00",
+ "fetched": "2026-12-27T10:19:04-05:00",
  "items": [
-  {
-   "id": "clermont-1730",
-   "jurisdiction": "Clermont",
-   "body": "City Council",
-   "title": "City Council Meeting",
-   "date": "2026-10-27",
-   "time": "3:00 PM",
-   "sort": "2026-10-27T15:00:00-04:00",
-   "address": "685 W. Montrose Street, Clermont",
-   "cancelled": false,
-   "page_url": "https://clermontfl.portal.civicclerk.com/event/1730/overview",
-   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5846,plainText=false)",
-   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5847,plainText=false)",
-   "items": [],
-   "source": "clermont-civicclerk"
-  },
   {
    "id": "clermont-1769",
    "jurisdiction": "Clermont",
