@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27T18:15:46-05:00",
+ "fetched": "2026-12-28T13:59:20-05:00",
  "items": [
   {
    "id": "library-libcal-20114-15060424-2026-11-26",
@@ -10932,6 +10932,29 @@
    "url": "https://mylakelibrary.libcal.com/event/18245219",
    "source": "library",
    "room": null
+  },
+  {
+   "id": "library-libcal-20114-17950152-2027-12-28",
+   "title": "Cooper Quilters Group",
+   "kind": "program",
+   "category": "Arts & Culture",
+   "tags": [
+    "Crafts",
+    "Partner Organization"
+   ],
+   "date": "2027-12-28",
+   "end_date": null,
+   "time": "9:00 AM",
+   "end_time": "2:00 PM",
+   "sort": "2027-12-28T09:00:00-05:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "Calling all quilters! Bring your current project and quilt with us! The Cooper Quilters Group meets every Tuesday from 9 AM to 2 PM. Registration not required.",
+   "url": "https://mylakelibrary.libcal.com/event/17950152",
+   "source": "library",
+   "room": "Friends' Room"
   }
  ]
 }
