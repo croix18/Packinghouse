@@ -1,28 +1,6 @@
 {
- "fetched": "2026-12-28T21:36:52-05:00",
+ "fetched": "2026-12-29T11:31:15-05:00",
  "items": [
-  {
-   "id": "library-libcal-20114-15060424-2026-11-26",
-   "title": "Library Closed for Thanksgiving",
-   "kind": "program",
-   "category": "Books & Library",
-   "tags": [
-    "Library Closed"
-   ],
-   "date": "2026-11-26",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2026-11-26T00:00",
-   "venue": "Cooper Memorial Library",
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "summary": "",
-   "url": "https://mylakelibrary.libcal.com/event/15060424",
-   "source": "library",
-   "room": null
-  },
   {
    "id": "library-libcal-20114-16038759-2026-11-30",
    "title": "Baby & Me Storytime",
