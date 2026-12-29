@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T13:59:18-05:00",
+ "fetched": "2026-12-28T21:36:51-05:00",
  "items": [
   {
    "id": "14172337",
@@ -3665,20 +3665,6 @@
    "page": "https://lhe.lake.k12.fl.us/live-feed",
    "seen_at": [
     "lhe"
-   ]
-  },
-  {
-   "id": "13813105",
-   "date": "2026-11-13",
-   "sort": "2026-11-13T19:21:52-05:00",
-   "author": "Pine Ridge Elementary",
-   "district": false,
-   "text": "🐻💚💛 Happy National School Psychology Week! A big Pine Ridge thank you to David Johnson for the care, dedication, and support he provides to our students and staff. Your expertise and commitment make a difference every day. We appreciate all you do to help our Bears thrive, learn, and succeed! 💚💛",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32109501/large_Psych_Week.jpg",
-   "page": "https://pre.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "pres"
    ]
   }
  ]
