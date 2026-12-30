@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T19:57:31-05:00",
+ "fetched": "2026-12-30T11:03:51-05:00",
  "items": [
   {
    "id": "lcs-board-dzft2e753f0d",
@@ -291,21 +291,6 @@
    "address": null,
    "cancelled": false,
    "page_url": "https://go.boarddocs.com/fla/lake/Board.nsf/goto?open&id=DXGJAZ4C5076",
-   "video_url": null,
-   "items": [],
-   "source": "lcs-boarddocs"
-  },
-  {
-   "id": "lcs-board-dx5gpk44c860",
-   "jurisdiction": "Lake County Schools",
-   "body": "School Board Workshop",
-   "title": "School Board Workshop",
-   "date": "2026-08-31",
-   "time": null,
-   "sort": "2026-08-31T18:00",
-   "address": null,
-   "cancelled": false,
-   "page_url": "https://go.boarddocs.com/fla/lake/Board.nsf/goto?open&id=DX5GPK44C860",
    "video_url": null,
    "items": [],
    "source": "lcs-boarddocs"

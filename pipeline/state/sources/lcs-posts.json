@@ -1,6 +1,20 @@
 {
- "fetched": "2026-12-29T19:57:56-05:00",
+ "fetched": "2026-12-30T11:04:15-05:00",
  "items": [
+  {
+   "id": "14178063",
+   "date": "2026-12-30",
+   "sort": "2026-12-30T08:32:20-05:00",
+   "author": "Lake Minneola High",
+   "district": false,
+   "text": "Seniors and Parents, I hope you are all having a wonderful holiday break and getting some much need relaxation. I wanted to send a reminder about Grad Bash. Tickets are on sale for $175 until January 15th. That is a hard cut-off date, and I cannot sell any tickets past that date. Ticket price includes the early park admission, grad bash event, and the bus. Grad Bash takes place on Friday, April 16th. Busses will leave school at 3:00pm and we will return around 3:30am. If you are interested in going, tickets can be purchased on school cash, or in cash in my classroom when we return. Thank you…",
+   "link": null,
+   "image": null,
+   "page": "https://lmh.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "lmh"
+   ]
+  },
   {
    "id": "14172337",
    "date": "2026-12-25",
@@ -2093,20 +2107,6 @@
    ]
   },
   {
-   "id": "14018794",
-   "date": "2026-12-07",
-   "sort": "2026-12-07T13:21:28-05:00",
-   "author": "Lake Minneola High",
-   "district": false,
-   "text": "Day 86 Update: Today was AVID Day on the Hill, helping our Hawks prepare for life after Lake Minneola. Students explored careers in firefighting and emergency medical services (EMTs), and we’re celebrating the quick thinkers who answered today’s trivia question first. Way to go, Hawks! #OneHawk",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32764179/large_IMG_7215.JPEG",
-   "page": "https://lmh.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "lmh"
-   ]
-  },
-  {
    "id": "14013395",
    "date": "2026-12-07",
    "sort": "2026-12-07T11:06:24-05:00",
@@ -3637,20 +3637,6 @@
    "page": "https://twe.lake.k12.fl.us/live-feed",
    "seen_at": [
     "twes"
-   ]
-  },
-  {
-   "id": "13828597",
-   "date": "2026-11-15",
-   "sort": "2026-11-15T06:28:24-05:00",
-   "author": "Mount Dora High",
-   "district": false,
-   "text": "Congrats MDHS Marching Canes!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32162019/large_photo_1794742078816.jpg",
-   "page": "https://mdh.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "mdh"
    ]
   }
  ]
