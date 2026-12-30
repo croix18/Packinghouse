@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T11:31:24-05:00",
+ "fetched": "2026-12-29T19:58:06-05:00",
  "items": [
   {
    "id": "clermont-1769",
@@ -279,6 +279,44 @@
      "items": [
       "Board Appointments"
      ],
+     "more": 0
+    }
+   ],
+   "source": "clermont-civicclerk"
+  },
+  {
+   "id": "clermont-1771",
+   "jurisdiction": "Clermont",
+   "body": "Planning & Zoning Commission",
+   "title": "Planning and Zoning Commission",
+   "date": "2027-01-05",
+   "time": "6:30 PM",
+   "sort": "2027-01-05T18:30:00-05:00",
+   "address": null,
+   "cancelled": false,
+   "page_url": "https://clermontfl.portal.civicclerk.com/event/1771/overview",
+   "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5898,plainText=false)",
+   "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5899,plainText=false)",
+   "items": [
+    {
+     "section": "Minutes",
+     "items": [
+      "Approval of the November 3, 2026 Planning and Zoning meeting minutes."
+     ],
+     "more": 0
+    },
+    {
+     "section": "New business",
+     "items": [
+      "Ordinance No. 2027-003 Johns Lake Auto Small-scale Comprehensive Plan Amendment",
+      "Ordinance No. 2027-004 Johns Lake Auto Rezoning",
+      "Resolution 2027-002R Johns Lake Auto Conditional Use Permit"
+     ],
+     "more": 0
+    },
+    {
+     "section": "Discussion of non-agenda items",
+     "items": [],
      "more": 0
     }
    ],
