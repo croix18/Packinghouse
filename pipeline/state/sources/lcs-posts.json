@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30T19:40:26-05:00",
+ "fetched": "2026-12-31T11:23:31-05:00",
  "items": [
   {
    "id": "14178063",
@@ -3553,76 +3553,6 @@
    "page": "https://uhs.lake.k12.fl.us/live-feed",
    "seen_at": [
     "umh"
-   ]
-  },
-  {
-   "id": "13836586",
-   "date": "2026-11-16",
-   "sort": "2026-11-16T10:52:05-05:00",
-   "author": "Treadway Elementary",
-   "district": false,
-   "text": "🎉 Congratulations to our Pre-K and Kindergarten team—the winners of The Great Treadway Coin Clash! 🏆 Our school community met its coin goal, helping us spruce up the school by wrapping our three main front doors! Thank you, families, for your wonderful support! 💚✨ #TreadwayElementary #GreatTreadwayCoinClash #SchoolCommunity",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32181752/large_coin_clash_2.jpg",
-   "page": "https://twe.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "twes"
-   ]
-  },
-  {
-   "id": "13836025",
-   "date": "2026-11-16",
-   "sort": "2026-11-16T10:31:07-05:00",
-   "author": "Treadway Elementary",
-   "district": false,
-   "text": "❄️ Join us for *Freezin’*, an original play by Treadway Elementary’s Performing Arts Club! 🎭 📅 Friday, December 4, 2026 🚪 Doors open at 5:30 PM | 🎬 Show starts at 6:00 PM ⏱️ Approximately 30 minutes Admission is $5 for adults and free for children. Drinks and popcorn will be available for purchase, and donations at the door will support our spring performance. We can’t wait to see you there! #TreadwayElementary #Freezin #PerformingArts #SchoolCommunity",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32180446/large_magic-school-image-1793654344423.png",
-   "page": "https://twe.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "twes"
-   ]
-  },
-  {
-   "id": "13835628",
-   "date": "2026-11-16",
-   "sort": "2026-11-16T10:15:19-05:00",
-   "author": "Lake Hills School",
-   "district": false,
-   "text": "SAC meeting.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32179589/large_sac_dec.png",
-   "page": "https://lhe.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "lhe"
-   ]
-  },
-  {
-   "id": "13832238",
-   "date": "2026-11-16",
-   "sort": "2026-11-16T07:51:09-05:00",
-   "author": "Leesburg Elementary School",
-   "district": false,
-   "text": "Join us at Skate World tonight from 5:30–7:30 PM for a fun night out supporting the LES music program! 🎟️ Admission: $9.42 per person — or $9.00 if you pay with cash! (Includes regular or inline skate rental; speed skates are an extra $5.21, or $5.00 cash). 📍 Where: Skate World (424 N Palmetto St, Leesburg) ⚠️ Note: Passes are not accepted for this event. Bring the whole family and invite your friends! 🦅💙💛 See you there!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32171352/large_Screenshot_2026-11-16_074857.png",
-   "page": "https://lel.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "les"
-   ]
-  },
-  {
-   "id": "13831791",
-   "date": "2026-11-16",
-   "sort": "2026-11-16T05:26:52-05:00",
-   "author": "Mount Dora High",
-   "district": false,
-   "text": "This week in Cane Country:",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32170372/large_photo_1794824797247.png",
-   "page": "https://mdh.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "mdh"
    ]
   }
  ]
