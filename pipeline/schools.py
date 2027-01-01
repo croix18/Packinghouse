@@ -15,7 +15,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 from common import ROOT, TZ, UA, SourceError, clean, clock, get, read_json, shorten, slug, today, title_key, window
 
@@ -154,6 +154,31 @@ def school_called(text, level=None):
     return hits[0] if len(hits) == 1 else None
 
 
+def calm(title):
+    """"Game - Girls Basketball VS EAST RIDGE" -> "… vs East Ridge": the opponent in capitals, unless it is initials."""
+    def opponent(m):
+        words = [w if w.lower() in NICKNAMES and w.lower() != "gray" else w.capitalize() for w in m.group(2).split()]
+        return f" {'@' if m.group(1) == '@' else 'vs'} {' '.join(words)}"
+    return re.sub(r"\s+(@|VS\.?|vs\.?)\s+([A-Z][A-Z .'&-]*[A-Z])\s*$", opponent, title)
+
+
+# Opponents that are not Lake County Schools' own, as the middle schools write them
+ELSEWHERE = {"imagine": "Imagine South Lake"}
+
+
+def tidy_place(text):
+    """A meeting's room and address as one readable line: "Commission Chambers-315 W. Main St., Tavares" and
+    "LCEA Main Office -1713 South St, Leesburg, FL 34748, USA" are the same kind of thing written two ways."""
+    text = re.sub(r",\s*FL,\s*USA\b", "", (text or "").strip())
+    text = re.sub(r",?\s*(USA|United States)\.?$", "", text)
+    text = re.sub(r",?\s+(Florida|FL|Fl)\b\.?,?\s*(\d{5})?$", "", text).strip(" ,")
+    text = re.sub(r"\s*-\s*(?=\d)|(?<=[A-Za-z.])-\s+|\s+-\s+", ", ", text)
+    # "Board Room 201 W. Burleigh Blvd." is a room, then a street number
+    text = re.sub(r"(?<=[a-z])\s+(?=\d{2,5}\s+(?:[NSEW]\.?\s+)?[A-Z][a-z]+\s+(?:St|Street|Ave|Avenue|Blvd|Rd|Road|Dr)\b)", ", ", text)
+    text = re.sub(r"(?<=\.)\s+(?=(?:Tavares|Clermont|Leesburg|Minneola|Groveland|Eustis|Mount Dora)$)", ", ", text)
+    return text or None
+
+
 def tidy_address(text):
     text = re.sub(r",?\s*(USA|United States)\.?$", "", (text or "").strip())
     return re.sub(r",?\s+(Florida|FL)\b,?\s*(\d{5})?$", "", text).strip(" ,")
@@ -182,7 +207,7 @@ def tidy_event(e):
     away = re.search(r"@\s*(.*)$", e["title"])
     opponent = away.group(1).strip() if away else ""
     is_away = bool(away) or "(away)" in e["title"].lower()
-    e["title"] = re.sub(r"\s*(@|\bvs\.?)\s*$", "", e["title"], flags=re.I)
+    e["title"] = calm(re.sub(r"\s*(@|\bvs\.?)\s*$", "", e["title"], flags=re.I))
     if e["time"] == "12:00 AM" and not e["end_time"]:   # the platform's answer when a school leaves the time blank
         e["time"], e["tba"] = None, True
     lat, lng = _coord(e["lat"], e["lng"])
@@ -218,7 +243,9 @@ def tidy_event(e):
         street = _street(address)
         on_it = [s for s in SCHOOLS if street and _street(s["address"]) == street]
         there = on_it[0] if on_it else school_called(opponent, level)
-        venue = there["name"] if there else (opponent.title() if opponent.isupper() else opponent) or name.strip()
+        # with no name for the place, its town says more in a list than "700 E. Main St." does
+        venue = (there["name"] if there else ELSEWHERE.get(opponent.lower()) or
+                 (opponent.title() if opponent.isupper() else opponent) or after.split(",")[0].strip() or name.strip())
     e.update(venue=venue, address=address or None, lat=lat, lng=lng)
     return e
 
@@ -484,3 +511,25 @@ def calendar():
     t = today().isoformat()
     days = [d for d in cal["days"] if (d.get("end") or d["date"]) >= t]
     return {"year": cal.get("year"), "source": cal.get("source"), "days": days}
+
+
+def _next_school_day(day):
+    day += timedelta(days=1)
+    while day.weekday() >= 5:
+        day += timedelta(days=1)
+    return day
+
+
+def time_off(days):
+    """The next stretch with no school, whole: New Year's Day, a weekend and two teacher days are one stretch to a family,
+    and what it wants to know is the day classes start again. `days` is the calendar's coming days, in order."""
+    off = [d for d in days if d["kind"] == "off"]
+    if not off:
+        return None
+    first, last, parts = off[0], date.fromisoformat(off[0].get("end") or off[0]["date"]), 1
+    for d in off[1:]:
+        if date.fromisoformat(d["date"]) > _next_school_day(last):
+            break
+        last, parts = date.fromisoformat(d.get("end") or d["date"]), parts + 1
+    return {"date": first["date"], "end": last.isoformat() if last.isoformat() > first["date"] else None, "kind": "off",
+            "title": first["title"], "parts": parts, "resume": _next_school_day(last).isoformat()}

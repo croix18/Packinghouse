@@ -168,7 +168,7 @@
     document.getElementById('prev').onclick = function () { st.month = PH.iso(new Date(y, m - 1, 1)).slice(0, 7); render(); };
     document.getElementById('next').onclick = function () { st.month = PH.iso(new Date(y, m + 1, 1)).slice(0, 7); render(); };
     document.querySelectorAll('.grid button[data-day]').forEach(function (b) {
-      b.addEventListener('click', function () { st.day = b.dataset.day; st.view = 'list'; render(); window.scrollTo(0, 0); });
+      b.addEventListener('click', function () { st.day = b.dataset.day; st.view = 'list'; st.open = ''; render(); window.scrollTo(0, 0); });
     });
   }
 
@@ -219,11 +219,12 @@
     var html = '<button type="button" data-cat="" aria-pressed="' + (!st.cat) + '">All</button>' + cats.map(function (c) {
       return '<button type="button" data-cat="' + esc(c) + '" aria-pressed="' + (st.cat === c) + '">' + esc(c) + '</button>';
     }).join('');
-    var el = document.getElementById('cats');
+    var el = document.getElementById('cats'), at = el.scrollLeft;
     el.hidden = cats.length < 2;
     el.innerHTML = html;
+    el.scrollLeft = at;   // on a phone the row scrolls sideways: picking one must not jump it back to the start
     el.querySelectorAll('button').forEach(function (b) {
-      b.addEventListener('click', function () { st.cat = b.dataset.cat; shown = PAGE; render(); });
+      b.addEventListener('click', function () { st.cat = b.dataset.cat; st.open = ''; shown = PAGE; render(); });
     });
   }
 
@@ -233,24 +234,26 @@
     renderCats();
     var items = filtered(false);
     var n = items.filter(function (e) { return !e.closed; }).length;
-    var note = st.day ? ' on ' + PH.long(st.day) + ' · <a href="#" id="clearDay">Show all dates</a>' : '';
+    var pinned = items.filter(function (e) { return !e.closed && e.lat != null; }).length;
+    var note = st.view === 'map' && pinned < n ? ' · ' + pinned + ' on the map' : '';
+    note += st.day ? ' on ' + PH.long(st.day) + ' · <a href="#" id="clearDay">Show all dates</a>' : '';
     document.getElementById('count').innerHTML = (st.view === 'calendar' ? '' : n + (n === 1 ? ' listing' : ' listings') + note);
     var clear = document.getElementById('clearDay');
-    if (clear) clear.addEventListener('click', function (ev) { ev.preventDefault(); st.day = ''; render(); });
+    if (clear) clear.addEventListener('click', function (ev) { ev.preventDefault(); st.day = ''; st.open = ''; render(); });
     document.getElementById('range').hidden = st.view === 'calendar';   // the month is the range there
     document.getElementById('list').hidden = st.view !== 'list';
     document.getElementById('calendar').hidden = st.view !== 'calendar';
     document.getElementById('mapWrap').hidden = st.view !== 'map';
     if (st.view === 'list') renderList(items);
     else if (st.view === 'calendar') renderCalendar();
-    else renderMap(items);
+    else renderMap(items.filter(function (e) { return !e.closed; }));
     PH.setParams({ kind: st.kind === 'event' ? null : st.kind, view: st.view === 'list' ? null : st.view, q: st.q || null,
       range: st.range === 'all' ? null : st.range, cat: st.cat || null, day: st.day || null, id: st.open || null });
   }
 
   function wire() {
     document.querySelectorAll('#kind button').forEach(function (b) {
-      b.addEventListener('click', function () { st.kind = b.dataset.v; shown = PAGE; render(); });
+      b.addEventListener('click', function () { st.kind = b.dataset.v; st.open = ''; shown = PAGE; render(); });
     });
     document.querySelectorAll('#view button').forEach(function (b) {
       b.addEventListener('click', function () { st.view = b.dataset.v; render(); });
@@ -258,9 +261,9 @@
     var timer;
     document.getElementById('q').addEventListener('input', function (ev) {
       clearTimeout(timer);
-      timer = setTimeout(function () { st.q = ev.target.value.trim(); shown = PAGE; render(); }, 150);
+      timer = setTimeout(function () { st.q = ev.target.value.trim(); st.open = ''; shown = PAGE; render(); }, 150);
     });
-    document.getElementById('range').addEventListener('change', function (ev) { st.range = ev.target.value; st.day = ''; shown = PAGE; render(); });
+    document.getElementById('range').addEventListener('change', function (ev) { st.range = ev.target.value; st.day = ''; st.open = ''; shown = PAGE; render(); });
     document.getElementById('list').addEventListener('click', function (ev) {
       if (ev.target.closest('a')) return;
       var r = ev.target.closest('.ev'); if (!r) return;
@@ -277,7 +280,7 @@
   st.kind = PH.pick(st.kind, ['event', 'program', 'school', 'all'], 'event');
   st.view = PH.pick(st.view, ['list', 'calendar', 'map'], 'list');
   st.range = PH.pick(st.range, ['all', 'today', 'weekend', 'week', 'month'], 'all');
-  if (!/^\d{4}-\d\d-\d\d$/.test(st.day) || isNaN(PH.day(st.day))) st.day = '';
+  if (!/^\d{4}-\d\d-\d\d$/.test(st.day) || PH.iso(PH.day(st.day)) !== st.day) st.day = '';   // 2027-13-45 is not a day
   document.getElementById('q').value = st.q;
   wire();
 

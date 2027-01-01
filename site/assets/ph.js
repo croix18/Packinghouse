@@ -41,6 +41,14 @@
       '</span><span class="dy">' + PH.dnum(iso) + '</span></div>';
   };
 
+  PH.weekday = function (iso) { return PH.day(iso).toLocaleDateString('en-US', { weekday: 'long' }); };
+  // a day off as the calendar words it: the tag says "No school", so the title doesn't say it again
+  PH.off = function (title) {
+    var rest = title.replace(/^No school for students:?\s*/i, '');
+    if (!rest) return PH.esc(title);
+    return '<span class="tag">No school</span>' + PH.esc(rest.charAt(0).toUpperCase() + rest.slice(1));
+  };
+
   PH.who = function (j) { return j === 'Clermont' ? 'City of Clermont' : j; };
 
   PH.load = function (name) {
@@ -96,9 +104,11 @@
   PH.footer = function (sources, generated) {
     var el = document.querySelector('footer');
     if (!el) return;
+    // one name for each place the listings come from, however many of its feeds are read
+    function named(s) { return s.name.replace(/ \((CivicClerk|BoardDocs|YouTube)\)| meeting calendar| live feeds/g, ''); }
     var seen = {}, uniq = [];
     (sources || []).forEach(function (s) {
-      var label = s.name.replace(/ \(CivicClerk\)| meeting calendar/, '');
+      var label = named(s);
       if (!s.count || seen[label]) return;
       seen[label] = 1;
       uniq.push('<a href="' + PH.esc(s.url) + '">' + PH.esc(label) + '</a>');
@@ -111,7 +121,7 @@
     (sources || []).forEach(function (s) {
       if (s.ok || !s.count || !s.fetched) return;
       var on = new Date(s.fetched).toLocaleDateString('en-US', { timeZone: 'America/New_York', month: 'long', day: 'numeric' });
-      (old[on] = old[on] || []).push(s.name);
+      if ((old[on] = old[on] || []).indexOf(named(s)) === -1) old[on].push(named(s));
     });
     var aged = Object.keys(old).map(function (on) {
       return '<strong>' + PH.esc(old[on].join(', ').replace(/, ([^,]*)$/, ' and $1')) + ': last updated ' + PH.esc(on) + '.</strong>';

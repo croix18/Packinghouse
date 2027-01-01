@@ -34,7 +34,7 @@ server code. Cloudflare deploys `main` on every push (Workers Builds, `wrangler.
 | --- | --- | --- |
 | City of Clermont, Community Events | iCal, `catID=27` | Concerts, PAC shows, police and fire events |
 | City of Clermont, Parks & Recreation Programs | iCal, `catID=28` | Classes and open play; listed as programs |
-| Cooper Memorial Library (Lake County Library System, LibCal) | iCal, `cid=20114` | Programs; concerts, films and book sales count as events |
+| Cooper Memorial Library (Lake County Library System, LibCal) | iCal, `cid=20114` | Programs; shows, films and book sales count as events. A standing club does not, whatever the library tags it (`library_kind` in `pipeline/sources.py`): a weekly Mahjong table was 25 "events" |
 | Clermont Main Street (Squarespace) | `clermontdowntown.com/events?format=json` | Its map coordinates are Squarespace's default, so they are ignored |
 | City of Clermont meetings (CivicClerk) | `clermontfl.api.civicclerk.com/v1/Events` | Agenda, packet and minutes PDFs and the agenda items |
 | City of Clermont meeting calendar | iCal, `catID=26` | Meetings scheduled beyond what CivicClerk has posted |
@@ -75,6 +75,12 @@ still answers; whether to keep reading it is Croix's call.
 **School events' places.** The feed gives a nickname whatever coordinates it finds ("ERMS" was in Italy) and lists an away
 game with no place at the home school. `tidy_event` in `pipeline/schools.py` names the real school, drops coordinates outside
 central Florida, and leaves an away game unpinned when it can't tell.
+
+**Said once, and plainly.** The feeds write the same thing several ways, so the build settles it: a known venue always
+has the address in `venues.json` (the city has listed its Performing Arts Center at 3500 and at 3700 S Hwy 27), a meeting's
+room and street read as one line (`tidy_place`), an opponent in capitals is lowered (`calm`), and days off in a row are one
+stretch with the day classes resume (`time_off`, what the home page shows). These run when the data is built, not when a
+feed is read, so they hold for a saved copy too.
 
 ## When a source fails
 

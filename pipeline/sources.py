@@ -102,6 +102,30 @@ def city_calendar(cat, source, kind, default_cat):
     return fetch
 
 
+# The library files its clubs under "Arts & Entertainment" beside its concerts: a weekly Mahjong table was an "event" 25
+# times over and led the home page (Jan 2027). A standing meetup is a program; a show, a film or a book sale is an event.
+LIBRARY_EVENT_TAGS = {"Film", "Book Sale", "Special Event", "Friends Event"}
+STANDING = re.compile(r"\b(clubs?|groups?|league|game day|mahjong|ukuleles)\b", re.I)
+
+
+def library_kind(title, tags, times_listed):
+    """"event" for what happens once or is a show; "program" for what meets again and again."""
+    if LIBRARY_EVENT_TAGS & set(tags) or title.lower().startswith("cooper presents"):
+        return "event"
+    if "Arts & Entertainment" not in tags or STANDING.search(title) or times_listed >= 4:
+        return "program"
+    return "event"
+
+
+def library_kinds(items):
+    """Every library listing with its kind decided. The build runs this over a saved copy too, so a changed rule holds for
+    listings gathered before it."""
+    listed = {}
+    for e in items:
+        listed[e["title"]] = listed.get(e["title"], 0) + 1
+    return [{**e, "kind": library_kind(e["title"], e["tags"], listed[e["title"]])} for e in items]
+
+
 def library():
     text = get(LIBRARY_ICAL)
     if "BEGIN:VCALENDAR" not in text:
@@ -110,15 +134,12 @@ def library():
     for e in ical.parse(text):
         loc = clean(e["location"])
         room = loc.split(",")[0].strip() if "," in loc else None
-        tags = e["categories"]
-        special = {"Arts & Entertainment", "Film", "Book Sale", "Special Event", "Friends Event"}
-        kind = "event" if special & set(tags) else "program"
-        ev = _event("library", kind, title=e["summary"], start=e["start"], end=e["end"], all_day=e["all_day"],
-                    venue="Cooper Memorial Library", address=None, url=e["url"], summary=e["description"], tags=tags,
+        ev = _event("library", "program", title=e["summary"], start=e["start"], end=e["end"], all_day=e["all_day"],
+                    venue="Cooper Memorial Library", address=None, url=e["url"], summary=e["description"], tags=e["categories"],
                     default_cat="Books & Library", uid=e["uid"])
         ev["room"] = room if room and room != "Cooper Memorial Library" else None
         out.append(ev)
-    return out
+    return library_kinds(out)
 
 
 def main_street():

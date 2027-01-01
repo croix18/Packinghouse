@@ -176,6 +176,9 @@ select.field{flex:0 1 auto}
 .agenda .sec-line{margin:12px 0 0;font-size:15px;font-weight:600}
 
 .mt-title{font-weight:600}
+.mt + .mt{margin-top:12px}
+.month-h{font-size:15px;font-weight:600;padding:22px 2px 8px}
+.month-h:first-child{padding-top:6px}
 .agenda.flush{border:0;margin-top:0;padding-top:0}
 
 /* home */
@@ -187,10 +190,10 @@ select.field{flex:0 1 auto}
 .feature .k{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf)}
 .feature h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:24px;line-height:1.15;margin:4px 0 6px}
 .feature p{margin:0;color:var(--muted)}
-main > .two > .sec:first-child{margin-top:0}
-.two{display:grid;gap:28px;grid-template-columns:1fr}
+.two{display:grid;gap:32px 28px;grid-template-columns:1fr}
 .two > *{min-width:0}
-@media (min-width:900px){.two{grid-template-columns:1.15fr 1fr}.two > .sec,.two > div > .sec:first-child{margin-top:0}}
+.two > .sec,.two > div > .sec:first-child{margin-top:0}   /* the grid's gap is the space; a margin on top of it doubled it on phones */
+@media (min-width:900px){.two{grid-template-columns:1.15fr 1fr}}
 .latest-h{margin-top:28px}
 .gap{height:12px}
 .after{display:block;padding:12px 16px;border-top:1px solid var(--hair);font-size:15px;font-weight:500}
@@ -227,6 +230,10 @@ footer{border-top:1px solid var(--hair);margin-top:40px}
 .theme button[aria-pressed="true"]{background:var(--paper);color:var(--ink);box-shadow:var(--lift)}
 
 @media (max-width:640px){
+  #q{flex-basis:120px}   /* search and the date range share a row */
+  .cats{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 12px;padding:2px 16px;scrollbar-width:none}
+  .cats::-webkit-scrollbar{display:none}
+  .cats button{flex:none}
   .bar-in{padding:10px 16px;gap:10px}
   .mark{font-size:21px}
   .nav a{padding:7px 10px}
@@ -243,6 +250,7 @@ footer{border-top:1px solid var(--hair);margin-top:40px}
   .nav a{padding:6px 7px;font-size:14px}
   .tools .seg{max-width:100%}
   .tools .seg button{padding:7px 9px;font-size:14px}
+  .seg-sm button{padding:5px 9px;font-size:13px}
 }
 @media (max-width:374px){
   .bar-in{padding:9px 10px;gap:2px}

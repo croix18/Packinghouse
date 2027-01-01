@@ -90,7 +90,9 @@ def normalize(address):
     if not address:
         return None
     a = address.upper().replace(".", "")
-    a = re.split(r",|\bCLERMONT\b|\bFL\b \d{5}", a)[0]
+    a = re.split(r"\bCLERMONT\b|\bFL\b \d{5}", a)[0]
+    # the street is the first part with a house number: "Commission Chambers, 315 W Main St, Tavares" has a room before it
+    a = next((part for part in a.split(",") if re.search(r"\b\d{1,6}\s+[A-Z0-9]", part)), "")
     m = re.search(r"\b(\d{1,6})\s+([A-Z0-9][A-Z0-9 '&-]+)", a)
     if not m:
         return None

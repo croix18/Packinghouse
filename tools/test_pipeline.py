@@ -45,7 +45,50 @@ class Places(unittest.TestCase):
         self.assertEqual(e["venue"], "Clermont Arts & Recreation Center")
 
 
+    def test_a_place_with_only_a_street_is_named_by_its_town(self):
+        e = event("Competitive Cheerleading JV", venue="700 E. Main St., Avon Park, FL", address="700 E. Main St., Avon Park, FL",
+                  lat="27.59", lng="-81.5")
+        self.assertEqual((e["venue"], e["address"]), ("Avon Park", "700 E. Main St., Avon Park"))
+
+    def test_a_known_venue_has_one_address(self):
+        class Geo:
+            def venue(self, text):
+                return {"name": "Clermont Performing Arts Center", "match": ["performing arts center"], "address": "3700 S US Hwy 27"} \
+                    if "performing arts" in (text or "").lower() else None
+
+            def locate(self, address):
+                return 28.51, -81.72
+        e = build.place({"venue": "Clermont Performing Arts Center", "address": "3500 S HWY 27, Clermont"}, Geo())
+        self.assertEqual(e["address"], "3700 S US Hwy 27, Clermont")
+
+    def test_the_street_is_found_after_a_room(self):
+        import geocode
+        self.assertEqual(geocode.normalize("Commission Chambers, 315 W. Main St., Tavares"), "315 W MAIN ST")
+        self.assertEqual(geocode.normalize("3700 S. U.S. Highway 27, Clermont FL"), "3700 S US HWY 27")
+        self.assertIsNone(geocode.normalize("Round Lake Room, 2nd Floor"))
+
+    def test_meeting_places_read_as_one_line(self):
+        self.assertEqual(schools.tidy_place("Commission Chambers-315 W. Main St., Tavares"), "Commission Chambers, 315 W. Main St., Tavares")
+        self.assertEqual(schools.tidy_place("LCEA Main Office -1713 South St, Leesburg, FL 34748, USA"), "LCEA Main Office, 1713 South St, Leesburg")
+        self.assertEqual(schools.tidy_place("Lake County Schools District Office- Board Room 201 W. Burleigh Blvd. Tavares, Fl"),
+                         "Lake County Schools District Office, Board Room, 201 W. Burleigh Blvd., Tavares")
+        self.assertEqual(schools.tidy_place("Mt. Plymouth-Sorrento Community Center"), "Mt. Plymouth-Sorrento Community Center")
+        self.assertIsNone(schools.tidy_place(None))
+
+
 class Dates(unittest.TestCase):
+    def test_days_off_in_a_row_are_one_stretch(self):
+        days = [{"date": "2027-01-01", "kind": "off", "title": "New Year's Day"},
+                {"date": "2027-01-04", "kind": "off", "title": "No school for students: teacher work day"},
+                {"date": "2027-01-05", "kind": "off", "title": "No school for students: teacher professional learning day"},
+                {"date": "2027-01-06", "kind": "resume", "title": "Classes resume"},
+                {"date": "2027-01-18", "kind": "off", "title": "Martin Luther King Jr. Day"}]
+        off = schools.time_off(days)
+        self.assertEqual((off["date"], off["end"], off["resume"], off["parts"]), ("2027-01-01", "2027-01-05", "2027-01-06", 3))
+        one = schools.time_off(days[4:])
+        self.assertEqual((one["end"], one["resume"], one["title"]), (None, "2027-01-19", "Martin Luther King Jr. Day"))
+        self.assertIsNone(schools.time_off(days[3:4]))
+
     def test_midnight_means_no_time_was_given(self):
         e = event("Competitive Cheerleading JV @ ", time="12:00 AM", end=None)
         self.assertEqual((e["title"], e["time"], e["tba"]), ("Competitive Cheerleading JV", None, True))
@@ -59,6 +102,24 @@ class Words(unittest.TestCase):
         self.assertEqual(schools.post_link("", ["https://docs.google.com/d/1/edit?usp=sharingBrian"]),
                          "https://docs.google.com/d/1/edit?usp=sharing")
         self.assertIsNone(schools.post_link("", ["javascript:alert(1)"]))
+
+    def test_a_standing_club_is_a_program_and_a_show_is_an_event(self):
+        kind = sources.library_kind
+        self.assertEqual(kind("Mahjong @ Cooper & Cooper Game Day", ["Arts & Entertainment"], 25), "program")
+        self.assertEqual(kind("Clermont Ukuleles", ["Arts & Entertainment", "Community Engagement"], 6), "program")
+        self.assertEqual(kind("Teen Club", ["Arts & Entertainment", "Youth Program"], 2), "program")
+        self.assertEqual(kind("Cooper Presents: Mike Morley & Friends", ["Arts & Entertainment", "Family Event"], 2), "event")
+        self.assertEqual(kind("Family Movie Day", ["Film"], 6), "event")
+        self.assertEqual(kind("Library & Me Storytime", ["Storytime"], 34), "program")
+        rows = [{"title": "Sketch & Color at the Library", "tags": ["Arts & Entertainment"], "kind": "event"}] * 4
+        self.assertEqual({e["kind"] for e in sources.library_kinds(rows)}, {"program"})
+
+    def test_an_opponent_is_not_shouted(self):
+        self.assertEqual(schools.calm("Game - Girls Basketball VS EAST RIDGE"), "Game - Girls Basketball vs East Ridge")
+        self.assertEqual(schools.calm("Game (8th Grade Night) - Soccer @ GRAY"), "Game (8th Grade Night) - Soccer @ Gray")
+        self.assertEqual(schools.calm("Game VS ERMS"), "Game vs ERMS")
+        self.assertEqual(schools.calm("FAST MATH (2nd Grade)"), "FAST MATH (2nd Grade)")
+        self.assertEqual(event("Game - Girls Basketball @ GRAY", "Windy Hill Middle")["venue"], "Cecil E. Gray Middle")
 
     def test_categories(self):
         self.assertEqual(sources.categorize("Chef Warren - Cooking Sous Vide", ["Arts & Entertainment"], "Community"), "Classes")

@@ -90,7 +90,7 @@
     var t = PH.today(), days = data.calendar.days.filter(function (d) { return (d.end || d.date) >= t; }).slice(0, 6);
     document.getElementById('cal').innerHTML = days.length ? days.map(function (d) {
       return '<div class="row">' + PH.when(d.date) + '<div class="what"><div class="t">' +
-        (d.kind === 'off' ? '<span class="tag">No school</span>' : '') + esc(d.title) + '</div><div class="m">' + esc(range(d)) +
+        (d.kind === 'off' ? PH.off(d.title) : esc(d.title)) + '</div><div class="m">' + esc(range(d)) +
         '</div></div></div>';
     }).join('') : '<div class="row muted">The 2026–27 school year is over.</div>';
   }
@@ -137,9 +137,11 @@
   }
 
   function postRow(p) {
-    var from = p.district ? 'Lake County Schools' : p.author;
+    // the school is the headline, however the post was signed ("LPEC", "Windy Hill Middle School", a teacher's name)
     var where = !p.district && p.seen_at.length === 1 ? schoolBy(p.seen_at[0]) : null;
-    var meta = [PH.short(p.date), where && where.name !== from ? where.name : ''].filter(Boolean).join(' · ');
+    var from = p.district ? 'Lake County Schools' : where ? where.name : p.author;
+    var signed = where && p.author && p.author.toLowerCase() !== where.alias && nameKey(p.author) !== nameKey(where.name) ? p.author : '';
+    var meta = [PH.short(p.date), signed].filter(Boolean).join(' · ');
     var long = p.text.length > 260;
     return '<div class="row post">' + '<div class="what"><div class="t">' + esc(from) + '</div><div class="m">' + esc(meta) + '</div>' +
       '<p class="ptext' + (long ? ' clamp' : '') + '">' + esc(p.text) + '</p>' +

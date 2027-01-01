@@ -15,7 +15,7 @@ from datetime import date, datetime, timedelta
 from common import SITE_DATA, STATE, SourceError, now, read_json, title_key, today, write_json
 from geocode import Geocoder
 import schools
-from sources import EVENT_SOURCES, MEETING_SOURCES, body_for, categorize
+from sources import EVENT_SOURCES, MEETING_SOURCES, body_for, categorize, library_kinds
 
 OFFLINE = "--offline" in sys.argv
 
@@ -64,7 +64,8 @@ def place(item, geo):
             if rest:
                 item["room"] = rest
         item["venue"] = venue["name"]
-        item["address"] = item.get("address") or venue["address"]
+        # the venue's own address, not the feed's: the city has listed its Performing Arts Center at 3500 and at 3700 S Hwy 27
+        item["address"] = f"{venue['address']}, {venue.get('city', 'Clermont')}"
         item["lat"], item["lng"] = geo.locate(venue["address"])
     elif item.get("address"):
         item["lat"], item["lng"] = geo.locate(item["address"])
@@ -78,6 +79,8 @@ def build_events(geo, report, extra=()):
     for src in EVENT_SOURCES:  # listed in order of trust: the first source to list an event keeps it
         items, entry = run_source(src, report)
         report["sources"].append(entry)
+        if src["key"] == "library":
+            items = library_kinds(items)
         for ev in items:
             ends = date.fromisoformat(ev.get("end_date") or ev["date"])
             if ends < t or date.fromisoformat(ev["date"]) > last_day:
@@ -240,7 +243,7 @@ def build_schools(events, meetings, posts, videos, generated):
 
 def school_summary(data, meetings):
     days = data["calendar"]["days"]
-    off = next((d for d in days if d["kind"] == "off"), None)
+    off = schools.time_off(days)
     nxt = next((d for d in days if d["kind"] != "off"), None)
     board = next((m for m in meetings if m["id"] in data["board_next"] and m["body"].startswith("School Board")), None)
     post = next((p for p in data["posts"] if p["district"] and p["date"] >= (today() - timedelta(days=7)).isoformat()), None)
@@ -296,6 +299,7 @@ def main():
     print("meetings…")
     meetings = build_meetings(report, board)
     for m in meetings:
+        m["address"] = schools.tidy_place(m.get("address"))
         if m.get("address"):
             m["lat"], m["lng"] = geo.locate(m["address"])
     geo.save()
