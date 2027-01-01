@@ -15,11 +15,13 @@ LIBRARY_ICAL = "https://mylakelibrary.libcal.com/ical_subscribe.php?src=p&cid=20
 MAIN_STREET = "https://clermontdowntown.com/events?format=json"
 
 CATEGORIES = [
+    ("Classes", r"master gardener|\bchef\b|cooking"),
+    ("Community", r"mahjong|game day|commander league"),
     ("Family", r"story ?time|\bbaby\b|\bkids?\b|children|family|youth|\bteens?\b|\btots?\b|lego|scavenger|toddler"),
     ("Sports & Fitness", r"basketball|pickleball|yoga|fitness|zumba|jazzercise|martial|\brun\b|\b5k\b|triathlon|swim|"
                          r"volleyball|soccer|tennis|\bgolf\b|cycling|\bbike\b|karate|taekwondo|workout|exercise|tai chi"),
     ("Arts & Culture", r"concert|music|choir|orchestra|philharmon|\bband\b|\bjazz\b|theat(er|re)|\bshow\b|\bfilm\b|movie|cinema|"
-                       r"\bart\b|\barts\b|paint|poetry|ukulele|quilt"),
+                       r"\bart\b|\barts\b|sketch|crafter|comedy|paint|poetry|ukulele|quilt"),
     ("Community", r"market|farmers|stroll|festival|parade|holiday|tree lighting|christmas|\bfair\b|cruise|celebration|"
                   r"veterans|smoke alarm|police|\bfire\b|cleanup|volunteer"),
     ("Classes", r"\bclass\b|classes|workshop|technology|computer|\besl\b|lesson|academy|seminar|tutor|\btax\b"),
@@ -27,12 +29,13 @@ CATEGORIES = [
 ]
 
 
-def categorize(title, tags, default):
-    text = f"{title} {' '.join(tags)}".lower()
-    for name, pattern in CATEGORIES:
-        if re.search(pattern, text):
-            return name
-    return default
+def categorize(title, tags, default, venue=""):
+    """The title decides; the source's own tags only when it says nothing (the library tags cooking "Arts & Entertainment")."""
+    for text in (title.lower(), " ".join(tags).lower()):
+        for name, pattern in CATEGORIES:
+            if re.search(pattern, text):
+                return name
+    return "Arts & Culture" if "performing arts" in (venue or "").lower() else default
 
 
 def _event(source, kind, *, title, start, end, all_day, venue, address, url, summary="", tags=(), default_cat="Community",
@@ -47,7 +50,7 @@ def _event(source, kind, *, title, start, end, all_day, venue, address, url, sum
         "id": ident,
         "title": title,
         "kind": kind,
-        "category": categorize(title, tags, default_cat),
+        "category": categorize(title, tags, default_cat, venue),
         "tags": list(tags),
         "date": day.isoformat(),
         "end_date": end_day.isoformat() if end_day and end_day > day else None,
@@ -135,15 +138,20 @@ def main_street():
     return out
 
 
+# Since Dec 19, 2026 the city's site answers this bot with a browser check, and its robots.txt (changed Oct 20, 2026) asks
+# every bot to stay out of /common/modules/icalendar/. So these feeds are not asked any more: the last copies stay up,
+# dated in the footer, until their events pass. If the city allows the bot, delete the "paused" lines.
+CITY_PAUSED = "The city's robots.txt asks bots to leave its calendar feeds alone"
+
 EVENT_SOURCES = [
     {"key": "city-events", "name": "City of Clermont", "url": "https://www.clermontfl.gov/calendar.aspx",
-     "fetch": city_calendar(27, "city-events", "event", "Community")},
+     "fetch": city_calendar(27, "city-events", "event", "Community"), "default_cat": "Community", "paused": CITY_PAUSED},
     {"key": "main-street", "name": "Clermont Main Street", "url": "https://clermontdowntown.com/events",
-     "fetch": main_street},
+     "fetch": main_street, "default_cat": "Community"},
     {"key": "library", "name": "Cooper Memorial Library", "url": "https://mylakelibrary.libcal.com/calendar/cml",
-     "fetch": library},
+     "fetch": library, "default_cat": "Books & Library"},
     {"key": "city-rec", "name": "Clermont Parks & Recreation", "url": "https://www.clermontfl.gov/calendar.aspx",
-     "fetch": city_calendar(28, "city-rec", "program", "Classes")},
+     "fetch": city_calendar(28, "city-rec", "program", "Classes"), "default_cat": "Classes", "paused": CITY_PAUSED},
 ]
 
 
@@ -165,6 +173,17 @@ BODY_NAMES = {
 }
 BOILERPLATE = re.compile(r"^(call to order|invocation|pledge|roll call|adjourn|moment of silence|"
                          r"public comment|reports?$|announcements?$|to view|intermission|welcome)", re.I)
+
+
+def body_for(body, title):
+    """The county files its advisory boards and workshops under "Board of County Commissioners"; the title says which it is."""
+    if body != "County Commission" or re.search(r"\bBCC\b|county commission", title, re.I):
+        return body
+    if re.search(r"workshop", title, re.I):
+        return "County Commission Workshop"
+    if re.search(r"\bCRA\b", title):
+        return "County Redevelopment Agency"
+    return title if re.search(r"board|committee|council|authority|agency", title, re.I) else body
 
 
 def _sentence_case(text):
@@ -290,7 +309,7 @@ MEETING_SOURCES = [
     {"key": "clermont-civicclerk", "name": "City of Clermont (CivicClerk)", "url": "https://clermontfl.portal.civicclerk.com/",
      "fetch": civicclerk("clermont")},
     {"key": "clermont-calendar", "name": "City of Clermont meeting calendar", "url": "https://www.clermontfl.gov/calendar.aspx",
-     "fetch": city_meeting_schedule},
+     "fetch": city_meeting_schedule, "paused": CITY_PAUSED},
     {"key": "lake-civicclerk", "name": "Lake County (CivicClerk)", "url": "https://lakecountyfl.portal.civicclerk.com/",
      "fetch": civicclerk("lake", days_back=130, days_ahead=200)},
 ]

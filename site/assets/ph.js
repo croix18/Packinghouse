@@ -50,6 +50,9 @@
     });
   };
 
+  // a value from the address bar, only if it is one the page knows
+  PH.pick = function (value, allowed, fallback) { return allowed.indexOf(value) !== -1 ? value : fallback; };
+
   PH.params = function () { return new URLSearchParams(location.search); };
   PH.setParams = function (obj) {
     var p = PH.params();
@@ -75,12 +78,18 @@
   function apply(mode) {
     if (mode === 'light' || mode === 'dark') document.documentElement.setAttribute('data-theme', mode);
     else document.documentElement.removeAttribute('data-theme');
+    // the browser's own bar follows the switch, not only the system
+    document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+      var dark = mode === 'dark' || (mode !== 'light' && /dark/.test(m.media));
+      m.content = dark ? '#000000' : '#FBF7EE';
+    });
   }
+  apply(stored());
   PH.theme = function (mode) {
     try { if (mode === 'system') localStorage.removeItem(KEY); else localStorage.setItem(KEY, mode); } catch (e) { /* private mode */ }
     apply(mode);
     document.querySelectorAll('.theme button').forEach(function (b) {
-      b.setAttribute('aria-checked', String(b.dataset.mode === mode));
+      b.setAttribute('aria-pressed', String(b.dataset.mode === mode));
     });
   };
 
@@ -97,12 +106,22 @@
     var stamp = generated ? new Date(generated).toLocaleString('en-US', {
       timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'
     }) : '';
+    // a source that has stopped answering keeps its last copy up: say how old it is
+    var old = {};
+    (sources || []).forEach(function (s) {
+      if (s.ok || !s.count || !s.fetched) return;
+      var on = new Date(s.fetched).toLocaleDateString('en-US', { timeZone: 'America/New_York', month: 'long', day: 'numeric' });
+      (old[on] = old[on] || []).push(s.name);
+    });
+    var aged = Object.keys(old).map(function (on) {
+      return '<strong>' + PH.esc(old[on].join(', ').replace(/, ([^,]*)$/, ' and $1')) + ': last updated ' + PH.esc(on) + '.</strong>';
+    }).join(' ');
     var mode = stored();
     el.innerHTML = '<div class="foot"><p>' + (uniq.length ? 'Listings from ' + uniq.join(', ') + '. ' : '') +
-      (stamp ? 'Updated ' + PH.esc(stamp) + '.' : '') + (PH.inCockpit ? ' <a href="/teacher/">Back to Teacher</a>' : '') + '</p>' +
-      '<div class="theme" role="radiogroup" aria-label="Appearance">' +
+      (stamp ? 'Updated ' + PH.esc(stamp) + '.' : '') + (aged ? ' ' + aged : '') + (PH.inCockpit ? ' <a href="/teacher/">Back to Teacher</a>' : '') + '</p>' +
+      '<div class="theme" role="group" aria-label="Appearance">' +
       ['system', 'light', 'dark'].map(function (m) {
-        return '<button type="button" role="radio" data-mode="' + m + '" aria-checked="' + (m === mode) + '">' +
+        return '<button type="button" data-mode="' + m + '" aria-pressed="' + (m === mode) + '">' +
           m.charAt(0).toUpperCase() + m.slice(1) + '</button>';
       }).join('') + '</div></div>';
     el.querySelectorAll('.theme button').forEach(function (b) {

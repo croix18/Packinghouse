@@ -12,12 +12,13 @@
 <link rel="stylesheet" href="assets/ph.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="bar-in">
   <a class="mark" href="./">The Packinghouse</a>
   <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings">Meetings</a><a href="schools" aria-current="page">Schools</a></nav>
 </div></header>
 
-<main>
+<main id="main">
   <h1 class="page-h">Schools</h1>
   <div class="tools">
     <label class="sr" for="school">School</label>
@@ -86,7 +87,7 @@
 
   function renderCalendar() {
     document.getElementById('calYear').textContent = data.calendar.year || '';
-    var days = data.calendar.days.slice(0, 6);
+    var t = PH.today(), days = data.calendar.days.filter(function (d) { return (d.end || d.date) >= t; }).slice(0, 6);
     document.getElementById('cal').innerHTML = days.length ? days.map(function (d) {
       return '<div class="row">' + PH.when(d.date) + '<div class="what"><div class="t">' +
         (d.kind === 'off' ? '<span class="tag">No school</span>' : '') + esc(d.title) + '</div><div class="m">' + esc(range(d)) +
@@ -97,7 +98,7 @@
   function agendaList(m) {
     if (!m.items || !m.items.length) return '';
     var n = m.items.reduce(function (a, s) { return a + s.items.length; }, 0);
-    return '<details class="agenda"><summary>' + n + ' agenda items</summary>' + m.items.map(function (s) {
+    return '<details class="agenda"><summary>' + n + (n === 1 ? ' agenda item' : ' agenda items') + '</summary>' + m.items.map(function (s) {
       return '<h3>' + esc(s.section) + '</h3><ul>' + s.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') +
         (s.more ? '<li class="muted">and ' + s.more + ' more</li>' : '') + '</ul>';
     }).join('') + '</details>';
@@ -173,7 +174,7 @@
     }).slice(0, 12);
     document.getElementById('upcoming').innerHTML = list.length ? list.map(function (e) {
       return '<a class="row" href="events?id=' + encodeURIComponent(e.id) + '">' + PH.when(e.date) + '<div class="what"><div class="t">' +
-        esc(e.title) + '</div><div class="m">' + esc([e.time, (e.schools || []).join(', ')].filter(Boolean).join(' · ')) + '</div></div></a>';
+        esc(e.title) + '</div><div class="m">' + esc([e.time || (e.tba ? 'Time TBA' : ''), (e.schools || []).join(', '), (e.schools || []).indexOf(e.venue) === -1 ? 'at ' + e.venue : ''].filter(Boolean).join(' · ')) + '</div></div></a>';
     }).join('') : '<div class="row muted">' + (s ? esc(s.name) + ' has nothing on its calendar this month.' : 'Nothing on the schools’ calendars this month.') + '</div>';
   }
 

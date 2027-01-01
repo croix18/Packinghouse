@@ -13,12 +13,13 @@
 <link rel="stylesheet" href="assets/ph.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="bar-in">
   <a class="mark" href="./">The Packinghouse</a>
   <nav class="nav" aria-label="Sections"><a href="events" aria-current="page">Events</a><a href="meetings">Meetings</a><a href="schools">Schools</a></nav>
 </div></header>
 
-<main>
+<main id="main">
   <h1 class="page-h">Events</h1>
 
   <div class="tools">
@@ -53,8 +54,9 @@
 (function () {
   'use strict';
   var esc = PH.esc;
-  var all = [], cats = [];
+  var all = [], cats = [], paused = {};
   var st = { kind: 'event', view: 'list', q: '', range: 'all', cat: '', day: '', open: '', month: '' };
+  var CATS = ['Community', 'Arts & Culture', 'Family', 'Sports & Fitness', 'Classes', 'Books & Library', 'Schools'];
   var PAGE = 120, shown = PAGE, map = null, layer = null;
 
   // ---------- filters
@@ -91,7 +93,7 @@
 
   // ---------- list
   function timeCol(e) {
-    if (!e.time) return '<div class="time">All day</div>';
+    if (!e.time) return '<div class="time">' + (e.tba ? 'Time TBA' : e.closed ? 'Closed' : 'All day') + '</div>';
     return '<div class="time">' + esc(e.time) + (e.end_time ? '<span class="end">' + esc(e.end_time) + '</span>' : '') + '</div>';
   }
   function directions(e) {
@@ -103,14 +105,16 @@
     if (e.schools && e.schools.length && e.schools.indexOf(e.venue) === -1) where = e.schools.join(', ') + (where ? ' · ' + where : '');
     var meta = '<span class="tag">' + esc(e.category) + '</span>' + esc(where) +
       (e.end_date ? (where ? ' · ' : '') + 'Through ' + esc(PH.short(e.end_date)) : '');
+    var saved = paused[e.source];
     var links = [];
     if (e.url) links.push('<a href="' + esc(e.url) + '" rel="noopener">Details</a>');
     if (directions(e)) links.push('<a href="' + esc(directions(e)) + '" rel="noopener">Directions</a>');
     return '<div class="row ev' + (st.open === e.id ? ' open' : '') + '" id="e-' + esc(e.id) + '" data-id="' + esc(e.id) +
-      '" tabindex="0" role="button" aria-expanded="' + (st.open === e.id) + '">' + timeCol(e) +
-      '<div class="what"><div class="t">' + esc(e.title) + '</div><div class="m">' + meta + '</div>' +
+      '">' + timeCol(e) +
+      '<div class="what"><div class="t"><button type="button" aria-expanded="' + (st.open === e.id) + '">' + esc(e.title) + '</button></div><div class="m">' + meta + '</div>' +
       '<div class="detail">' + (e.summary ? '<p>' + esc(e.summary) + '</p>' : '') +
-      (e.address ? '<p class="muted">' + esc(e.address) + '</p>' : '') + '<div class="links">' + links.join('') + '</div></div></div></div>';
+      (e.address ? '<p class="muted">' + esc(e.address) + '</p>' : '') +
+      (saved ? '<p class="muted">Listed as of ' + esc(saved) + '. Check with the city before you go.</p>' : '') + '<div class="links">' + links.join('') + '</div></div></div></div>';
   }
   function renderList(items) {
     var el = document.getElementById('list');
@@ -140,7 +144,11 @@
     var t = PH.today();
     var month = st.month || t.slice(0, 7);
     var items = filtered(true), counts = {};
-    items.forEach(function (e) { counts[e.date] = (counts[e.date] || 0) + 1; });
+    items.forEach(function (e) {   // something that runs for days is on every one of them, as the list has it
+      if (e.closed) return;
+      var d = e.date, last = e.end_date || e.date;
+      for (var n = 0; d <= last && n < 120; n++) { counts[d] = (counts[d] || 0) + 1; d = PH.addDays(d, 1); }
+    });
     var first = PH.day(month + '-01'), y = first.getFullYear(), m = first.getMonth();
     var days = new Date(y, m + 1, 0).getDate(), lead = first.getDay();
     var cells = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(function (d) { return '<div class="dow">' + d + '</div>'; });
@@ -149,10 +157,10 @@
       var iso = month + '-' + String(d).padStart(2, '0'), n = counts[iso] || 0, past = iso < t;
       cells.push('<button type="button" data-day="' + iso + '"' + (past || !n ? ' disabled' : '') + ' class="' +
         (iso === t ? 'is-today ' : '') + (iso === st.day ? 'is-sel' : '') + '" aria-label="' + esc(PH.long(iso)) + ', ' + n +
-        ' listings"><span class="n">' + d + '</span><span class="c">' + (n && !past ? n : '') + '</span></button>');
+        (n === 1 ? ' listing' : ' listings') + '"><span class="n" aria-hidden="true">' + d + '</span><span class="c" aria-hidden="true">' + (n && !past ? n : '') + '</span></button>');
     }
     var label = first.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
-    var lastMonth = all.length ? all[all.length - 1].date.slice(0, 7) : month;
+    var lastMonth = items.reduce(function (a, e) { var m = (e.end_date || e.date).slice(0, 7); return m > a ? m : a; }, month);
     document.getElementById('calendar').innerHTML = '<div class="cal"><div class="cal-h"><h2>' + esc(label) + '</h2>' +
       '<button class="icon" id="prev" aria-label="Previous month"' + (month <= t.slice(0, 7) ? ' disabled' : '') + '>‹</button>' +
       '<button class="icon" id="next" aria-label="Next month"' + (month >= lastMonth ? ' disabled' : '') + '>›</button></div>' +
@@ -189,9 +197,12 @@
         return '<div class="pop-row"><a href="?id=' + encodeURIComponent(e.id) + '">' + esc(e.title) + '</a><br><span>' +
           esc(PH.short(e.date)) + (e.time ? ', ' + esc(e.time) : '') + '</span></div>';
       }).join('') + (n > 8 ? '<div class="pop-row">and ' + (n - 8) + ' more</div>' : '');
-      L.marker([s.lat, s.lng], { icon: icon, title: s.venue || '' }).bindPopup('<b>' + esc(s.venue || '') + '</b>' + list).addTo(layer);
+      L.marker([s.lat, s.lng], { icon: icon, title: s.venue || '' }).bindPopup('<b>' + esc(s.venue || '') + '</b>' + list, { autoPanPaddingTopLeft: [56, 12] }).addTo(layer);
       bounds.push([s.lat, s.lng]);
     });
+    // open on South Lake; an away meet two counties off stays on the map without shrinking the town to a dot
+    var near = bounds.filter(function (b) { return Math.abs(b[0] - 28.52) < .22 && Math.abs(b[1] + 81.76) < .2; });
+    if (near.length) bounds = near;
     if (bounds.length > 1) map.fitBounds(bounds, { padding: [40, 40], maxZoom: 15 });
     else if (bounds.length === 1) map.setView(bounds[0], 15);
   }
@@ -201,10 +212,15 @@
     document.querySelectorAll('#' + groupId + ' button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === value)); });
   }
   function renderCats() {
+    var here = {};
+    all.forEach(function (e) { if (st.kind === 'all' || e.kind === st.kind) here[e.category] = 1; });
+    cats = CATS.filter(function (c) { return here[c]; });
+    if (cats.indexOf(st.cat) === -1) st.cat = '';
     var html = '<button type="button" data-cat="" aria-pressed="' + (!st.cat) + '">All</button>' + cats.map(function (c) {
       return '<button type="button" data-cat="' + esc(c) + '" aria-pressed="' + (st.cat === c) + '">' + esc(c) + '</button>';
     }).join('');
     var el = document.getElementById('cats');
+    el.hidden = cats.length < 2;
     el.innerHTML = html;
     el.querySelectorAll('button').forEach(function (b) {
       b.addEventListener('click', function () { st.cat = b.dataset.cat; shown = PAGE; render(); });
@@ -216,11 +232,12 @@
     document.getElementById('range').value = st.day ? 'all' : st.range;
     renderCats();
     var items = filtered(false);
-    var n = items.length;
+    var n = items.filter(function (e) { return !e.closed; }).length;
     var note = st.day ? ' on ' + PH.long(st.day) + ' · <a href="#" id="clearDay">Show all dates</a>' : '';
     document.getElementById('count').innerHTML = (st.view === 'calendar' ? '' : n + (n === 1 ? ' listing' : ' listings') + note);
     var clear = document.getElementById('clearDay');
     if (clear) clear.addEventListener('click', function (ev) { ev.preventDefault(); st.day = ''; render(); });
+    document.getElementById('range').hidden = st.view === 'calendar';   // the month is the range there
     document.getElementById('list').hidden = st.view !== 'list';
     document.getElementById('calendar').hidden = st.view !== 'calendar';
     document.getElementById('mapWrap').hidden = st.view !== 'map';
@@ -248,29 +265,32 @@
       if (ev.target.closest('a')) return;
       var r = ev.target.closest('.ev'); if (!r) return;
       st.open = st.open === r.dataset.id ? '' : r.dataset.id;
-      document.querySelectorAll('.ev.open').forEach(function (x) { x.classList.remove('open'); x.setAttribute('aria-expanded', 'false'); });
-      if (st.open) { r.classList.add('open'); r.setAttribute('aria-expanded', 'true'); }
+      function set(x, on) { x.classList.toggle('open', on); x.querySelector('.t button').setAttribute('aria-expanded', String(on)); }
+      document.querySelectorAll('.ev.open').forEach(function (x) { set(x, false); });
+      if (st.open) set(r, true);
       PH.setParams({ id: st.open || null });
-    });
-    document.getElementById('list').addEventListener('keydown', function (ev) {
-      if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList.contains('ev')) { ev.preventDefault(); ev.target.click(); }
     });
   }
 
   var p = PH.params();
   ['kind', 'view', 'q', 'range', 'cat', 'day'].forEach(function (k) { if (p.get(k)) st[k] = p.get(k); });
+  st.kind = PH.pick(st.kind, ['event', 'program', 'school', 'all'], 'event');
+  st.view = PH.pick(st.view, ['list', 'calendar', 'map'], 'list');
+  st.range = PH.pick(st.range, ['all', 'today', 'weekend', 'week', 'month'], 'all');
+  if (!/^\d{4}-\d\d-\d\d$/.test(st.day) || isNaN(PH.day(st.day))) st.day = '';
   document.getElementById('q').value = st.q;
   wire();
 
   PH.load('events').then(function (data) {
     all = data.events;
-    var seen = {};
-    all.forEach(function (e) { seen[e.category] = 1; });
-    cats = ['Community', 'Arts & Culture', 'Family', 'Sports & Fitness', 'Classes', 'Books & Library', 'Schools'].filter(function (c) { return seen[c]; });
+    (data.sources || []).forEach(function (s) {
+      if (!s.ok && s.fetched) paused[s.key] = new Date(s.fetched).toLocaleDateString('en-US', { timeZone: 'America/New_York', month: 'long', day: 'numeric' });
+    });
     var id = p.get('id');
     if (id && all.some(function (e) { return e.id === id; })) {
       var e = all.filter(function (x) { return x.id === id; })[0];
       st.open = id; st.kind = e.kind; st.view = 'list'; st.range = 'all'; st.day = ''; st.cat = ''; st.q = '';
+      document.getElementById('q').value = '';
       var idx = 0;
       filtered(false).forEach(function (x, i) { if (x.id === id) idx = i; });
       shown = Math.max(PAGE, idx + 20);

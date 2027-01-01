@@ -12,12 +12,13 @@
 <link rel="stylesheet" href="assets/ph.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="bar-in">
   <a class="mark" href="./">The Packinghouse</a>
   <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings" aria-current="page">Meetings</a><a href="schools">Schools</a></nav>
 </div></header>
 
-<main class="narrow">
+<main id="main" class="narrow">
   <h1 class="page-h">Meetings</h1>
   <div class="tools">
     <div class="seg" role="group" aria-label="Upcoming or past" id="when">
@@ -54,15 +55,17 @@
       (n ? n + (n === 1 ? ' agenda item' : ' agenda items') : 'Agenda sections') + '</summary>' + body + '</details>';
   }
 
+  function plain(s) { return s.toLowerCase().replace(/&/g, 'and'); }
+
   function card(m) {
     var links = [];
     if (m.agenda_url) links.push('<a href="' + esc(m.agenda_url) + '" rel="noopener">Agenda</a>');
     if (m.packet_url) links.push('<a href="' + esc(m.packet_url) + '" rel="noopener">Packet</a>');
     if (m.minutes_url) links.push('<a href="' + esc(m.minutes_url) + '" rel="noopener">Minutes</a>');
-    if (m.page_url) links.push('<a href="' + esc(m.page_url) + '" rel="noopener">' + (m.source === 'lcs-boarddocs' ? 'BoardDocs' : 'Meeting page') + '</a>');
+    if (m.page_url) links.push('<a href="' + esc(m.page_url) + '" rel="noopener">' + (m.source === 'lcs-boarddocs' ? 'BoardDocs' : m.source === 'clermont-calendar' ? 'Confirm on the city’s calendar' : 'Meeting page') + '</a>');
     if (m.video_url) links.push('<a href="' + esc(m.video_url) + '" rel="noopener">Video</a>');
     var meta = [PH.who(m.jurisdiction), PH.short(m.date), m.time].filter(Boolean).join(' · ');
-    var title = m.title && m.title.toLowerCase().indexOf(m.body.toLowerCase()) === -1 ? m.title : '';
+    var title = m.title && plain(m.title).indexOf(plain(m.body)) === -1 ? m.title : '';
     return '<div class="card mt" id="m-' + esc(m.id) + '"><div class="mt-top">' + PH.when(m.date) + '<div class="what">' +
       '<div class="t">' + (m.cancelled ? '<span class="tag cancel">Canceled</span>' : '') + esc(m.body) + '</div>' +
       (title ? '<div class="m">' + esc(title) + '</div>' : '') + '<div class="m">' + esc(meta) + '</div>' +
@@ -95,15 +98,18 @@
     PH.setParams({ when: st.when === 'upcoming' ? null : st.when, gov: st.gov || null, body: st.body || null, id: st.open || null });
   }
 
-  document.querySelectorAll('#when button').forEach(function (b) { b.addEventListener('click', function () { st.when = b.dataset.v; render(); }); });
-  document.querySelectorAll('#gov button').forEach(function (b) { b.addEventListener('click', function () { st.gov = b.dataset.v; st.body = ''; render(); }); });
-  document.getElementById('body').addEventListener('change', function (ev) { st.body = ev.target.value; render(); });
+  document.querySelectorAll('#when button').forEach(function (b) { b.addEventListener('click', function () { st.when = b.dataset.v; st.open = ''; render(); }); });
+  document.querySelectorAll('#gov button').forEach(function (b) { b.addEventListener('click', function () { st.gov = b.dataset.v; st.body = ''; st.open = ''; render(); }); });
+  document.getElementById('body').addEventListener('change', function (ev) { st.body = ev.target.value; st.open = ''; render(); });
 
   var p = PH.params();
   ['when', 'gov', 'body'].forEach(function (k) { if (p.get(k)) st[k] = p.get(k); });
+  st.when = PH.pick(st.when, ['upcoming', 'past'], 'upcoming');
+  st.gov = PH.pick(st.gov, ['', 'Clermont', 'Lake County', 'Lake County Schools'], '');
 
   PH.load('meetings').then(function (data) {
     all = data.meetings;
+    if (!all.some(function (m) { return m.body === st.body && (!st.gov || m.jurisdiction === st.gov); })) st.body = '';
     var id = p.get('id'), hit = all.filter(function (m) { return m.id === id; })[0];
     if (hit) { st.open = id; st.when = hit.date >= PH.today() ? 'upcoming' : 'past'; st.gov = ''; st.body = ''; }
     render();

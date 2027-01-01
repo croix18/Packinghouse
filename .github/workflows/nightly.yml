@@ -26,6 +26,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check the rules
+        run: python tools/test_pipeline.py
+
       # Exit code 2 means a source failed and its last good copy was used: publish anyway, then fail the job so
       # GitHub emails the repo owner. Any other non-zero code is a bug: publish nothing.
       - name: Build data
@@ -47,6 +50,7 @@ jobs:
             echo "No changes."
           else
             git commit -m "Data: $(TZ=America/New_York date '+%b %-d, %-I:%M %p')"
+            git pull --rebase --quiet
             git push
           fi
 

@@ -65,11 +65,25 @@ PackinghouseBot User-Agent; a source that refuses it is left out, not worked aro
 CivicClerk stores local wall-clock times with a "Z" on the end: the Dec 8, 2026 council meeting is `15:00:00Z` in the API
 and 3:00 PM on its agenda. The build reads those times as Eastern.
 
+**The city's three calendar feeds are paused** (Jan 1, 2027). The city's robots.txt asks every bot to stay out of
+`/common/modules/icalendar/`, and since Dec 19 its site answers this one with a browser check. The build doesn't ask, and
+doesn't get around it: the Dec 19 copies stay up until their dates pass, the footer says how old they are, and a city event
+says to check before going. City agendas still come from CivicClerk. If the city allows the bot, delete the `"paused"` lines
+in `pipeline/sources.py`. Thrillshare's robots.txt (the schools' events and announcements) also turns bots away, though it
+still answers; whether to keep reading it is Croix's call.
+
+**School events' places.** The feed gives a nickname whatever coordinates it finds ("ERMS" was in Italy) and lists an away
+game with no place at the home school. `tidy_event` in `pipeline/schools.py` names the real school, drops coordinates outside
+central Florida, and leaves an away game unpinned when it can't tell.
+
 ## When a source fails
 
 Each source runs on its own. If one errors, or returns nothing when its last good run had three or more items, the build
 keeps its last good copy, publishes everything else, and exits with code 2. The workflow commits the data and then fails,
 so GitHub emails the repo owner. `pipeline/state/run.json` names the source and the error.
+
+The build also stops, publishing nothing, if an event is pinned outside central Florida, a link isn't a web address, or two
+listings share an id.
 
 An address the county's layer can't match leaves its event unpinned (listed, not on the map) and appears under
 `unplaced` in `run.json`. Add the venue to `pipeline/venues.json` and the next run pins it.
@@ -78,6 +92,8 @@ An address the county's layer can't match leaves its event unpinned (listed, not
 
 ```
 python3 pipeline/build.py          # standard library only, Python 3.9+
+python3 pipeline/build.py --offline  # from the last good copies, asking no one
+python3 tools/test_pipeline.py     # the build's rules; the nightly job runs it before building
 python3 -m http.server -d site     # then open http://localhost:8000/events.html
 python3 tools/contrast.py          # after any colour change
 ```

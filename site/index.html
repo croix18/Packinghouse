@@ -12,12 +12,13 @@
 <link rel="stylesheet" href="assets/ph.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="bar-in">
   <a class="mark" href="./">The Packinghouse</a>
   <nav class="nav" aria-label="Sections"><a href="events">Events</a><a href="meetings">Meetings</a><a href="schools">Schools</a></nav>
 </div></header>
 
-<main>
+<main id="main">
   <h1 class="page-h" id="today"></h1>
 
   <section class="sec" id="featured" hidden aria-label="Featured"><div class="feature-grid" id="featuredGrid"></div></section>
@@ -48,10 +49,9 @@
   document.getElementById('today').textContent = PH.long(PH.today());
 
   function eventRow(e) {
-    var span = e.end_date ? ' – ' + PH.short(e.end_date) : '';
     var meta = [e.time, e.venue].filter(Boolean).join(' · ');
     return '<a class="row" href="events?id=' + encodeURIComponent(e.id) + '">' + PH.when(e.date) +
-      '<div class="what"><div class="t">' + esc(e.title) + '</div><div class="m">' + esc(meta || (span ? 'Through ' + PH.short(e.end_date) : '')) +
+      '<div class="what"><div class="t">' + esc(e.title) + '</div><div class="m">' + esc([meta, e.end_date ? 'Through ' + PH.short(e.end_date) : ''].filter(Boolean).join(' · ')) +
       '</div></div></a>';
   }
 
@@ -113,12 +113,19 @@
   }
 
   PH.load('home').then(function (h) {
+    // a copy gathered yesterday (the app offline, a late build) still opens on today
+    var t = PH.today();
+    h.week = h.week.filter(function (e) { return (e.end_date || e.date) >= t; });
+    h.meetings = h.meetings.filter(function (m) { return m.date >= t; });
+    var s = h.schools;
+    if (s && s.next_off && (s.next_off.end || s.next_off.date) < t) s.next_off = null;
+    if (s && s.board && s.board.date < t) s.board = null;
     featured(h.featured);
     var week = document.getElementById('week');
     week.innerHTML = h.week.length ? h.week.map(eventRow).join('') : '<div class="row muted">Nothing listed for the next seven days.</div>';
     if (h.week_programs) {
       week.insertAdjacentHTML('beforeend', '<a class="after" href="events?kind=program&range=week">' + h.week_programs +
-        ' classes and programs this week</a>');
+        (h.week_programs === 1 ? ' class or program' : ' classes and programs') + ' this week</a>');
     }
     var meet = document.getElementById('meet');
     meet.innerHTML = h.meetings.length ? h.meetings.map(meetingRow).join('') : '<div class="row muted">No meetings scheduled.</div>';

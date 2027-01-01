@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:39:10-05:00",
+ "generated": "2027-01-01T11:40:21-05:00",
  "sources": [
   {
    "key": "lcs-videos",
@@ -38,10 +38,9 @@
    "name": "City of Clermont",
    "url": "https://www.clermontfl.gov/calendar.aspx",
    "ok": false,
-   "error": "SourceError: city calendar 27: not an iCal feed",
    "count": 15,
    "fetched": "2026-12-19T17:33:12-05:00",
-   "stale": true
+   "paused": "The city's robots.txt asks bots to leave its calendar feeds alone"
   },
   {
    "key": "main-street",
@@ -64,10 +63,9 @@
    "name": "Clermont Parks & Recreation",
    "url": "https://www.clermontfl.gov/calendar.aspx",
    "ok": false,
-   "error": "SourceError: city calendar 28: not an iCal feed",
    "count": 147,
    "fetched": "2026-12-19T17:33:13-05:00",
-   "stale": true
+   "paused": "The city's robots.txt asks bots to leave its calendar feeds alone"
   },
   {
    "key": "clermont-civicclerk",
@@ -82,10 +80,9 @@
    "name": "City of Clermont meeting calendar",
    "url": "https://www.clermontfl.gov/calendar.aspx",
    "ok": false,
-   "error": "SourceError: city hall calendar: not an iCal feed",
    "count": 57,
    "fetched": "2026-12-19T17:33:25-05:00",
-   "stale": true
+   "paused": "The city's robots.txt asks bots to leave its calendar feeds alone"
   },
   {
    "key": "lake-civicclerk",
@@ -97,9 +94,9 @@
   }
  ],
  "counts": {
-  "events": 507,
+  "events": 502,
   "meetings": 128,
-  "pinned": 504,
+  "pinned": 494,
   "geocode_lookups": 0
  },
  "unplaced": []

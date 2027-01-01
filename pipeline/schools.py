@@ -32,8 +32,10 @@ YOUTUBE = "https://www.youtube.com/feeds/videos.xml?channel_id=UCCqV9b2G61qin4Wq
 
 # what each school's calendar repeats from the district's (school_calendar.json says these once)
 CALENDAR_ECHO = re.compile(r"winter break|spring break|thanksgiving|grading period|classes resume|first day|last day|"
-                           r"no school|holiday|teacher (work|planning|professional)|labor day|veterans day|memorial day|"
-                           r"presidents'? day|king|new year", re.I)
+                           r"no school|holiday|teacher (work|planning|professional)|labor day|veterans day|memorial day|non-student|nine weeks|"
+                           r"presidents'? day|\bking\b|\bmlk\b|new year", re.I)
+# these are the district's calendar even when a school gives them a clock time ("Non-Student Day/MLK", 8:00 AM)
+CALENDAR_ALWAYS = re.compile(r"non-student|nine weeks|no school", re.I)
 
 
 def _thrill(org, what, pages=1):
@@ -88,7 +90,8 @@ def events():
                 continue
             if e.get("all_day") and CALENDAR_ECHO.search(title):
                 continue
-            key = (start.date().isoformat(), title_key(title))
+            # an all-day date two schools list is one event; two schools' games or SAC meetings are two
+            key = (start.date().isoformat(), title_key(title)) + (() if e.get("all_day") else (start.isoformat(), org))
             school = _name(org)
             if key in found:
                 if school not in found[key]["schools"]:
@@ -122,7 +125,113 @@ def events():
     return sorted(found.values(), key=lambda e: e["sort"]) + district_meetings
 
 
+# Places as the schools write them. A nickname the platform can't find on a map gets coordinates anyway: "ERMS" was pinned
+# in Italy and "GRAY" in France (Jan 2027), and an away game with no place was listed at the home school.
+NICKNAMES = {
+    "mcs": "Minneola Charter", "erms": "East Ridge Middle", "erhs": "East Ridge High", "gray": "Cecil E. Gray Middle",
+    "gms": "Cecil E. Gray Middle", "lpa": "Lake Pointe Academy", "aca": "Aurelia M. Cole Academy",
+    "whms": "Windy Hill Middle", "slhs": "South Lake High", "lmhs": "Lake Minneola High", "mha": "Minneola Horizon Academy",
+}
+BY_NAME = {s["name"]: s for s in SCHOOLS}
+FLORIDA = (27.3, 29.7, -82.7, -80.4)   # as far as a school here travels; anything outside is a bad match
+
+
+def _plain(name):
+    words = re.findall(r"[a-z]+", re.sub(r"\(.*?\)", " ", name.lower()).replace("mount ", "mt "))
+    return " ".join(w for w in words if len(w) > 1 and w not in {"elementary", "middle", "high", "academy", "school", "charter"})
+
+
+def school_called(text, level=None):
+    """The school a feed means by "ERMS", "EAST RIDGE" or "Mount Dora", at the same level as the one it plays; or None."""
+    low = text.strip().lower()
+    if low in NICKNAMES:
+        return BY_NAME.get(NICKNAMES[low])
+    plain = _plain(text)
+    hits = [s for s in SCHOOLS if plain and _plain(s["name"]) == plain]
+    if len(hits) > 1 and level:
+        want = {"Middle", "K–8"} if level in ("Middle", "K–8") else {level}
+        hits = [s for s in hits if s["level"] in want]
+    return hits[0] if len(hits) == 1 else None
+
+
+def tidy_address(text):
+    text = re.sub(r",?\s*(USA|United States)\.?$", "", (text or "").strip())
+    return re.sub(r",?\s+(Florida|FL)\b,?\s*(\d{5})?$", "", text).strip(" ,")
+
+
+def _coord(lat, lng):
+    try:
+        lat, lng = float(lat), float(lng)
+    except (TypeError, ValueError):
+        return None, None
+    return (lat, lng) if FLORIDA[0] < lat < FLORIDA[1] and FLORIDA[2] < lng < FLORIDA[3] else (None, None)
+
+
+def _street(address):
+    m = re.match(r"(\d+)\s+(?:[NSEW]\.?\s+)?([A-Za-z]+)", address or "")
+    return (m.group(1), m.group(2).lower()) if m else None
+
+
+def tidy_event(e):
+    """One school event with its real place and time, or None for a date the district's calendar already has."""
+    e = dict(e)
+    if CALENDAR_ALWAYS.search(e["title"]):
+        return None
+    host = BY_NAME.get(e["schools"][0])
+    level = host["level"] if host else None
+    away = re.search(r"@\s*(.*)$", e["title"])
+    opponent = away.group(1).strip() if away else ""
+    is_away = bool(away) or "(away)" in e["title"].lower()
+    e["title"] = re.sub(r"\s*(@|\bvs\.?)\s*$", "", e["title"], flags=re.I)
+    if e["time"] == "12:00 AM" and not e["end_time"]:   # the platform's answer when a school leaves the time blank
+        e["time"], e["tba"] = None, True
+    lat, lng = _coord(e["lat"], e["lng"])
+    address, venue = tidy_address(e["address"]), e["venue"] or ""
+    home = f"{host['address']}, {host['city']}" if host and host.get("address") else ""
+    blank = venue == e["schools"][0] and e["address"] in (None, "", home)   # the feed named no place
+
+    def at(school, room=""):
+        e.update(venue=school["name"], lat=school["lat"], lng=school["lng"],
+                 address=f"{school['address']}, {school['city']}" if school.get("address") else None)
+        if room:
+            e["room"] = room
+        return e
+
+    if blank:
+        if not is_away:
+            return at(host) if host else e
+        there = school_called(opponent, level)
+        if there:
+            return at(there)
+        e.update(venue=re.sub(r"\s*\((.+)\)$", r", \1", opponent) or "Away", address=None, lat=None, lng=None)
+        return e
+    if venue == e["schools"][0] and address:    # the feed's venue was too long to keep: its address still says where
+        venue = ""
+    first, _, rest = venue.partition(" ")
+    there = school_called(venue, level) or (school_called(first) if first.lower() in NICKNAMES else None)
+    if there:
+        return at(there, rest if first.lower() in NICKNAMES else "")
+    name, _, after = address.partition(",")
+    if address and not name[:1].isdigit():      # "The Nest, 15600 Silver Eagle Road, Groveland"
+        venue, address = name.strip(), after.strip() or address
+    elif address:
+        street = _street(address)
+        on_it = [s for s in SCHOOLS if street and _street(s["address"]) == street]
+        there = on_it[0] if on_it else school_called(opponent, level)
+        venue = there["name"] if there else (opponent.title() if opponent.isupper() else opponent) or name.strip()
+    e.update(venue=venue, address=address or None, lat=lat, lng=lng)
+    return e
+
+
 # ---------------------------------------------------------------- announcements
+
+def post_link(status, detected=None):
+    """The post's first link. The platform's own list can run a link into the next word (…usp=sharingBrian)."""
+    m = re.search(r'href="(https?://[^"]+)"', status)
+    link = html.unescape(m.group(1)) if m else (detected or [None])[0]
+    link = re.sub(r"(usp=sharing)[A-Za-z].*$", r"\1", link or "")
+    return link if re.match(r"https?://", link) else None
+
 
 def posts(days=45):
     """Every school's and the district's Live Feed posts from the last `days`, each once, with where it appeared."""
@@ -158,7 +267,7 @@ def posts(days=45):
                 "author": author,
                 "district": author == "LCS Communications" or org == DISTRICT["org"],
                 "text": shorten(text, 600),
-                "link": (p.get("detected_urls") or [None])[0],
+                "link": post_link(p.get("status") or "", p.get("detected_urls")),
                 "image": images[0] if images else None,
                 "page": f"{_site(org)}/live-feed",
                 "seen_at": [alias],
