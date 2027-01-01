@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T11:23:31-05:00",
+ "fetched": "2026-12-31T19:56:36-05:00",
  "items": [
   {
    "id": "14178063",
@@ -3525,34 +3525,6 @@
    "page": "https://twe.lake.k12.fl.us/live-feed",
    "seen_at": [
     "twes"
-   ]
-  },
-  {
-   "id": "13833375",
-   "date": "2026-11-16",
-   "sort": "2026-11-16T15:30:00-05:00",
-   "author": "Umatilla High School",
-   "district": false,
-   "text": "Family Reunion at Umatilla High School On November 10th, 2026, the Umatilla High School Army JROTC Department held its quarterly promotion ceremony in the school courtyard. We are all proud of the cadets that got promoted this quarter, especially our first-year cadets. Unlike our usual promotions ceremony. A very special guest was invited. Cadet Staff Sergeant Chambers (promoted that morning) was surprised by her father, Navy Lieutenant Chambers (also promoted that morning). He came back from deployment and traveled from Hawaii the day prior so he could surprise her at the promotion ceremony…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32173746/large_IMG_2853.jpg",
-   "page": "https://uhs.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "umh"
-   ]
-  },
-  {
-   "id": "13832679",
-   "date": "2026-11-16",
-   "sort": "2026-11-16T11:30:00-05:00",
-   "author": "Umatilla High School",
-   "district": false,
-   "text": "Congratulations to the JROTC Male and Female Raiders Team, both Team qualified to move on to the State Championship next month. The Female team took first place in every event, and the Male team came in second place overall in the male category. Seeing that the Raider Team is also our Cross-Country team, we had a conflict with both Regional Championships on the same day. We had to conduct Slip Operations and send Abigail Gantt to represent Umatilla HS at the cross country championships and she did not disappoint! She got her personal best time with a 19:20 5K run placing in 5th overall and…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32172099/large_IMG_0029.jpeg",
-   "page": "https://uhs.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "umh"
    ]
   }
  ]
