@@ -112,3 +112,14 @@ DM Serif Display for the one heading on each page and the wordmark, DM Sans for 
 (`#FBF7EE`), white cards, grove-green ink (`#15332A`), green links (`#1D6646`), citrus orange (`#F07D26`) only for today.
 Dark: true black, `#121418` cards, white ink, `#7FD1A5` links. The footer's System · Light · Dark switch is per device
 (localStorage `packinghouse.theme`), applied before first paint by the one-line script at the top of each page's `<head>`.
+
+**Events** has a search box and one **Filter** button; what to show, when and the category are in the sheet it opens (from
+the bottom on a phone), and the line under the search box says what they are set to ("14 classes and programs · next
+7 days"). Opening the sheet is a step in the history, so a phone's Back button closes it.
+
+**Schools** opens on one school, `HOME` in `site/schools.html` (Windy Hill Middle), until the picker is used; the choice is
+per device (localStorage `packinghouse.school`, `all` for every South Lake school). On a phone its sections run calendar,
+the school's next events, the School Board, teaching jobs, announcements, videos; on a wide screen they sit in two columns.
+
+On a phone the page's name is in the header (or the Android app's tab bar), so Events, Meetings and Schools don't repeat it
+as a heading.

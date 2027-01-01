@@ -20,28 +20,39 @@
 </div></header>
 
 <main id="main">
-  <h1 class="page-h">Events</h1>
+  <h1 class="page-h quiet">Events</h1>
 
-  <div class="tools">
-    <div class="seg" role="group" aria-label="What to show" id="kind">
-      <button type="button" data-v="event">Events</button><button type="button" data-v="program">Classes &amp; programs</button><button type="button" data-v="school">Schools</button><button type="button" data-v="all">All</button>
-    </div>
-    <div class="seg" role="group" aria-label="View" id="view">
-      <button type="button" data-v="list">List</button><button type="button" data-v="calendar">Calendar</button><button type="button" data-v="map">Map</button>
-    </div>
-  </div>
   <div class="tools">
     <label class="sr" for="q">Search events</label>
     <input class="field" id="q" type="search" placeholder="Search" autocomplete="off">
-    <label class="sr" for="range">When</label>
-    <select class="field" id="range">
-      <option value="all">All upcoming</option><option value="today">Today</option><option value="weekend">This weekend</option>
-      <option value="week">Next 7 days</option><option value="month">Next 30 days</option>
-    </select>
+    <button type="button" class="filterbtn" id="filterBtn" aria-haspopup="dialog" aria-controls="filters">Filter<span class="badge" id="filterN" hidden></span></button>
   </div>
-  <div class="chips cats" id="cats" role="group" aria-label="Category"></div>
+  <div class="status">
+    <div class="count" id="count" aria-live="polite"></div>
+    <div class="seg seg-sm" role="group" aria-label="View" id="view">
+      <button type="button" data-v="list">List</button><button type="button" data-v="calendar">Calendar</button><button type="button" data-v="map">Map</button>
+    </div>
+  </div>
 
-  <div class="count" id="count" aria-live="polite"></div>
+  <dialog class="sheet" id="filters" aria-labelledby="filtersH">
+    <div class="sheet-h"><h2 id="filtersH">Filter</h2><button type="button" class="linkbtn" id="filterReset">Reset</button></div>
+    <h3 id="kindH">Show</h3>
+    <div class="chips" id="kind" role="group" aria-labelledby="kindH">
+      <button type="button" data-v="event">Events</button><button type="button" data-v="program">Classes &amp; programs</button><button type="button" data-v="school">Schools</button><button type="button" data-v="all">Everything</button>
+    </div>
+    <div id="rangeBox">
+      <h3 id="rangeH">When</h3>
+      <div class="chips" id="range" role="group" aria-labelledby="rangeH">
+        <button type="button" data-v="all">Any time</button><button type="button" data-v="today">Today</button><button type="button" data-v="weekend">This weekend</button><button type="button" data-v="week">Next 7 days</button><button type="button" data-v="month">Next 30 days</button>
+      </div>
+    </div>
+    <div id="catBox">
+      <h3 id="catH">Category</h3>
+      <div class="chips" id="cats" role="group" aria-labelledby="catH"></div>
+    </div>
+    <button type="button" class="donebtn" id="filterDone"></button>
+  </dialog>
+
   <div id="list"><div class="empty">Loading…</div></div>
   <div id="calendar" hidden></div>
   <div id="mapWrap" hidden><div class="map" id="map"></div></div>
@@ -76,7 +87,7 @@
   }
   function matchText(e, words) {
     if (!words.length) return true;
-    var hay = (e.title + ' ' + (e.venue || '') + ' ' + (e.room || '') + ' ' + e.category + ' ' + (e.summary || '')).toLowerCase();
+    var hay = (e.title + ' ' + (e.venue || '') + ' ' + (e.room || '') + ' ' + e.category + ' ' + (e.schools || []).join(' ') + ' ' + (e.summary || '')).toLowerCase();
     return words.every(function (w) { return hay.indexOf(w) !== -1; });
   }
   function filtered(ignoreDates) {
@@ -219,34 +230,49 @@
     var html = '<button type="button" data-cat="" aria-pressed="' + (!st.cat) + '">All</button>' + cats.map(function (c) {
       return '<button type="button" data-cat="' + esc(c) + '" aria-pressed="' + (st.cat === c) + '">' + esc(c) + '</button>';
     }).join('');
-    var el = document.getElementById('cats'), at = el.scrollLeft;
-    el.hidden = cats.length < 2;
+    var el = document.getElementById('cats');
+    document.getElementById('catBox').hidden = cats.length < 2;
     el.innerHTML = html;
-    el.scrollLeft = at;   // on a phone the row scrolls sideways: picking one must not jump it back to the start
     el.querySelectorAll('button').forEach(function (b) {
       b.addEventListener('click', function () { st.cat = b.dataset.cat; st.open = ''; shown = PAGE; render(); });
     });
   }
 
+  // what is on the screen, in words: the filters live behind one button, so this line says what they are set to
+  var NOUN = { event: ['event', 'events'], program: ['class or program', 'classes and programs'], school: ['school event', 'school events'], all: ['listing', 'listings'] };
+  var WHEN = { all: '', today: 'today', weekend: 'this weekend', week: 'next 7 days', month: 'next 30 days' };
+  function counted(n) { return n + ' ' + NOUN[st.kind][n === 1 ? 0 : 1]; }
+
   function render() {
-    press('kind', st.kind); press('view', st.view);
-    document.getElementById('range').value = st.day ? 'all' : st.range;
+    press('kind', st.kind); press('view', st.view); press('range', st.day ? '' : st.range);
     renderCats();
     var items = filtered(false);
     var n = items.filter(function (e) { return !e.closed; }).length;
     var pinned = items.filter(function (e) { return !e.closed && e.lat != null; }).length;
-    var note = st.view === 'map' && pinned < n ? ' · ' + pinned + ' on the map' : '';
-    note += st.day ? ' on ' + PH.long(st.day) + ' · <a href="#" id="clearDay">Show all dates</a>' : '';
-    document.getElementById('count').innerHTML = (st.view === 'calendar' ? '' : n + (n === 1 ? ' listing' : ' listings') + note);
+    var said = st.view === 'calendar' ? [NOUN[st.kind][1].charAt(0).toUpperCase() + NOUN[st.kind][1].slice(1), st.cat] :
+      [counted(n), st.cat, st.day ? PH.long(st.day) : WHEN[st.range], st.view === 'map' && pinned < n ? pinned + ' on the map' : ''];
+    document.getElementById('count').innerHTML = esc(said.filter(Boolean).join(' · ')) +
+      (st.day && st.view !== 'calendar' ? ' · <a href="#" id="clearDay">Show all dates</a>' : '');
+    var set = (st.kind !== 'event') + (st.cat !== '') + (st.day !== '' || st.range !== 'all');
+    var badge = document.getElementById('filterN');
+    badge.hidden = !set; badge.textContent = set;
+    document.getElementById('filterBtn').setAttribute('aria-label', set ? 'Filter, ' + set + ' set' : 'Filter');
+    document.getElementById('filterReset').hidden = !set;
+    document.getElementById('filterDone').textContent = 'Show ' + counted(n);
     var clear = document.getElementById('clearDay');
     if (clear) clear.addEventListener('click', function (ev) { ev.preventDefault(); st.day = ''; st.open = ''; render(); });
-    document.getElementById('range').hidden = st.view === 'calendar';   // the month is the range there
+    document.getElementById('rangeBox').hidden = st.view === 'calendar';   // the month is the range there
     document.getElementById('list').hidden = st.view !== 'list';
     document.getElementById('calendar').hidden = st.view !== 'calendar';
     document.getElementById('mapWrap').hidden = st.view !== 'map';
     if (st.view === 'list') renderList(items);
     else if (st.view === 'calendar') renderCalendar();
     else renderMap(items.filter(function (e) { return !e.closed; }));
+    address();
+  }
+
+  // the address bar says what the page shows, so a reload or a shared link opens the same thing
+  function address() {
     PH.setParams({ kind: st.kind === 'event' ? null : st.kind, view: st.view === 'list' ? null : st.view, q: st.q || null,
       range: st.range === 'all' ? null : st.range, cat: st.cat || null, day: st.day || null, id: st.open || null });
   }
@@ -263,7 +289,28 @@
       clearTimeout(timer);
       timer = setTimeout(function () { st.q = ev.target.value.trim(); st.open = ''; shown = PAGE; render(); }, 150);
     });
-    document.getElementById('range').addEventListener('change', function (ev) { st.range = ev.target.value; st.day = ''; st.open = ''; shown = PAGE; render(); });
+    document.querySelectorAll('#range button').forEach(function (b) {
+      b.addEventListener('click', function () { st.range = b.dataset.v; st.day = ''; st.open = ''; shown = PAGE; render(); });
+    });
+    // the filters: a sheet from the bottom on a phone, a panel on a wide screen
+    // Opening it is a step in the history, so the phone's Back button (and the app's) closes it instead of leaving the page.
+    var sheet = document.getElementById('filters');
+    function marked() { return history.state && history.state.sheet; }
+    if (marked()) history.replaceState(null, '');   // a reload with it open starts with it shut
+    document.getElementById('filterBtn').addEventListener('click', function () {
+      if (sheet.open) return;
+      sheet.showModal();
+      history.pushState({ sheet: true }, '');
+    });
+    function shut() { if (sheet.open) sheet.close(); }
+    sheet.addEventListener('close', function () { if (marked()) history.back(); });   // Done, Escape, a tap outside
+    // Back. The step behind the sheet still has the address from before the filters changed: bring it up to date.
+    window.addEventListener('popstate', function () { shut(); address(); });
+    document.getElementById('filterDone').addEventListener('click', shut);
+    sheet.addEventListener('click', function (ev) { if (ev.target === sheet) shut(); });   // a tap outside it
+    document.getElementById('filterReset').addEventListener('click', function () {
+      st.kind = 'event'; st.range = 'all'; st.day = ''; st.cat = ''; st.open = ''; shown = PAGE; render();
+    });
     document.getElementById('list').addEventListener('click', function (ev) {
       if (ev.target.closest('a')) return;
       var r = ev.target.closest('.ev'); if (!r) return;

@@ -68,7 +68,7 @@
       if (obj[k] === null || obj[k] === '' || obj[k] === undefined) p.delete(k); else p.set(k, obj[k]);
     });
     var q = p.toString();
-    history.replaceState(null, '', location.pathname + (q ? '?' + q : ''));
+    history.replaceState(history.state, '', location.pathname + (q ? '?' + q : ''));
   };
 
   // Inside mrshaffer.org's teacher section (/teacher/packinghouse/, behind its password) the pages offer the way back

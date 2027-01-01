@@ -124,7 +124,22 @@ select.field{flex:0 1 auto}
 
 .morewrap{text-align:center;margin-top:18px}
 .morebtn{border:0;background:var(--chip);color:var(--ink);font-weight:600;padding:10px 20px;border-radius:999px;cursor:pointer;min-height:44px}
-.cats{margin-bottom:12px}
+
+/* events: search and one Filter button; what the filters are set to is said in the line under them */
+.status{display:flex;align-items:center;gap:10px;margin:0 0 4px;min-height:38px}
+.status .count{flex:1;margin:0}
+.filterbtn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--paper);border-radius:12px;
+  padding:9px 16px;min-height:42px;font-weight:600;cursor:pointer;white-space:nowrap}
+.filterbtn .badge{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;border-radius:10px;
+  background:var(--chip-on);color:var(--chip-on-ink);font-size:12px;font-weight:700}
+dialog.sheet{border:1px solid var(--hair);padding:20px 20px 18px;background:var(--paper);color:var(--ink);border-radius:20px;
+  width:min(480px,calc(100vw - 32px));max-height:min(680px,calc(100vh - 48px));overflow:auto;box-shadow:0 24px 60px -20px rgba(0,0,0,.5)}
+dialog.sheet::backdrop{background:rgba(0,0,0,.4)}
+.sheet-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.sheet-h h2{font-size:20px}
+.sheet h3{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:18px 0 8px}
+.donebtn{display:block;width:100%;margin-top:22px;border:0;border-radius:999px;background:var(--chip-on);color:var(--chip-on-ink);
+  font-weight:600;min-height:48px;cursor:pointer}
 
 /* calendar */
 .cal{background:var(--paper);border-radius:16px;box-shadow:var(--lift);padding:14px}
@@ -192,8 +207,16 @@ select.field{flex:0 1 auto}
 .feature p{margin:0;color:var(--muted)}
 .two{display:grid;gap:32px 28px;grid-template-columns:1fr}
 .two > *{min-width:0}
-.two > .sec,.two > div > .sec:first-child{margin-top:0}   /* the grid's gap is the space; a margin on top of it doubled it on phones */
+/* the grid's gap is the space; a margin on top of it doubled it on phones. (`main >` outweighs a rule in the Android app's
+   own stylesheet, versions 1.0 and 1.1, that would push the first section down.) */
+.two > .sec,main > .two > .sec:first-child,.two > div > .sec:first-child{margin-top:0}
 @media (min-width:900px){.two{grid-template-columns:1.15fr 1fr}}
+/* schools: two columns of sections on a wide screen, one run in reading order (o1…o6) on a narrow one */
+@media (max-width:899.98px){
+  .flow > div{display:contents}
+  .flow .sec{margin-top:0}
+  .o1{order:1}.o2{order:2}.o3{order:3}.o4{order:4}.o5{order:5}.o6{order:6}
+}
 .latest-h{margin-top:28px}
 .gap{height:12px}
 .after{display:block;padding:12px 16px;border-top:1px solid var(--hair);font-size:15px;font-weight:500}
@@ -230,10 +253,11 @@ footer{border-top:1px solid var(--hair);margin-top:40px}
 .theme button[aria-pressed="true"]{background:var(--paper);color:var(--ink);box-shadow:var(--lift)}
 
 @media (max-width:640px){
-  #q{flex-basis:120px}   /* search and the date range share a row */
-  .cats{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 12px;padding:2px 16px;scrollbar-width:none}
-  .cats::-webkit-scrollbar{display:none}
-  .cats button{flex:none}
+  /* the header (or the app's tab bar) already names the page: on a phone the first thing is the page's own content */
+  .page-h.quiet{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  #q{flex-basis:120px}
+  dialog.sheet{margin:auto 0 0;width:100%;max-width:none;max-height:86vh;border-width:1px 0 0;border-radius:20px 20px 0 0;
+    padding:20px 16px calc(16px + env(safe-area-inset-bottom))}
   .bar-in{padding:10px 16px;gap:10px}
   .mark{font-size:21px}
   .nav a{padding:7px 10px}
