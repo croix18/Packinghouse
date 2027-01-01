@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T19:56:36-05:00",
+ "fetched": "2027-01-01T11:40:03-05:00",
  "items": [
   {
    "id": "library-libcal-20114-16882222-2026-12-01",
@@ -10954,6 +10954,28 @@
    "lng": null,
    "summary": "",
    "url": "https://mylakelibrary.libcal.com/event/18245264",
+   "source": "library",
+   "room": null
+  },
+  {
+   "id": "library-libcal-20114-18245266-2028-01-01",
+   "title": "Library Closed",
+   "kind": "program",
+   "category": "Books & Library",
+   "tags": [
+    "Library Closed"
+   ],
+   "date": "2028-01-01",
+   "end_date": null,
+   "time": null,
+   "end_time": null,
+   "sort": "2028-01-01T00:00",
+   "venue": "Cooper Memorial Library",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "summary": "",
+   "url": "https://mylakelibrary.libcal.com/event/18245266",
    "source": "library",
    "room": null
   }

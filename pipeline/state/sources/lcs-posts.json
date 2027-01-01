@@ -1,6 +1,48 @@
 {
- "fetched": "2026-12-31T19:56:36-05:00",
+ "fetched": "2027-01-01T11:40:01-05:00",
  "items": [
+  {
+   "id": "14172362",
+   "date": "2027-01-01",
+   "sort": "2027-01-01T07:00:00-05:00",
+   "author": "Lincoln Park Education Center",
+   "district": false,
+   "text": "Happy New Year! As we welcome 2027, we wish our students, families, faculty, staff and school community a happy, healthy and prosperous new year. We look forward to another year of learning, growth and success together.",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33303449/large_Lincoln_Park_New_Year_fireworks.png",
+   "page": "https://www.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "lpec"
+   ]
+  },
+  {
+   "id": "14147973",
+   "date": "2027-01-01",
+   "sort": "2027-01-01T03:25:00-05:00",
+   "author": "Lake Minneola High",
+   "district": false,
+   "text": "🎉 Happy New Year, Hawk Family! 🦅 Wishing you a joyful, healthy, and successful 2027! 💚💛 #OneHawk",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33210118/large_Screenshot_2026-12-18_151719.png",
+   "page": "https://lmh.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "lmh"
+   ]
+  },
+  {
+   "id": "14180903",
+   "date": "2027-01-01",
+   "sort": "2027-01-01T00:19:31-05:00",
+   "author": "Venessa King",
+   "district": false,
+   "text": "🎉 Happy New Year, Eustis Heights Families! 🎉 Welcome to 2027! 💙💛 As we begin a new year, we look forward to new opportunities, exciting experiences, continued growth, and even more reasons to celebrate our amazing Tigers! Thank you for being such an important part of our Eustis Heights family. We hope your holiday break has been filled with love, laughter, and wonderful memories. We can't wait to welcome our Tigers back and continue our journey toward greatness. Let's make 2027 a year to remember! 🐾 New Year. New Possibilities. Same Tiger Pride! Unleash Greatness: The Comeback Season One…",
+   "link": null,
+   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33330975/large_happy_New_Year.png",
+   "page": "https://ehe.lake.k12.fl.us/live-feed",
+   "seen_at": [
+    "ehes"
+   ]
+  },
   {
    "id": "14178063",
    "date": "2026-12-30",
@@ -2058,7 +2100,6 @@
     "ehs",
     "erh",
     "lhs",
-    "lmh",
     "mdh",
     "slh",
     "umh"
@@ -2188,20 +2229,6 @@
    "page": "https://ehs.lake.k12.fl.us/live-feed",
    "seen_at": [
     "ehs"
-   ]
-  },
-  {
-   "id": "14007635",
-   "date": "2026-12-07",
-   "sort": "2026-12-07T07:00:00-05:00",
-   "author": "Jennifer Foote",
-   "district": false,
-   "text": "🎉 Panther Spotlight: Meet Mrs. Steele, our English Teacher and Media Specialist! Share a school memory that makes you smile: “Some of my favorite moments are when former students reach out years after graduating to tell me how much my class impacted their lives. Many of them will openly admit that they hated my class in high school, which always makes me laugh, but as adults, they’ve come to appreciate the skills they developed and the expectations I held them to. As teachers, we don’t always get to see the long-term impact of our work, so hearing former students explain how those experiences…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32732860/large_Panther_Spotlight__Mrs._Steele.png",
-   "page": "https://www.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "lpec"
    ]
   },
   {
@@ -2993,7 +3020,6 @@
     "cms",
     "cres",
     "ees",
-    "ehes",
     "ehs",
     "ems",
     "erh",
@@ -3483,48 +3509,6 @@
    "page": "https://ehs.lake.k12.fl.us/live-feed",
    "seen_at": [
     "ehs"
-   ]
-  },
-  {
-   "id": "13851224",
-   "date": "2026-11-17",
-   "sort": "2026-11-17T11:15:55-05:00",
-   "author": "Ben Phillis",
-   "district": false,
-   "text": "📸 Senior Portrait Update The Senior Roadshow scheduled for November 20 has been cancelled. Cady Studios will be back on campus December 11 for the final on-campus senior portrait session. Appointments are required, and space is limited. Book by December 3 to reserve your spot: www.cady.com/book27 If you had a November 20 appointment, Cady Studios has been reaching out to reschedule. If you haven’t heard from them, please contact Cady Studios at 678-534-5384.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32226631/large_Eustis_Instagram_Dec11Story_January.png",
-   "page": "https://ehs.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ehs"
-   ]
-  },
-  {
-   "id": "13848666",
-   "date": "2026-11-17",
-   "sort": "2026-11-17T09:20:49-05:00",
-   "author": "Eustis Elementary",
-   "district": false,
-   "text": "Free Thanksgiving Meal",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32218609/large_Screenshot_2026-11-17_092001.jpg",
-   "page": "https://eel.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ees"
-   ]
-  },
-  {
-   "id": "13398289",
-   "date": "2026-11-17",
-   "sort": "2026-11-17T04:20:00-05:00",
-   "author": "Treadway Elementary",
-   "district": false,
-   "text": "Here's our weekly edition of \"Meet the New Tready Bears!\" Please help us welcome local native Zoe Padgett, who grew up right here in Leesburg and The Villages! Driven by a passion for building personal connections, Zoe is eager to help our youngest learners grow both academically and socially. In her free time, she loves spending quality time with family and friends, especially when it involves heading to the beach or relaxing out on the water.",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/30704461/large_The_DreAm_TeAm___7_.png",
-   "page": "https://twe.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "twes"
    ]
   }
  ]

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-31T19:56:46-05:00",
+ "fetched": "2027-01-01T11:40:06-05:00",
  "items": [
   {
    "id": "clermont-1769",
@@ -62,44 +62,7 @@
    "page_url": "https://clermontfl.portal.civicclerk.com/event/1807/overview",
    "agenda_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5864,plainText=false)",
    "packet_url": "https://clermontfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5865,plainText=false)",
-   "items": [
-    {
-     "section": "Minutes",
-     "items": [
-      "Approval of the September 21, 2026 Code Enforcement Board meeting minutes"
-     ],
-     "more": 0
-    },
-    {
-     "section": "Opening statement",
-     "items": [],
-     "more": 0
-    },
-    {
-     "section": "Swearing in witnesses",
-     "items": [],
-     "more": 0
-    },
-    {
-     "section": "Agenda",
-     "items": [],
-     "more": 0
-    },
-    {
-     "section": "Other business",
-     "items": [
-      "26-000185 Cortez"
-     ],
-     "more": 0
-    },
-    {
-     "section": "New business",
-     "items": [
-      "C2609-0009 Snodrass"
-     ],
-     "more": 0
-    }
-   ],
+   "items": [],
    "source": "clermont-civicclerk"
   },
   {
