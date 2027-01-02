@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:40:21-05:00",
+ "generated": "2027-01-01T19:55:35-05:00",
  "sources": [
   {
    "key": "lcs-videos",
@@ -7,15 +7,15 @@
    "url": "https://www.youtube.com/@lakeschools",
    "ok": true,
    "count": 15,
-   "fetched": "2027-01-01T11:39:10-05:00"
+   "fetched": "2027-01-01T19:55:35-05:00"
   },
   {
    "key": "lcs-events",
    "name": "Lake County Schools",
    "url": "https://www.lake.k12.fl.us/events",
    "ok": true,
-   "count": 171,
-   "fetched": "2027-01-01T11:39:26-05:00"
+   "count": 167,
+   "fetched": "2027-01-01T19:55:52-05:00"
   },
   {
    "key": "lcs-board",
@@ -23,15 +23,15 @@
    "url": "https://go.boarddocs.com/fla/lake/Board.nsf/Public",
    "ok": true,
    "count": 13,
-   "fetched": "2027-01-01T11:39:28-05:00"
+   "fetched": "2027-01-01T19:55:54-05:00"
   },
   {
    "key": "lcs-posts",
    "name": "Lake County Schools live feeds",
    "url": "https://www.lake.k12.fl.us/live-feed",
    "ok": true,
-   "count": 232,
-   "fetched": "2027-01-01T11:40:01-05:00"
+   "count": 228,
+   "fetched": "2027-01-01T19:56:27-05:00"
   },
   {
    "key": "city-events",
@@ -48,7 +48,7 @@
    "url": "https://clermontdowntown.com/events",
    "ok": true,
    "count": 13,
-   "fetched": "2027-01-01T11:40:02-05:00"
+   "fetched": "2027-01-01T19:56:27-05:00"
   },
   {
    "key": "library",
@@ -56,7 +56,7 @@
    "url": "https://mylakelibrary.libcal.com/calendar/cml",
    "ok": true,
    "count": 486,
-   "fetched": "2027-01-01T11:40:03-05:00"
+   "fetched": "2027-01-01T19:56:28-05:00"
   },
   {
    "key": "city-rec",
@@ -73,7 +73,7 @@
    "url": "https://clermontfl.portal.civicclerk.com/",
    "ok": true,
    "count": 9,
-   "fetched": "2027-01-01T11:40:06-05:00"
+   "fetched": "2027-01-01T19:56:37-05:00"
   },
   {
    "key": "clermont-calendar",
@@ -90,7 +90,7 @@
    "url": "https://lakecountyfl.portal.civicclerk.com/",
    "ok": true,
    "count": 84,
-   "fetched": "2027-01-01T11:40:21-05:00"
+   "fetched": "2027-01-01T19:56:52-05:00"
   }
  ],
  "counts": {

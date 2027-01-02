@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T11:40:03-05:00",
+ "fetched": "2027-01-01T19:56:28-05:00",
  "items": [
   {
    "id": "library-libcal-20114-16882222-2026-12-01",
@@ -143,8 +143,8 @@
   {
    "id": "library-libcal-20114-15048404-2026-12-03",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -188,7 +188,7 @@
    "id": "library-libcal-20114-16882260-2026-12-03",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -438,8 +438,8 @@
   {
    "id": "library-libcal-20114-16108608-2026-12-09",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -485,8 +485,8 @@
   {
    "id": "library-libcal-20114-15048405-2026-12-10",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -508,7 +508,7 @@
    "id": "library-libcal-20114-17240900-2026-12-10",
    "title": "Santa Visits Cooper Memorial Library!",
    "kind": "program",
-   "category": "Family",
+   "category": "Books & Library",
    "tags": [
     "Family Event",
     "Storytime",
@@ -532,7 +532,7 @@
    "id": "library-libcal-20114-16882261-2026-12-10",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -826,7 +826,7 @@
   {
    "id": "library-libcal-20114-16039385-2026-12-16",
    "title": "Teen Club",
-   "kind": "event",
+   "kind": "program",
    "category": "Family",
    "tags": [
     "Arts & Entertainment",
@@ -850,8 +850,8 @@
   {
    "id": "library-libcal-20114-15048406-2026-12-17",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -895,7 +895,7 @@
    "id": "library-libcal-20114-16882262-2026-12-17",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -918,7 +918,7 @@
    "id": "library-libcal-20114-17228803-2026-12-17",
    "title": "Olyvya Kells - A Holiday Celebration",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -961,8 +961,8 @@
   {
    "id": "library-libcal-20114-15920715-2026-12-19",
    "title": "MTG Commander League",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -1006,7 +1006,7 @@
   {
    "id": "library-libcal-20114-16113476-2026-12-21",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -1144,8 +1144,8 @@
   {
    "id": "library-libcal-20114-15736893-2026-12-23",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -1441,7 +1441,7 @@
    "id": "library-libcal-20114-16882264-2026-12-31",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -1551,7 +1551,7 @@
   {
    "id": "library-libcal-20114-17756524-2027-01-04",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -1711,8 +1711,8 @@
   {
    "id": "library-libcal-20114-17919745-2027-01-07",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -1756,7 +1756,7 @@
    "id": "library-libcal-20114-17919861-2027-01-07",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -1958,8 +1958,8 @@
   {
    "id": "library-libcal-20114-17919851-2027-01-13",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -2005,8 +2005,8 @@
   {
    "id": "library-libcal-20114-17919746-2027-01-14",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -2049,8 +2049,8 @@
   {
    "id": "library-libcal-20114-18201444-2027-01-14",
    "title": "Discover American Mahjong with Debbie Barnett",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement",
@@ -2075,7 +2075,7 @@
    "id": "library-libcal-20114-17919862-2027-01-14",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -2120,8 +2120,8 @@
   {
    "id": "library-libcal-20114-17920573-2027-01-16",
    "title": "MTG Commander League",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -2345,7 +2345,7 @@
   {
    "id": "library-libcal-20114-17919806-2027-01-20",
    "title": "Teen Club",
-   "kind": "event",
+   "kind": "program",
    "category": "Family",
    "tags": [
     "Arts & Entertainment",
@@ -2370,7 +2370,7 @@
    "id": "library-libcal-20114-17194848-2027-01-21",
    "title": "Cooper Presents: Chef Warren - Cajun & Creole: Rustic, Rich, and Lots of Roux!",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Classes",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -2391,8 +2391,8 @@
   {
    "id": "library-libcal-20114-17919747-2027-01-21",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -2435,8 +2435,8 @@
   {
    "id": "library-libcal-20114-18202092-2027-01-21",
    "title": "Discover American Mahjong with Debbie Barnett",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement",
@@ -2461,7 +2461,7 @@
    "id": "library-libcal-20114-17919863-2027-01-21",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -2483,7 +2483,7 @@
   {
    "id": "library-libcal-20114-16916831-2027-01-23",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -2640,8 +2640,8 @@
   {
    "id": "library-libcal-20114-17919857-2027-01-27",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -2709,8 +2709,8 @@
   {
    "id": "library-libcal-20114-17919748-2027-01-28",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -2753,8 +2753,8 @@
   {
    "id": "library-libcal-20114-18202111-2027-01-28",
    "title": "Discover American Mahjong with Debbie Barnett",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement",
@@ -2779,7 +2779,7 @@
    "id": "library-libcal-20114-17919864-2027-01-28",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -2823,7 +2823,7 @@
   {
    "id": "library-libcal-20114-17756525-2027-02-01",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -2983,8 +2983,8 @@
   {
    "id": "library-libcal-20114-18090667-2027-02-04",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -3027,8 +3027,8 @@
   {
    "id": "library-libcal-20114-18201485-2027-02-04",
    "title": "Discover American Mahjong with Debbie Barnett",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement",
@@ -3053,7 +3053,7 @@
    "id": "library-libcal-20114-17950178-2027-02-04",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -3285,8 +3285,8 @@
   {
    "id": "library-libcal-20114-17950040-2027-02-10",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -3332,8 +3332,8 @@
   {
    "id": "library-libcal-20114-18091048-2027-02-11",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -3377,7 +3377,7 @@
    "id": "library-libcal-20114-17950179-2027-02-11",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -3602,7 +3602,7 @@
   {
    "id": "library-libcal-20114-18069320-2027-02-17",
    "title": "Teen Club",
-   "kind": "event",
+   "kind": "program",
    "category": "Family",
    "tags": [
     "Arts & Entertainment",
@@ -3626,8 +3626,8 @@
   {
    "id": "library-libcal-20114-18091506-2027-02-18",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -3671,7 +3671,7 @@
    "id": "library-libcal-20114-17950180-2027-02-18",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -3693,7 +3693,7 @@
   {
    "id": "library-libcal-20114-17229298-2027-02-18",
    "title": "Cooper Presents: Speaker: Dr. Vincent Adejumo - Seminoles of African Descent",
-   "kind": "program",
+   "kind": "event",
    "category": "Books & Library",
    "tags": [
     "Educational",
@@ -3716,8 +3716,8 @@
   {
    "id": "library-libcal-20114-17920574-2027-02-20",
    "title": "MTG Commander League",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -3852,7 +3852,7 @@
    "id": "library-libcal-20114-17681985-2027-02-23",
    "title": "Cooper Presents: UF IFAS Master Gardener Series - Growing Roses in Central Florida",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Classes",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -3918,8 +3918,8 @@
   {
    "id": "library-libcal-20114-17950058-2027-02-24",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -3987,8 +3987,8 @@
   {
    "id": "library-libcal-20114-18091507-2027-02-25",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -4032,7 +4032,7 @@
    "id": "library-libcal-20114-17950181-2027-02-25",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -4054,7 +4054,7 @@
   {
    "id": "library-libcal-20114-16916832-2027-02-27",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -4189,8 +4189,8 @@
   {
    "id": "library-libcal-20114-18091508-2027-03-04",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -4234,7 +4234,7 @@
    "id": "library-libcal-20114-17950182-2027-03-04",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -4369,7 +4369,7 @@
    "id": "library-libcal-20114-17680972-2027-03-09",
    "title": "Cooper Presents: UF IFAS Master Gardener Series - Camellias",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Classes",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -4435,8 +4435,8 @@
   {
    "id": "library-libcal-20114-17950041-2027-03-10",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -4480,8 +4480,8 @@
   {
    "id": "library-libcal-20114-18091509-2027-03-11",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -4525,7 +4525,7 @@
    "id": "library-libcal-20114-17950183-2027-03-11",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -4592,7 +4592,7 @@
   {
    "id": "library-libcal-20114-17756526-2027-03-15",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -4774,8 +4774,8 @@
   {
    "id": "library-libcal-20114-18091510-2027-03-18",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -4819,7 +4819,7 @@
    "id": "library-libcal-20114-17950184-2027-03-18",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -4998,8 +4998,8 @@
   {
    "id": "library-libcal-20114-17950059-2027-03-24",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -5022,7 +5022,7 @@
    "id": "library-libcal-20114-17194907-2027-03-25",
    "title": "Cooper Presents: Chef Warren - Cooking Sous Vide",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Classes",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -5043,8 +5043,8 @@
   {
    "id": "library-libcal-20114-18091511-2027-03-25",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -5088,7 +5088,7 @@
    "id": "library-libcal-20114-17950185-2027-03-25",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -5110,7 +5110,7 @@
   {
    "id": "library-libcal-20114-16916833-2027-03-27",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -5267,8 +5267,8 @@
   {
    "id": "library-libcal-20114-18091512-2027-04-01",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -5312,7 +5312,7 @@
    "id": "library-libcal-20114-17950186-2027-04-01",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -5469,8 +5469,8 @@
   {
    "id": "library-libcal-20114-18091513-2027-04-08",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -5514,7 +5514,7 @@
    "id": "library-libcal-20114-17950187-2027-04-08",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -5694,7 +5694,7 @@
    "id": "library-libcal-20114-17680988-2027-04-13",
    "title": "Cooper Presents: UF IFAS Master Gardener Series - Fall/Winter Color in the Landscape",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Classes",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -5760,8 +5760,8 @@
   {
    "id": "library-libcal-20114-17950042-2027-04-14",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -5783,8 +5783,8 @@
   {
    "id": "library-libcal-20114-18091514-2027-04-15",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -5828,7 +5828,7 @@
    "id": "library-libcal-20114-17950188-2027-04-15",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -5872,7 +5872,7 @@
   {
    "id": "library-libcal-20114-17756527-2027-04-19",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -6031,8 +6031,8 @@
   {
    "id": "library-libcal-20114-18091515-2027-04-22",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -6076,7 +6076,7 @@
    "id": "library-libcal-20114-17950189-2027-04-22",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -6120,7 +6120,7 @@
   {
    "id": "library-libcal-20114-16916834-2027-04-24",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -6300,8 +6300,8 @@
   {
    "id": "library-libcal-20114-17950060-2027-04-28",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -6323,8 +6323,8 @@
   {
    "id": "library-libcal-20114-18091516-2027-04-29",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -6368,7 +6368,7 @@
    "id": "library-libcal-20114-17950190-2027-04-29",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -6435,8 +6435,8 @@
   {
    "id": "library-libcal-20114-18091517-2027-05-06",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -6458,7 +6458,7 @@
    "id": "library-libcal-20114-17950191-2027-05-06",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -6592,8 +6592,8 @@
   {
    "id": "library-libcal-20114-17950043-2027-05-12",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -6616,7 +6616,7 @@
    "id": "library-libcal-20114-17194961-2027-05-13",
    "title": "Chef Warren - The Instant-Pot ®, Kitchen Wonder or Temporary Fad?",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Classes",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -6637,8 +6637,8 @@
   {
    "id": "library-libcal-20114-18091518-2027-05-13",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -6660,7 +6660,7 @@
    "id": "library-libcal-20114-17950192-2027-05-13",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -6705,7 +6705,7 @@
   {
    "id": "library-libcal-20114-17756528-2027-05-17",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -6796,8 +6796,8 @@
   {
    "id": "library-libcal-20114-18091519-2027-05-20",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -6819,7 +6819,7 @@
    "id": "library-libcal-20114-17950193-2027-05-20",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -6863,7 +6863,7 @@
   {
    "id": "library-libcal-20114-16916835-2027-05-22",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -6930,8 +6930,8 @@
   {
    "id": "library-libcal-20114-17950061-2027-05-26",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -6953,8 +6953,8 @@
   {
    "id": "library-libcal-20114-18091520-2027-05-27",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -6976,7 +6976,7 @@
    "id": "library-libcal-20114-17950194-2027-05-27",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -7065,8 +7065,8 @@
   {
    "id": "library-libcal-20114-18091521-2027-06-03",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -7088,7 +7088,7 @@
    "id": "library-libcal-20114-17950195-2027-06-03",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -7155,8 +7155,8 @@
   {
    "id": "library-libcal-20114-17950044-2027-06-09",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -7178,8 +7178,8 @@
   {
    "id": "library-libcal-20114-18091522-2027-06-10",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -7201,7 +7201,7 @@
    "id": "library-libcal-20114-17950196-2027-06-10",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -7313,8 +7313,8 @@
   {
    "id": "library-libcal-20114-18091523-2027-06-17",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -7336,7 +7336,7 @@
    "id": "library-libcal-20114-17950197-2027-06-17",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -7380,7 +7380,7 @@
   {
    "id": "library-libcal-20114-17756529-2027-06-21",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -7448,8 +7448,8 @@
   {
    "id": "library-libcal-20114-17950062-2027-06-23",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -7471,8 +7471,8 @@
   {
    "id": "library-libcal-20114-18091524-2027-06-24",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -7494,7 +7494,7 @@
    "id": "library-libcal-20114-17950198-2027-06-24",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -7516,7 +7516,7 @@
   {
    "id": "library-libcal-20114-16916836-2027-06-26",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -7583,8 +7583,8 @@
   {
    "id": "library-libcal-20114-18091525-2027-07-01",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -7606,7 +7606,7 @@
    "id": "library-libcal-20114-17950199-2027-07-01",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -7695,8 +7695,8 @@
   {
    "id": "library-libcal-20114-18091526-2027-07-08",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -7718,7 +7718,7 @@
    "id": "library-libcal-20114-17950200-2027-07-08",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -7829,8 +7829,8 @@
   {
    "id": "library-libcal-20114-17950045-2027-07-14",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -7852,8 +7852,8 @@
   {
    "id": "library-libcal-20114-18091527-2027-07-15",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -7875,7 +7875,7 @@
    "id": "library-libcal-20114-17950201-2027-07-15",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -7897,7 +7897,7 @@
   {
    "id": "library-libcal-20114-17756530-2027-07-19",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -7988,8 +7988,8 @@
   {
    "id": "library-libcal-20114-18091528-2027-07-22",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -8011,7 +8011,7 @@
    "id": "library-libcal-20114-17950202-2027-07-22",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -8033,7 +8033,7 @@
   {
    "id": "library-libcal-20114-16916837-2027-07-24",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -8100,8 +8100,8 @@
   {
    "id": "library-libcal-20114-17950063-2027-07-28",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -8123,8 +8123,8 @@
   {
    "id": "library-libcal-20114-18091529-2027-07-29",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -8146,7 +8146,7 @@
    "id": "library-libcal-20114-17950203-2027-07-29",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -8213,8 +8213,8 @@
   {
    "id": "library-libcal-20114-18091530-2027-08-05",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -8236,7 +8236,7 @@
    "id": "library-libcal-20114-17950204-2027-08-05",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -8325,8 +8325,8 @@
   {
    "id": "library-libcal-20114-17950046-2027-08-11",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -8348,8 +8348,8 @@
   {
    "id": "library-libcal-20114-18091531-2027-08-12",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -8371,7 +8371,7 @@
    "id": "library-libcal-20114-17950205-2027-08-12",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -8415,7 +8415,7 @@
   {
    "id": "library-libcal-20114-17756531-2027-08-16",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -8506,8 +8506,8 @@
   {
    "id": "library-libcal-20114-18091532-2027-08-19",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -8529,7 +8529,7 @@
    "id": "library-libcal-20114-17950206-2027-08-19",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -8596,8 +8596,8 @@
   {
    "id": "library-libcal-20114-17950064-2027-08-25",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -8619,8 +8619,8 @@
   {
    "id": "library-libcal-20114-18091533-2027-08-26",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -8642,7 +8642,7 @@
    "id": "library-libcal-20114-17950207-2027-08-26",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -8664,7 +8664,7 @@
   {
    "id": "library-libcal-20114-16916838-2027-08-28",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -8731,8 +8731,8 @@
   {
    "id": "library-libcal-20114-18091534-2027-09-02",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -8754,7 +8754,7 @@
    "id": "library-libcal-20114-17950208-2027-09-02",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -8843,8 +8843,8 @@
   {
    "id": "library-libcal-20114-17950047-2027-09-08",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -8866,8 +8866,8 @@
   {
    "id": "library-libcal-20114-18091535-2027-09-09",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -8889,7 +8889,7 @@
    "id": "library-libcal-20114-17950209-2027-09-09",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -8979,7 +8979,7 @@
    "id": "library-libcal-20114-17681988-2027-09-14",
    "title": "Cooper Presents: UF IFAS Master Gardener Series - Growing Tomatoes",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Classes",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9022,8 +9022,8 @@
   {
    "id": "library-libcal-20114-18091536-2027-09-16",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9045,7 +9045,7 @@
    "id": "library-libcal-20114-17950210-2027-09-16",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -9067,7 +9067,7 @@
   {
    "id": "library-libcal-20114-17756532-2027-09-20",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -9158,8 +9158,8 @@
   {
    "id": "library-libcal-20114-17950065-2027-09-22",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -9181,8 +9181,8 @@
   {
    "id": "library-libcal-20114-18091537-2027-09-23",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9204,7 +9204,7 @@
    "id": "library-libcal-20114-17950211-2027-09-23",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -9226,7 +9226,7 @@
   {
    "id": "library-libcal-20114-16916839-2027-09-25",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -9293,8 +9293,8 @@
   {
    "id": "library-libcal-20114-18091538-2027-09-30",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9316,7 +9316,7 @@
    "id": "library-libcal-20114-17950212-2027-09-30",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -9383,8 +9383,8 @@
   {
    "id": "library-libcal-20114-18091539-2027-10-07",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9406,7 +9406,7 @@
    "id": "library-libcal-20114-17950213-2027-10-07",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -9474,7 +9474,7 @@
    "id": "library-libcal-20114-17681990-2027-10-12",
    "title": "Cooper Presents: UF IFAS Master Gardener Series - Five Fabulous Fruit Trees",
    "kind": "event",
-   "category": "Arts & Culture",
+   "category": "Classes",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9517,8 +9517,8 @@
   {
    "id": "library-libcal-20114-17950048-2027-10-13",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -9540,8 +9540,8 @@
   {
    "id": "library-libcal-20114-18091540-2027-10-14",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9563,7 +9563,7 @@
    "id": "library-libcal-20114-17950214-2027-10-14",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -9585,7 +9585,7 @@
   {
    "id": "library-libcal-20114-17756533-2027-10-18",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -9721,8 +9721,8 @@
   {
    "id": "library-libcal-20114-18091541-2027-10-21",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9744,7 +9744,7 @@
    "id": "library-libcal-20114-17950215-2027-10-21",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -9766,7 +9766,7 @@
   {
    "id": "library-libcal-20114-16916840-2027-10-23",
    "title": "Sketch & Color at the Library",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment"
@@ -9833,8 +9833,8 @@
   {
    "id": "library-libcal-20114-17950066-2027-10-27",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -9856,8 +9856,8 @@
   {
    "id": "library-libcal-20114-18091542-2027-10-28",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9879,7 +9879,7 @@
    "id": "library-libcal-20114-17950216-2027-10-28",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -9946,8 +9946,8 @@
   {
    "id": "library-libcal-20114-18091543-2027-11-04",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -9969,7 +9969,7 @@
    "id": "library-libcal-20114-17950217-2027-11-04",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -10036,8 +10036,8 @@
   {
    "id": "library-libcal-20114-17950049-2027-11-10",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -10081,8 +10081,8 @@
   {
    "id": "library-libcal-20114-18091544-2027-11-11",
    "title": "Cancelled - Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -10104,7 +10104,7 @@
    "id": "library-libcal-20114-17950218-2027-11-11",
    "title": "Cancelled - Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -10148,7 +10148,7 @@
   {
    "id": "library-libcal-20114-17756534-2027-11-15",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -10261,8 +10261,8 @@
   {
    "id": "library-libcal-20114-18091545-2027-11-18",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -10284,7 +10284,7 @@
    "id": "library-libcal-20114-17950219-2027-11-18",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -10329,8 +10329,8 @@
   {
    "id": "library-libcal-20114-17950067-2027-11-24",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -10396,8 +10396,8 @@
   {
    "id": "library-libcal-20114-18091546-2027-11-25",
    "title": "Cancelled - Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -10419,7 +10419,7 @@
    "id": "library-libcal-20114-17950220-2027-11-25",
    "title": "Cancelled - Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -10486,8 +10486,8 @@
   {
    "id": "library-libcal-20114-18091547-2027-12-02",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -10509,7 +10509,7 @@
    "id": "library-libcal-20114-17950221-2027-12-02",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -10554,8 +10554,8 @@
   {
    "id": "library-libcal-20114-17950050-2027-12-08",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -10577,8 +10577,8 @@
   {
    "id": "library-libcal-20114-18091548-2027-12-09",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -10600,7 +10600,7 @@
    "id": "library-libcal-20114-17950222-2027-12-09",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -10689,8 +10689,8 @@
   {
    "id": "library-libcal-20114-18091549-2027-12-16",
    "title": "Mahjong @ Cooper & Cooper Game Day",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Community",
    "tags": [
     "Arts & Entertainment"
    ],
@@ -10712,7 +10712,7 @@
    "id": "library-libcal-20114-17950223-2027-12-16",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -10734,7 +10734,7 @@
   {
    "id": "library-libcal-20114-17756535-2027-12-20",
    "title": "Clermont Ukuleles",
-   "kind": "event",
+   "kind": "program",
    "category": "Arts & Culture",
    "tags": [
     "Arts & Entertainment",
@@ -10780,8 +10780,8 @@
   {
    "id": "library-libcal-20114-17950068-2027-12-22",
    "title": "Cooper Writer's Group",
-   "kind": "event",
-   "category": "Arts & Culture",
+   "kind": "program",
+   "category": "Books & Library",
    "tags": [
     "Arts & Entertainment",
     "Community Engagement"
@@ -10826,7 +10826,7 @@
    "id": "library-libcal-20114-17950224-2027-12-23",
    "title": "Cancelled - Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"
@@ -10916,7 +10916,7 @@
    "id": "library-libcal-20114-17950225-2027-12-30",
    "title": "Cooper Crafter's Group",
    "kind": "program",
-   "category": "Books & Library",
+   "category": "Arts & Culture",
    "tags": [
     "Community Engagement",
     "Crafts"

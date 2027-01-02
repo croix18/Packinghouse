@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T11:39:26-05:00",
+ "fetched": "2027-01-01T19:55:52-05:00",
  "items": [
   {
    "id": "lcs-68016512-2027-01-02",
@@ -16,28 +16,6 @@
    "address": "Rosen Aquatic & Fitness Center, 8422 International Drive, Orlando, Florida, 32819, United States",
    "lat": "28.4430967",
    "lng": "-81.4732899",
-   "summary": "",
-   "url": "https://slh.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "South Lake High"
-   ]
-  },
-  {
-   "id": "lcs-55893833-2027-01-06",
-   "title": "3rd Nine Weeks Begins",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2027-01-06",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2027-01-06T00:00:00-05:00",
-   "venue": "South Lake High",
-   "address": "15600 Silver Eagle Rd, Groveland",
-   "lat": 28.574162,
-   "lng": -81.816533,
    "summary": "",
    "url": "https://slh.lake.k12.fl.us/events",
    "source": "lcs-events",
@@ -1894,28 +1872,6 @@
    ]
   },
   {
-   "id": "lcs-55893838-2027-03-04",
-   "title": "End of the 3rd Nine Weeks",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2027-03-04",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2027-03-04T00:00:00-05:00",
-   "venue": "South Lake High",
-   "address": "15600 Silver Eagle Rd, Groveland",
-   "lat": 28.574162,
-   "lng": -81.816533,
-   "summary": "",
-   "url": "https://slh.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "South Lake High"
-   ]
-  },
-  {
    "id": "lcs-68808792-2027-03-04",
    "title": "Caponi Show-2nd Grade",
    "kind": "school",
@@ -1935,28 +1891,6 @@
    "source": "lcs-events",
    "schools": [
     "Minneola Charter"
-   ]
-  },
-  {
-   "id": "lcs-55893839-2027-03-05",
-   "title": "4th Nine Weeks Begins",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2027-03-05",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2027-03-05T00:00:00-05:00",
-   "venue": "South Lake High",
-   "address": "15600 Silver Eagle Rd, Groveland",
-   "lat": 28.574162,
-   "lng": -81.816533,
-   "summary": "",
-   "url": "https://slh.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "South Lake High"
    ]
   },
   {
@@ -2506,29 +2440,6 @@
    "url": "https://moe.lake.k12.fl.us/events",
    "source": "lcs-events",
    "schools": [
-    "Minneola Charter"
-   ]
-  },
-  {
-   "id": "lcs-58105556-2027-04-16",
-   "title": "Non-Student Day",
-   "kind": "school",
-   "category": "Schools",
-   "tags": [],
-   "date": "2027-04-16",
-   "end_date": null,
-   "time": null,
-   "end_time": null,
-   "sort": "2027-04-16T00:00:00-04:00",
-   "venue": "Mascotte Charter",
-   "address": "460 Midway Ave, Mascotte",
-   "lat": 28.572444,
-   "lng": -81.885776,
-   "summary": "",
-   "url": "https://mse.lake.k12.fl.us/events",
-   "source": "lcs-events",
-   "schools": [
-    "Mascotte Charter",
     "Minneola Charter"
    ]
   },

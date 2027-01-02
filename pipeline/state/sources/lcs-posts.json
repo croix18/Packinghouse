@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01T11:40:01-05:00",
+ "fetched": "2027-01-01T19:56:27-05:00",
  "items": [
   {
    "id": "14172362",
@@ -386,7 +386,7 @@
    "author": "Ben Phillis",
    "district": false,
    "text": "Haven’t taken your senior photos yet? Don't wait! Not only do you need your session completed to make it into the yearbook, but booking before the new year could also help pay for college. ✨ $1,000 Scholarship Opportunity: Get photographed with CADY and submit a one-page essay before January 1 to enter for a chance to win $1,000 toward college tuition. Learn more at cady.com/scholarship. 📖 Yearbook Deadline: All senior photos must be taken by January 16 to be included in this year's yearbook. Reserve your spot now at www.cady.com/book27 ! 🎓",
-   "link": null,
+   "link": "http://www.cady.com/book27",
    "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33181521/large_EHS_Senior_Portraits_AD_and_scholarship__1_.jpg",
    "page": "https://ehs.lake.k12.fl.us/live-feed",
    "seen_at": [
@@ -750,7 +750,7 @@
    "author": "Astatula Elementary",
    "district": false,
    "text": "Yearbooks are on sale for $35 now until February 14! Get your yearbook reserved before the spring price increase. Go to www.buytheyearbook.com",
-   "link": null,
+   "link": "http://www.buytheyearbook.com",
    "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/33031426/large_Holiday_2.png",
    "page": "https://ael.lake.k12.fl.us/live-feed",
    "seen_at": [
@@ -949,7 +949,7 @@
    "author": "Lake Minneola High",
    "district": false,
    "text": "Good Morning Seniors and Parents, Not really any new updates this week. See the link below if needed. I do want to stress though that the 1/15/27 date to purchase Grad Bash tickets is non-negotiable. Universal requires me to submit my ticket request 8 weeks early. I will not be able to sell tickets past that date. https://docs.google.com/document/d/19mRhi-xZjbKu_nl8WLVWgRPye2e9b99IJM45f5tYUWc/edit?usp=sharing Brian Katz, M.Ed",
-   "link": "https://docs.google.com/document/d/19mRhi-xZjbKu_nl8WLVWgRPye2e9b99IJM45f5tYUWc/edit?usp=sharingBrian",
+   "link": "https://docs.google.com/document/d/19mRhi-xZjbKu_nl8WLVWgRPye2e9b99IJM45f5tYUWc/edit?usp=sharing",
    "image": null,
    "page": "https://lmh.lake.k12.fl.us/live-feed",
    "seen_at": [
@@ -2050,7 +2050,7 @@
    "author": "Leesburg High School",
    "district": false,
    "text": "Jackets! Ever wanted to visit Japan? Now you can! Travel trips have come to Leesburg High and we are going to Japan in Summer 2028! We had a blast in 2026 and would love you to join us. Enrollment for the trip is open NOW and seats are filling up. For more information and to grab your spot, visit: www.eftours.com/3018517MA Any questions? Email Mrs. Bass at bassc@lake.k12.fl.us",
-   "link": null,
+   "link": "http://www.eftours.com/3018517MA",
    "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32783395/large_Promo_Collage_SM.png",
    "page": "https://lhs.lake.k12.fl.us/live-feed",
    "seen_at": [
@@ -2518,7 +2518,7 @@
    "author": "Ben Phillis",
    "district": false,
    "text": "📸 LAST CALL: Senior Portraits Cady Studios will be back on campus Friday, December 11 for the final on-campus senior portrait session! Appointments are required, and space is limited. Book by TODAY, December 3, to reserve your spot: www.cady.com/book27 Can’t make it on campus? Students can book a session at the studio. Reminder: senior photos must be taken by January 16 to be featured in the yearbook.",
-   "link": null,
+   "link": "http://www.cady.com/book27",
    "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32637538/large_Eustis_Instagram_Dec11Story_January__1_.png",
    "page": "https://ehs.lake.k12.fl.us/live-feed",
    "seen_at": [
@@ -3453,62 +3453,6 @@
    "page": "https://eel.lake.k12.fl.us/live-feed",
    "seen_at": [
     "ees"
-   ]
-  },
-  {
-   "id": "13855071",
-   "date": "2026-11-17",
-   "sort": "2026-11-17T14:42:56-05:00",
-   "author": "Cecil E. Gray Middle",
-   "district": false,
-   "text": "🎭 SHOWTIME IS THIS WEEK! ❄️ Get into the holiday spirit with Gray Middle School Theatre’s production of A Christmas Carol! 🎩✨ Support our talented Gators right before Thanksgiving break. 📅 Nov. 18 & 19 (Tomorrow & Thursday!) 🕡 6:30 PM 🎟️ Get your tickets now: http://our.show/gmschristmascarol ❤️💚",
-   "link": "http://our.show/gmschristmascarol",
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32239315/large_890434449_996047240220635_1910411768816821510_n.jpg",
-   "page": "https://gms.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "cegms"
-   ]
-  },
-  {
-   "id": "13840812",
-   "date": "2026-11-17",
-   "sort": "2026-11-17T13:57:27-05:00",
-   "author": "Pine Ridge Elementary",
-   "district": false,
-   "text": "A friendly reminder: The Art to Remember order window closes this Friday, November 20! We’d love for you to place your order before then. Every purchase helps provide supplies for our art room and supports our PRE art program. Thank you so much for your support, and happy shopping!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32194415/large_art_to_remember.png",
-   "page": "https://pre.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "pres"
-   ]
-  },
-  {
-   "id": "13852278",
-   "date": "2026-11-17",
-   "sort": "2026-11-17T12:13:07-05:00",
-   "author": "Umatilla High School",
-   "district": false,
-   "text": "Interested in attending West Point or another U.S. Service Academy? Join us next week to learn more about military opportunities, admissions, and what it takes to serve! We are hosting two casual coffee sessions on Monday, November 23rd in Lake County—stop by whichever time and location works best for you: ☕ Morning Session: • Time: 10:00 AM – 11:00 AM • Location: One Thirteen Coffee House (113 North Bay Street, Eustis, FL) ☕ Afternoon Session: • Time: 2:00 PM – 3:00 PM • Location: Groundup Coffee Bar (17943 US-441, Mount Dora, FL) Students, parents, and educators are all welcome to come ask…",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32230375/large_West_point.jpeg",
-   "page": "https://uhs.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "umh"
-   ]
-  },
-  {
-   "id": "13852211",
-   "date": "2026-11-17",
-   "sort": "2026-11-17T12:09:26-05:00",
-   "author": "Ben Phillis",
-   "district": false,
-   "text": "If you are interested in military opportunities, there are meetings next Monday when we don't have school!",
-   "link": null,
-   "image": "https://core-docs.s3.amazonaws.com/lake_county_ar/live_feed_image/image/32230209/large_Nov_23_meetings.png",
-   "page": "https://ehs.lake.k12.fl.us/live-feed",
-   "seen_at": [
-    "ehs"
    ]
   }
  ]
